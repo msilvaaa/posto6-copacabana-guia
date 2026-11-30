@@ -244,6 +244,9 @@ def build_native(page, content, upgrades, photos):
             if page['image']['src'].endswith('-06.jpg') and section_index==0:
                 parts.append(native_rules(lang, section))
                 continue
+            if section.get('heading_only'):
+                parts.append(f'<section class="native-card restaurant-category" style="margin-top:24px"><h2 style="font:600 16px/1.4 Arial,sans-serif">{e(section["title"][lang])} <span aria-hidden="true" style="font-size:20px;vertical-align:middle">🍦</span></h2></section>')
+                continue
             # Primary guest instructions are body copy; venue notes remain captions.
             primary_copy = (page['image']['src'].endswith(('-02.jpg','-03.jpg','-05.jpg','-06.jpg'))
                             or (page['image']['src'].endswith('-07.jpg') and section_index==3)

@@ -1532,6 +1532,16 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Sorveteria",
+              "en": "Ice cream",
+              "es": "Heladería"
+            },
+            "icon": "icecream",
+            "heading_only": true,
+            "items": []
           }
         ]
       }
