@@ -11,9 +11,10 @@
 html[data-guide-layout] .guide-content :is(.bank-links,.pharmacy-links,.fort-links,.gym-links,.bakery-links)[data-stack-venue-names] { grid-template-columns:1fr; }
 .bank-links[data-stack-venue-names] { grid-template-rows:none; grid-auto-flow:row; }
 .guide-content .native-restaurant-card { width:100%; max-width:none; }
-/* Center each restaurant site/map pair around its text, avoiding empty half-columns. */
-.native-restaurant-card .place-link-pair { grid-template-columns:repeat(2,minmax(0,max-content)); justify-content:center; column-gap:32px; }
-.native-restaurant-card .place-link-pair[data-stack-names] { grid-template-columns:minmax(0,1fr); }
+/* Use the same column starts for every restaurant, including when names wrap. */
+.native-restaurant-card .place-link-pair { column-gap:clamp(12px, 4vw, 32px); }
+.native-restaurant-card .place-link-pair .venue-name { white-space:normal; }
+.native-restaurant-card .place-link-pair .restaurant-country-flag { flex-shrink:0; }
 @media(min-width:1101px) {
  .guide-content .information-services>.illustrated-card { grid-template-columns:64px minmax(0,1fr); }
 }

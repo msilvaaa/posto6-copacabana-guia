@@ -1,6 +1,6 @@
 (() => {
  'use strict';
- const pairs=[...document.querySelectorAll('.place-link-pair')];
+ const pairs=[...document.querySelectorAll('.place-link-pair:not(.native-restaurant-card .place-link-pair)')];
  const singles=[...document.querySelectorAll('.venue-name')].filter(label=>!label.closest('.place-link-pair'));
  const groupSelector='.bank-links,.pharmacy-links,.fort-links,.gym-links,.bakery-links';
  const groups=[...new Set(singles.map(label=>label.closest(groupSelector)).filter(Boolean))];

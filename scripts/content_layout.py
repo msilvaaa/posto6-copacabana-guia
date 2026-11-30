@@ -100,7 +100,7 @@ def with_centered_content(source):
     head = doc.all(lambda node: node.tag == 'head')[0]
     version = '20261127-wifi-copy-walking' if 'class="wifi-connection"' in source else '20261127-walking-symbols-sport'
     if 'native-restaurant-card' in source:
-        version = '20261127-restaurants-compact-pairs'
+        version = '20261130-restaurant-column-alignment'
     if 'data-location-count="3"' in source:
         version = '20261127-supermarket-shopping-spacing'
     if 'class="information-services"' in source:
@@ -109,5 +109,8 @@ def with_centered_content(source):
         version += '-white-indicators'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
     if doc.all(lambda node: node.has('venue-name')):
-        head.add(Node('script', {'src': '/venue-labels.js?v=' + ('20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'), 'defer': None}))
+        labels_version = '20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'
+        if 'native-restaurant-card' in source:
+            labels_version = '20261130-restaurant-column-alignment'
+        head.add(Node('script', {'src': '/venue-labels.js?v=' + labels_version, 'defer': None}))
     return doc.html()
