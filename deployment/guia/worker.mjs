@@ -16,7 +16,9 @@ export function rewriteText(text) {
   text = text.replace(/\bsrcset=("|')([^"']*)\1/gi, (_, quote, value) => 'srcset=' + quote + value.split(',').map(part => part.replace(/^(\s*)(\/\S+)/, (_, space, path) => space + localPath(path))).join(',') + quote);
   return text;
 }
-export async function handle(request, fetcher = fetch) {
+// Cache only public visual assets. HTML, saved data and live APIs retain their freshness.
+const STATIC_ASSET = /\.(?:css|m?js|svg|webp|avif|png|jpe?g|gif|ico|woff2?|ttf|otf)$/i;
+export async function handle(request, fetcher = fetch, options = {}) {
   const url = new URL(request.url);
   if (url.pathname !== PREFIX && !url.pathname.startsWith(PREFIX + '/')) return fetcher(request);
   if (url.pathname === PREFIX) {
@@ -24,6 +26,19 @@ export async function handle(request, fetcher = fetch) {
     return Response.redirect(url.href, 308);
   }
   const target = new URL(url.pathname.slice(PREFIX.length) + url.search, UPSTREAM);
+  const cacheable = request.method === 'GET' && STATIC_ASSET.test(target.pathname) && !/^\/(?:api|data)\//.test(target.pathname) && !request.headers.has('range');
+  const cache = cacheable ? options.cache : null;
+  const cacheKey = new Request(url.href, {method:'GET'});
+  if (cache) {
+    try {
+      const cached = await cache.match(cacheKey);
+      if (cached) {
+        const hit = new Response(cached.body, cached);
+        hit.headers.set('x-guia-cache', 'HIT');
+        return hit;
+      }
+    } catch { /* A cache failure must never prevent the guide from loading. */ }
+  }
   const headers = new Headers(request.headers);
   // Guest-guide upstream is public; do not forward cookies/credentials from the old project.
   for (const name of ['host', 'cookie', 'authorization']) headers.delete(name);
@@ -41,11 +56,27 @@ export async function handle(request, fetcher = fetch) {
     if (destination.origin === UPSTREAM) responseHeaders.set('location', url.origin + localPath(destination.pathname) + destination.search + destination.hash);
   }
   const type = responseHeaders.get('content-type') || '';
-  if (request.method !== 'HEAD' && /text\/|javascript|json|svg\+xml/i.test(type)) {
-    const body = rewriteText(await upstream.text());
+  const transform = request.method !== 'HEAD' && ![204,205,304].includes(upstream.status) && /text\/|javascript|json|svg\+xml/i.test(type);
+  let body = upstream.body;
+  if (transform) {
+    body = rewriteText(await upstream.text());
     for (const name of ['content-length','content-encoding','etag','content-md5']) responseHeaders.delete(name);
-    return new Response(body, {status:upstream.status, headers:responseHeaders});
   }
-  return new Response(upstream.body, {status:upstream.status, headers:responseHeaders});
+  const canStore = cacheable && upstream.status === 200 && !/no-store|private|no-cache/i.test(responseHeaders.get('cache-control') || '') && !upstream.headers.has('set-cookie');
+  if (canStore) responseHeaders.set('cache-control', 'public, max-age=300');
+  const response = new Response(body, {status:upstream.status, headers:responseHeaders});
+  if (cache && canStore) {
+    response.headers.set('x-guia-cache', 'MISS');
+    const saved = response.clone();
+    const saving = Promise.resolve().then(() => cache.put(cacheKey, saved)).catch(() => {});
+    if (options.waitUntil) options.waitUntil(saving);
+    else await saving;
+  }
+  return response;
 }
-export default {fetch(request) { return handle(request); }};
+export default {fetch(request, env, ctx) {
+  return handle(request, fetch, {
+    cache:typeof caches !== 'undefined' ? caches.default : null,
+    waitUntil:ctx ? promise => ctx.waitUntil(promise) : null,
+  });
+}};
