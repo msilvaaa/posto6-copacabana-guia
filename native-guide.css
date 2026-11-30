@@ -383,3 +383,6 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
  body[data-whatsapp-title] .local-clocks-grid { grid-template-columns:repeat(2,max-content); width:max-content; max-width:100%; gap:2px 14px; margin-top:6px; }
  body[data-whatsapp-title] .local-clock { padding:3px 0; gap:1px 6px; }
 }
+
+/* Match supporting data captions to football update notes. */
+.native-panel :is(.exchange-rates>p,.exchange-rate small,.exchange-rate time,.sea-conditions .sea-status,.sea-conditions .sea-note,.local-clocks>p) { font:400 9px/1.3 Arial,Helvetica,sans-serif; }

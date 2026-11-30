@@ -436,6 +436,7 @@ def build_native(page, content, upgrades, photos):
         native_style = '20261127-delivery-parcel-icon'
     if page['image']['src'].endswith('-15.jpg'):
         native_style = '20261125-checkout-thanks-spacing'
+    if page['image']['src'].endswith(('-10.jpg','-14.jpg','-09.jpg','-04.jpg')): native_style += '-captions-9px-20261130'
     native_style += '-desktop-reference-20261126'
     if page['image']['src'].endswith('-04.jpg'):
         native_style += '-compact-clocks-20261126'
