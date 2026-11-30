@@ -387,6 +387,7 @@ def build_native(page, content, upgrades, photos):
                 address = section['items'][0]
                 icon_markup = (f'<a class="native-icon original-illustration {e(name)}" href="{e(address["href"])}" '
                                f'target="_blank" rel="noopener noreferrer" aria-label="{e(address["text"][lang])}">{art}</a>')
+            if section.get('hide_icon'): icon_markup = ''
             delivery_spacing = ' style="margin-top:24px"' if page["image"]["src"].endswith("-12.jpg") and section["title"]["pt"] == "Serviço de entrega" else ""
             parts.append(f'<section class="native-card illustrated-card{card_class}"{delivery_spacing}>{extra}<div class="native-card-heading">{icon_markup}{heading}</div><div class="native-card-copy">{"".join(nodes)}</div></section>')
         if page['image']['src'].endswith('-10.jpg'):
