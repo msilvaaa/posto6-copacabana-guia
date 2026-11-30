@@ -19,3 +19,5 @@ html[data-theme="dark"] .football-club { border-bottom-color:#555; }
 html[data-theme="dark"] .football-fixture time { color:#c4e3dd; }
 html[data-theme="dark"] .rio-football :is(.football-note,.football-empty,small) { color:#ccc; }
 html[data-theme="dark"] .football-crest { filter:drop-shadow(0 0 2px #fff8); }
+
+.rio-football p.football-note { font-size:9px; line-height:1.3; }

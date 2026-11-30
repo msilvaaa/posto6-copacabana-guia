@@ -18,7 +18,8 @@
     return width && label.scrollWidth>width ? Math.floor(16*(width-1)/label.scrollWidth*20)/20 : 16;
    });
    if(pair.closest('.uniform-venue-labels')) {
-    if(sizes.some(size=>size<16)) pair.setAttribute('data-stack-names','');
+    labels.forEach(label=>label.style.setProperty('--venue-label-size','14px'));
+    if(labels.some(label=>label.scrollWidth>label.clientWidth+1)) pair.setAttribute('data-stack-names','');
     continue;
    }
    // Keep names readable on narrow screens instead of clipping or squeezing the text.

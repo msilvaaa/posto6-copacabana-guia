@@ -109,5 +109,5 @@ def with_centered_content(source):
         version += '-white-indicators'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
     if doc.all(lambda node: node.has('venue-name')):
-        head.add(Node('script', {'src': '/venue-labels.js?v=' + ('20261130-uniform-breakfast' if 'uniform-venue-labels' in source else '20261127-walking-symbols'), 'defer': None}))
+        head.add(Node('script', {'src': '/venue-labels.js?v=' + ('20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'), 'defer': None}))
     return doc.html()
