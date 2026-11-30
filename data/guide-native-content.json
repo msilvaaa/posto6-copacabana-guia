@@ -1766,22 +1766,6 @@
                   "en": "Zona Sul",
                   "es": "Zona Sul"
                 },
-                "href": "https://maps.app.goo.gl/SvBjNeQGZ3u6SFXw8",
-                "full_label": {
-                  "pt": "Av. Nossa Senhora de Copacabana, 1369",
-                  "en": "Av. Nossa Senhora de Copacabana, 1369",
-                  "es": "Av. Nossa Senhora de Copacabana, 1369"
-                },
-                "single_line": true,
-                "address": "Av. N. Sra. de Copacabana, 1369",
-                "walking_caption": true
-              },
-              {
-                "text": {
-                  "pt": "Zona Sul",
-                  "en": "Zona Sul",
-                  "es": "Zona Sul"
-                },
                 "href": "https://maps.app.goo.gl/fw5pwaBFojaXjtzg9",
                 "full_label": {
                   "pt": "Av. Rainha Elisabeth, 325",
@@ -1790,6 +1774,22 @@
                 },
                 "single_line": true,
                 "address": "Av. Rainha Elisabeth, 325",
+                "walking_caption": true
+              },
+              {
+                "text": {
+                  "pt": "Zona Sul",
+                  "en": "Zona Sul",
+                  "es": "Zona Sul"
+                },
+                "href": "https://maps.app.goo.gl/SvBjNeQGZ3u6SFXw8",
+                "full_label": {
+                  "pt": "Av. Nossa Senhora de Copacabana, 1369",
+                  "en": "Av. Nossa Senhora de Copacabana, 1369",
+                  "es": "Av. Nossa Senhora de Copacabana, 1369"
+                },
+                "single_line": true,
+                "address": "Av. N. Sra. de Copacabana, 1369",
                 "walking_caption": true
               },
               {
