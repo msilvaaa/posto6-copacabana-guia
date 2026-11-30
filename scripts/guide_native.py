@@ -301,7 +301,7 @@ def build_native(page, content, upgrades, photos):
                 nodes = [airport_transfers(lang)]
             if page['image']['src'].endswith('-12.jpg'):
                 links=''.join(node for node in nodes if node.startswith('<a '))
-                flag = f' <span class="restaurant-country-flag" style="display:inline-block;font:14px/1 Arial,sans-serif;vertical-align:middle;margin-left:4px">{e(section["country_flag"])}</span>' if section.get("country_flag") else ""
+                flag = f' <span class="restaurant-country-flag" style="display:inline-block;font:14px/1 Arial,sans-serif;vertical-align:middle;margin-left:4px">{e(section.get("country_flag") or section["venue_symbol"])}</span>' if section.get("country_flag") or section.get("venue_symbol") else ""
                 if flag:
                     links = links.replace('<a ', '<a style="text-decoration:none" ', 1)
                     links = links.replace('<span', '<span style="text-decoration:underline;text-underline-offset:3px"', 1)

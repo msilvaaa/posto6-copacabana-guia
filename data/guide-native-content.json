@@ -1178,7 +1178,8 @@
                 },
                 "href": "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9"
               }
-            ]
+            ],
+            "country_flag": "🇮🇹"
           },
           {
             "title": {
@@ -1442,7 +1443,8 @@
                   "es": "Restaurante vegano."
                 }
               }
-            ]
+            ],
+            "venue_symbol": "🌱"
           }
         ]
       }
