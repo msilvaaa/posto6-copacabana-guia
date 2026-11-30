@@ -1431,6 +1431,33 @@
                 "href": "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Boucherie",
+              "en": "Boucherie",
+              "es": "Boucherie"
+            },
+            "icon": "food",
+            "country_flag": "🇫🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Boucherie",
+                  "en": "Boucherie",
+                  "es": "Boucherie"
+                },
+                "href": "https://www.instagram.com/ctboucherie/"
+              },
+              {
+                "text": {
+                  "pt": "Boucherie",
+                  "en": "Boucherie",
+                  "es": "Boucherie"
+                },
+                "href": "https://maps.app.goo.gl/NeD2CAwRcsbJ3yhg7"
+              }
+            ]
           }
         ]
       },
