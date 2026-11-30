@@ -1832,6 +1832,22 @@
                   "es": "Big Market"
                 },
                 "href": "https://maps.app.goo.gl/F61cWQLUyK8P9T6X9"
+              },
+              {
+                "text": {
+                  "pt": "Pão de Açúcar",
+                  "en": "Pão de Açúcar",
+                  "es": "Pão de Açúcar"
+                },
+                "href": "https://www.paodeacucar.com"
+              },
+              {
+                "text": {
+                  "pt": "Pão de Açúcar",
+                  "en": "Pão de Açúcar",
+                  "es": "Pão de Açúcar"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=P%C3%A3o+de+A%C3%A7%C3%BAcar%2C+Av.+Nossa+Sra.+de+Copacabana%2C+1162+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22070-011"
               }
             ]
           }
