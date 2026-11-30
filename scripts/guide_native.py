@@ -299,7 +299,7 @@ def build_native(page, content, upgrades, photos):
                 nodes.append(exchange_rates(lang))
             if page['image']['src'].endswith('-04.jpg') and section_index == 2:
                 nodes = [airport_transfers(lang)]
-            if page['image']['src'].endswith('-12.jpg') and section_index<len(ORIGINAL_ART['_restaurants'][index]):
+            if page['image']['src'].endswith('-12.jpg'):
                 links=''.join(node for node in nodes if node.startswith('<a '))
                 flag = f' <span class="restaurant-country-flag" style="display:inline-block;font:14px/1 Arial,sans-serif;vertical-align:middle;margin-left:4px">{e(section["country_flag"])}</span>' if section.get("country_flag") else ""
                 parts.append(f'<section class="native-card native-restaurant-card"><h2 class="native-title-text">{e(section["title"][lang])}{flag}</h2>{links}{"".join(descriptions)}</section>')

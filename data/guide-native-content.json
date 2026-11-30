@@ -1319,6 +1319,33 @@
               }
             ],
             "country_flag": "🇵🇹"
+          },
+          {
+            "title": {
+              "pt": "Il Piccolo Cucina Bar",
+              "en": "Il Piccolo Cucina Bar",
+              "es": "Il Piccolo Cucina Bar"
+            },
+            "icon": "food",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Il Piccolo Cucina Bar",
+                  "en": "Il Piccolo Cucina Bar",
+                  "es": "Il Piccolo Cucina Bar"
+                },
+                "href": "https://www.instagram.com/ilpiccolo_cucina_bar/"
+              },
+              {
+                "text": {
+                  "pt": "Il Piccolo Cucina Bar",
+                  "en": "Il Piccolo Cucina Bar",
+                  "es": "Il Piccolo Cucina Bar"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
           }
         ]
       },
