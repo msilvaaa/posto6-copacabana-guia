@@ -54,6 +54,12 @@ def render(source,page,index=0):
  else:
   groups=[chapter.all(lambda n:n.tag=='section' and n.has('native-card')) for chapter in chapters]
   subtitles=[next(iter(chapter.all(lambda n:n.has('native-chapter-title'))),None) for chapter in chapters]
+ bottom_cards=[]
+ if suffix=='-12.jpg':
+  for cards in groups:
+   for card in list(cards):
+    if card.all(lambda n:n.has('parcel')):
+     cards.remove(card);bottom_cards.append(card)
  assert len(groups)==len(labels)
  panels=[]
  for i,cards in enumerate(groups):
@@ -75,6 +81,7 @@ def render(source,page,index=0):
  nav=fragment(f'<nav class="activities-topic-tabs" style="--topic-count:{len(labels)}" role="tablist" aria-label="{escape(body.attrs["data-activities-title"],quote=True)}">{tabs}</nav>')
  panel.insert(position,nav)
  for i,topic in enumerate(panels):panel.insert(position+i+1,topic)
+ for card in bottom_cards:card.remove();panel.add(card)
  panel.add(footer)
  pages=json.loads((ROOT/'data/guide-pages.json').read_text())
  translated={p['lang']:p for p in pages if p['image']['src'].endswith(suffix)}
