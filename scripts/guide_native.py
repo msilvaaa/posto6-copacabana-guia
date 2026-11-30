@@ -299,7 +299,7 @@ def build_native(page, content, upgrades, photos):
                 nodes.append(exchange_rates(lang))
             if page['image']['src'].endswith('-04.jpg') and section_index == 2:
                 nodes = [airport_transfers(lang)]
-            if page['image']['src'].endswith('-12.jpg'):
+            if page['image']['src'].endswith('-12.jpg') and any(item.get('href') for item in section['items']):
                 links=''.join(node for node in nodes if node.startswith('<a '))
                 flag = f' <span class="restaurant-country-flag" style="display:inline-block;font:14px/1 Arial,sans-serif;vertical-align:middle;margin-left:4px">{e(section.get("country_flag") or section["venue_symbol"])}</span>' if section.get("country_flag") or section.get("venue_symbol") else ""
                 if flag:
@@ -371,7 +371,8 @@ def build_native(page, content, upgrades, photos):
                 address = section['items'][0]
                 icon_markup = (f'<a class="native-icon original-illustration {e(name)}" href="{e(address["href"])}" '
                                f'target="_blank" rel="noopener noreferrer" aria-label="{e(address["text"][lang])}">{art}</a>')
-            parts.append(f'<section class="native-card illustrated-card{card_class}">{extra}<div class="native-card-heading">{icon_markup}{heading}</div><div class="native-card-copy">{"".join(nodes)}</div></section>')
+            delivery_spacing = ' style="margin-top:24px"' if page["image"]["src"].endswith("-12.jpg") and section["title"]["pt"] == "Serviço de entrega" else ""
+            parts.append(f'<section class="native-card illustrated-card{card_class}"{delivery_spacing}>{extra}<div class="native-card-heading">{icon_markup}{heading}</div><div class="native-card-copy">{"".join(nodes)}</div></section>')
         if page['image']['src'].endswith('-10.jpg'):
             parts = [*parts[:2], '<div class="information-services">' + parts[3] + parts[2] + '</div>', *parts[4:]]
         if page['image']['src'].endswith('-14.jpg'):
