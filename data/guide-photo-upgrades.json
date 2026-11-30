@@ -126,16 +126,16 @@
     "provenance": "Photo supplied by the host on 2026-11-18, enhanced for clarity and balanced daylight; original generated PNG retained in workspace."
   },
   "-11.jpg": {
-    "src": "/assets/bars/boa-praca-enhanced.png",
-    "width": 1448,
-    "height": 1086,
+    "src": "/assets/bars-interior-enhanced.webp",
+    "width": 1486,
+    "height": 1058,
     "position": "50% 50%",
     "alt": {
-      "pt": "Interior do Boteco Boa Praça, com mesas de madeira e redes no teto",
-      "en": "Inside Boteco Boa Praça, with wooden tables and ceiling nets",
-      "es": "Interior del Boteco Boa Praça, con mesas de madera y redes en el techo"
+      "pt": "Interior de bar com decoração musical, mesas de madeira e iluminação acolhedora",
+      "en": "Bar interior with musical decorations, wooden tables and warm lighting",
+      "es": "Interior de bar con decoración musical, mesas de madera e iluminación acogedora"
     },
-    "provenance": "Conservative photographic enhancement of the image supplied by the host on 2026-11-24, using the image editing tool.",
+    "provenance": "Enhanced from the host photo supplied on 2026-11-30 using the image editing tool.",
     "topic_photos": {
       "1": {
         "src": "/assets/cafes/breakfast-copacabana-enhanced.png",
