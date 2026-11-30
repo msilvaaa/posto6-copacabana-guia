@@ -236,13 +236,16 @@ def build_native(page, content, upgrades, photos):
     for index, chapter in enumerate(content['chapters']):
         parts = []
         for section_index, section in enumerate(chapter['sections']):
-            if not section['items']:continue
+            if not section['items'] and not section.get('heading_only'):continue
             if page['image']['src'].endswith('-05.jpg') and section_index<2:
                 accessible=' '.join(e(item['text'][lang]) for item in section['items'])
                 parts.append(f'<section class="native-card native-wifi-accessible"><h2>{e(section["title"][lang])}</h2><p>{accessible}</p></section>')
                 continue
             if page['image']['src'].endswith('-06.jpg') and section_index==0:
                 parts.append(native_rules(lang, section))
+                continue
+            if section.get('heading_only'):
+                parts.append(f'<section class="native-card restaurant-category" style="margin-top:24px"><h2 style="font:600 16px/1.4 Arial,sans-serif">{e(section["title"][lang])} <span aria-hidden="true" style="font-size:20px;vertical-align:middle">🍦</span></h2></section>')
                 continue
             # Primary guest instructions are body copy; venue notes remain captions.
             primary_copy = (page['image']['src'].endswith(('-02.jpg','-03.jpg','-05.jpg','-06.jpg'))
