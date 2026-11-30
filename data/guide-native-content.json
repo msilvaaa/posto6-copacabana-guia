@@ -1726,7 +1726,7 @@
               "en": "Supermarkets",
               "es": "Supermercados"
             },
-            "icon": "fruit-cart",
+            "icon": "bag",
             "items": [
               {
                 "text": {
@@ -1824,8 +1824,7 @@
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=P%C3%A3o+de+A%C3%A7%C3%BAcar%2C+Av.+Nossa+Sra.+de+Copacabana%2C+1162+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22070-011"
               }
-            ],
-            "hide_icon": true
+            ]
           },
           {
             "title": {
