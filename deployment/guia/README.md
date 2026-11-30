@@ -36,3 +36,15 @@ Workers são serviços separados. Não habilita serviços pagos automaticamente.
 
 Quando o projeto antigo for encerrado, será necessário preparar outra configuração
 para servir o novo guia na raiz e redirecionar `/guia/*` para os endereços definitivos.
+
+## Carregamento
+
+Imagens, fontes, CSS e JavaScript públicos são reutilizados por até cinco minutos
+no navegador e no cache do Worker. A chave inclui o caminho e a versão da URL.
+HTML, dados em `/data/`, APIs ao vivo, erros e respostas privadas não entram nesse
+cache. Alterações em arquivos visuais sem mudar a URL podem levar até cinco
+minutos para aparecer.
+
+A capa utiliza versões WebP de 960 e 2560 pixels da mesma fotografia, conforme
+a largura da tela. O preload e o CSS selecionam a mesma versão para evitar
+baixar duas fotos. O original é preservado.

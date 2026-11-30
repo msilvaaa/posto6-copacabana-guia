@@ -47,3 +47,45 @@ test('preserves real SVG markup and self-closing tags',()=>{
 test('prefixes meta refresh redirects',()=>{
  assert.equal(rewriteText('<meta http-equiv="refresh" content="0; url=/pt/">'),'<meta http-equiv="refresh" content="0; url=/guia/pt/">');
 });
+
+function memoryCache() {
+ const entries=new Map();
+ return {entries,async match(key){return entries.get(key.url)?.clone();},async put(key,response){entries.set(key.url,response.clone());}};
+}
+test('reuses rewritten static assets at the edge and enables brief browser caching',async()=>{
+ const cache=memoryCache();let calls=0;
+ const fetcher=async()=>{calls++;return new Response('a{background:url(/assets/a.webp)}',{headers:{'content-type':'text/css','cache-control':'public, max-age=0, must-revalidate'}});};
+ const request=new Request('https://example.com/guia/home.css?v=2');
+ const first=await handle(request,fetcher,{cache});
+ assert.equal(first.headers.get('cache-control'),'public, max-age=300');
+ assert.equal(first.headers.get('x-guia-cache'),'MISS');
+ assert.match(await first.text(),/\/guia\/assets\/a.webp/);
+ const second=await handle(request,fetcher,{cache});
+ assert.equal(second.headers.get('x-guia-cache'),'HIT');assert.equal(calls,1);
+ assert.match(await second.text(),/\/guia\/assets\/a.webp/);
+ await handle(new Request('https://example.com/guia/home.css?v=3'),fetcher,{cache});assert.equal(calls,2);
+});
+test('HTML, data, live APIs, partial files and errors never enter the asset cache',async()=>{
+ const cache=memoryCache();let calls=0;
+ for(const path of ['/pt/','/data/weather.json','/data/script.js','/api/weather?refresh=1','/api/example.svg']) {
+  const request=new Request('https://example.com/guia'+path);
+  for(let i=0;i<2;i++) {
+   const response=await handle(request,async()=>{calls++;return new Response('{}',{headers:{'content-type':'application/json','cache-control':'no-store'}});},{cache});
+   assert.equal(response.headers.get('cache-control'),'no-store');
+  }
+ }
+ assert.equal(calls,10);assert.equal(cache.entries.size,0);
+ for(const status of [404,500])await handle(new Request('https://example.com/guia/missing.css'),async()=>new Response('error',{status}),{cache});
+ await handle(new Request('https://example.com/guia/a.webp',{headers:{Range:'bytes=0-20'}}),async()=>new Response('part',{status:206}),{cache});
+ for(const cc of ['private, max-age=300','no-store','no-cache'])await handle(new Request('https://example.com/guia/private.svg'),async()=>new Response('private',{headers:{'cache-control':cc}}),{cache});
+ await handle(new Request('https://example.com/guia/cookie.svg'),async()=>new Response('private',{headers:{'set-cookie':'x=y'}}),{cache});
+ assert.equal(cache.entries.size,0);
+});
+test('cache outages fall back to upstream and bodyless responses remain valid',async()=>{
+ const cache={async match(){throw Error('offline');},async put(){throw Error('offline');}};
+ assert.equal(await (await handle(new Request('https://example.com/guia/a.css'),async()=>new Response('ok'),{cache})).text(),'ok');
+ for(const status of [204,205,304]) {
+  const response=await handle(new Request('https://example.com/guia/a.css'),async()=>new Response(null,{status,headers:{'content-type':'text/css'}}),{cache});
+  assert.equal(response.status,status);assert.equal(await response.text(),'');
+ }
+});
