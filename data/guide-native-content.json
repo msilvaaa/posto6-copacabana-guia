@@ -1377,6 +1377,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Restaurante+Faraj%2C+Rua+Gomes+Carneiro%2C+131+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Marius",
+              "en": "Marius",
+              "es": "Marius"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://marius.com.br/home"
+              },
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
           }
         ]
       },
