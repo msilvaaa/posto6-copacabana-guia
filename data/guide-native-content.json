@@ -1598,26 +1598,26 @@
           },
           {
             "title": {
-              "pt": "Momo Gelato Ipanema",
-              "en": "Momo Gelato Ipanema",
-              "es": "Momo Gelato Ipanema"
+              "pt": "Momo Gelato",
+              "en": "Momo Gelato",
+              "es": "Momo Gelato"
             },
             "icon": "icecream",
             "country_flag": "🇮🇹",
             "items": [
               {
                 "text": {
-                  "pt": "Momo Gelato Ipanema",
-                  "en": "Momo Gelato Ipanema",
-                  "es": "Momo Gelato Ipanema"
+                  "pt": "Momo Gelato",
+                  "en": "Momo Gelato",
+                  "es": "Momo Gelato"
                 },
                 "href": "https://momogelato.com.br"
               },
               {
                 "text": {
-                  "pt": "Momo Gelato Ipanema",
-                  "en": "Momo Gelato Ipanema",
-                  "es": "Momo Gelato Ipanema"
+                  "pt": "Momo Gelato",
+                  "en": "Momo Gelato",
+                  "es": "Momo Gelato"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
               }
