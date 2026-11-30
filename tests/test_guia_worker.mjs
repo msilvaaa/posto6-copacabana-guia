@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import worker,{handle,rewriteText,UPSTREAM} from '../deployment/guia/worker.mjs';
@@ -33,4 +34,16 @@ test('Cloudflare module fetch accepts env as its second argument',async()=>{
  const old=globalThis.fetch;
  try {globalThis.fetch=async()=>new Response('ok');assert.equal(await (await worker.fetch(new Request('https://posto6copacabana.com.br/guia/a.png'),{})).text(),'ok');}
  finally {globalThis.fetch=old;}
+});
+
+test('preserves real SVG markup and self-closing tags',()=>{
+ for(const path of ['assets/flags/pt.svg','assets/flags/en-round.svg','assets/quality/wifi-blue.svg']) {
+  const source=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+  assert.equal(rewriteText(source),source,path);
+ }
+ const html='<img src="/assets/a.png"/><svg><path d="M0 0"/><use href="#x"/></svg>';
+ assert.equal(rewriteText(html),'<img src="/guia/assets/a.png"/><svg><path d="M0 0"/><use href="#x"/></svg>');
+});
+test('prefixes meta refresh redirects',()=>{
+ assert.equal(rewriteText('<meta http-equiv="refresh" content="0; url=/pt/">'),'<meta http-equiv="refresh" content="0; url=/guia/pt/">');
 });

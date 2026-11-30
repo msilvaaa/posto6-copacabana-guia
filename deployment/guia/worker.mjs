@@ -8,7 +8,9 @@ export function localPath(path) {
 export function rewriteText(text) {
   // Root-relative HTML attributes, JS strings/template literals, JSON and CSS strings.
   text = text.replaceAll(UPSTREAM + '/', '/');
-  text = text.replace(/(["'`])\/(?!\/)([^"'`\r\n]*?)\1/g, (_, quote, rest) => quote + localPath('/' + rest) + quote);
+  text = text.replace(/(["'`])\/(?![/>])([^"'`\r\n]*?)\1/g, (_, quote, rest) => quote + localPath('/' + rest) + quote);
+  // Refresh redirects must remain inside the guide, including without JavaScript.
+  text = text.replace(/(\bcontent=["']\s*\d+\s*;\s*url=)(\/[^"']*)/gi, (_, before, path) => before + localPath(path));
   // Unquoted CSS resource references.
   text = text.replace(/url\(\s*(\/[^\s)'"`]+)\s*\)/g, (_, path) => 'url(' + localPath(path) + ')');
   text = text.replace(/\bsrcset=("|')([^"']*)\1/gi, (_, quote, value) => 'srcset=' + quote + value.split(',').map(part => part.replace(/^(\s*)(\/\S+)/, (_, space, path) => space + localPath(path))).join(',') + quote);
