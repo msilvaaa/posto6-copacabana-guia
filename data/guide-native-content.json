@@ -1444,6 +1444,34 @@
         "sections": [
           {
             "title": {
+              "pt": "Eclipse Gastronomia",
+              "en": "Eclipse Gastronomia",
+              "es": "Eclipse Gastronomia"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://www.bareclipse.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://maps.app.goo.gl/RTr1c8roFyWEHoP67"
+              }
+            ],
+            "country_flag": "🇧🇷",
+            "inline_hours24": true
+          },
+          {
+            "title": {
               "pt": "Teva Deli",
               "en": "Teva Deli",
               "es": "Teva Deli"
@@ -1495,34 +1523,6 @@
               }
             ],
             "country_flag": "🇧🇷"
-          },
-          {
-            "title": {
-              "pt": "Eclipse Gastronomia",
-              "en": "Eclipse Gastronomia",
-              "es": "Eclipse Gastronomia"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://www.bareclipse.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://maps.app.goo.gl/RTr1c8roFyWEHoP67"
-              }
-            ],
-            "country_flag": "🇧🇷",
-            "inline_hours24": true
           },
           {
             "title": {
