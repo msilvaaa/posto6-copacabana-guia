@@ -104,7 +104,7 @@ def with_centered_content(source):
     if 'data-location-count="3"' in source:
         version = '20261127-supermarket-shopping-spacing'
     if 'class="information-services"' in source:
-        version = '20261127-bank-walking-symbols'
+        version = '20261130-information-services-alignment'
     if doc.all(lambda node: node.has('walking-distance-symbol') or (node.has('guide-icon-3d') and node.attrs.get('data-symbol') in ('people', 'footprints'))):
         version += '-white-indicators'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
