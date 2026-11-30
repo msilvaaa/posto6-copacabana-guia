@@ -254,6 +254,9 @@ def build_native(page, content, upgrades, photos):
             descriptions=[]
             for item in section['items']:
                 text = e(item['text'][lang])
+                if item.get('country_flag'):
+                    text += f' <span style="display:inline-block;font:14px/1 Arial,sans-serif;text-decoration:none">{e(item["country_flag"])}</span>'
+
                 if item.get('href'):
                     href = item.get('href_by_lang', {}).get(lang, item['href'])
                     external = ' target="_blank" rel="noopener noreferrer"' if href.startswith(('https://', 'http://')) else ''
