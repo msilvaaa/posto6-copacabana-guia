@@ -81,6 +81,7 @@ def with_centered_content(source):
         return source
     doc = parse(source)
     pair_place_links(doc)
+    has_place_pairs = bool(doc.all(lambda node: node.has('place-link-pair')))
     add_walking_symbols(doc)
     for link in doc.all(is_map_link):
         for label in link.all(lambda node: node.tag == 'span'):
@@ -99,18 +100,16 @@ def with_centered_content(source):
         panel.add(content)
     head = doc.all(lambda node: node.tag == 'head')[0]
     version = '20261127-wifi-copy-walking' if 'class="wifi-connection"' in source else '20261127-walking-symbols-sport'
-    if 'native-restaurant-card' in source:
-        version = '20261130-restaurant-column-alignment'
-    if 'data-location-count="3"' in source:
-        version = '20261127-supermarket-shopping-spacing'
     if 'class="information-services"' in source:
         version = '20261130-information-services-alignment'
+    if has_place_pairs:
+        version = '20261130-guide-link-columns'
     if doc.all(lambda node: node.has('walking-distance-symbol') or (node.has('guide-icon-3d') and node.attrs.get('data-symbol') in ('people', 'footprints'))):
         version += '-white-indicators'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
     if doc.all(lambda node: node.has('venue-name')):
         labels_version = '20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'
-        if 'native-restaurant-card' in source:
-            labels_version = '20261130-restaurant-column-alignment'
+        if has_place_pairs:
+            labels_version = '20261130-guide-link-columns'
         head.add(Node('script', {'src': '/venue-labels.js?v=' + labels_version, 'defer': None}))
     return doc.html()

@@ -1,19 +1,17 @@
 /* Shared lateral spacing, approved first on Location. */
 .guide-content { display:flow-root; width:100%; max-width:480px; margin-inline:auto; }
-.place-link-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 12px; align-items:start; }
+.place-link-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 clamp(12px, 4vw, 32px); align-items:start; }
 .place-website,.place-locations { min-width:0; }
 .place-locations>.belmonte-branches { grid-template-columns:1fr; }
 :is(.bakery-links,.bike-links)>.place-link-pair { grid-column:1 / -1; }
 .place-link-pair .native-link>span,.native-link>.venue-name { min-width:0; }
 .place-link-pair .native-link,.native-link:has(>.venue-name) { padding-inline:0; gap:4px; }
 .native-link>.venue-name { white-space:nowrap; font-size:var(--venue-label-size,16px); }
-.place-link-pair[data-stack-names] { grid-template-columns:1fr; }
+.place-link-pair .venue-name { white-space:normal; }
+.uniform-venue-labels .place-link-pair { --venue-label-size:14px; }
 html[data-guide-layout] .guide-content :is(.bank-links,.pharmacy-links,.fort-links,.gym-links,.bakery-links)[data-stack-venue-names] { grid-template-columns:1fr; }
 .bank-links[data-stack-venue-names] { grid-template-rows:none; grid-auto-flow:row; }
 .guide-content .native-restaurant-card { width:100%; max-width:none; }
-/* Use the same column starts for every restaurant, including when names wrap. */
-.native-restaurant-card .place-link-pair { column-gap:clamp(12px, 4vw, 32px); }
-.native-restaurant-card .place-link-pair .venue-name { white-space:normal; }
 .native-restaurant-card .place-link-pair .restaurant-country-flag { flex-shrink:0; }
 @media(min-width:1101px) {
  .guide-content .information-services>.illustrated-card { grid-template-columns:64px minmax(0,1fr); }
@@ -69,9 +67,8 @@ html[data-guide-layout] .guide-content .bank-links:not([data-stack-venue-names])
 .guide-content .information-services { column-gap:8px; }
 
 /* Match Shopping site/map columns, with branch details below each map name. */
-:root .native-card .place-link-pair:has([data-location-count="3"]) .venue-address { padding-inline-start:21px; white-space:nowrap; }
+:root .native-card .place-link-pair:has([data-location-count="3"]) .venue-address { padding-inline-start:21px; overflow-wrap:anywhere; }
 @media(max-width:600px) {
- .place-link-pair:has([data-location-count="3"]) { grid-template-columns:1fr; }
  html[data-fluid-frame] .guide-content .illustrated-card:has([data-location-count="3"]) .native-card-copy { grid-column:1 / -1; grid-row:2; }
  html[data-fluid-frame] .guide-content .illustrated-card:has([data-location-count="3"]) .native-icon { grid-row:1; }
 }
