@@ -774,6 +774,7 @@
                   "en": "24-hour ATM",
                   "es": "Cajero 24 horas"
                 },
+                "single_line": true,
                 "href": "https://maps.app.goo.gl/zHZBpfnEtmLZt9eZA",
                 "address": "Shopping Cassino Atlântico"
               },
