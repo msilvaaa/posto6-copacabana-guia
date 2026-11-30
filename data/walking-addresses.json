@@ -1,0 +1,50 @@
+{
+  "https://www.google.com/maps/search/?api=1&query=Braseiro+Colarinho+Arpoador%2C+Rua+Francisco+Otaviano%2C+30%2C+Rio+de+Janeiro+-+RJ": {
+    "coordinates": [
+      -43.190184013541,
+      -22.986704019358
+    ],
+    "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+    "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
+    "coordinates": [
+      -43.200700535998,
+      -22.986502518405
+    ],
+    "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+    "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Restaurante+Faraj%2C+Rua+Gomes+Carneiro%2C+131+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
+    "coordinates": [
+      -43.195176023615,
+      -22.984833010931
+    ],
+    "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+    "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Adega+do+Cesare%2C+Rua+Joaquim+Nabuco%2C+44+-+Copacabana%2C+Rio+de+Janeiro+-+RJ": {
+    "coordinates": [
+      -43.190514009069,
+      -22.985764994745
+    ],
+    "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+    "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ": {
+    "coordinates": [
+      -43.1663261,
+      -22.9620035
+    ],
+    "coordinate_source": "OpenStreetMap Nominatim POI",
+    "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Bacio+di+Latte%2C+R.+Francisco+Otaviano%2C+23+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-040": {
+    "coordinates": [
+      -43.189403825993,
+      -22.986839387094
+    ],
+    "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+    "verified_at": "2026-11-30"
+  }
+}

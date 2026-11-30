@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T19:24:33.480945+00:00",
+  "updated_at": "2026-11-30T18:33:52.710446+00:00",
   "origin": [
     -43.1919094,
     -22.9841532
@@ -156,7 +156,7 @@
       "walking_m": 773
     },
     "https://maps.app.goo.gl/Y66yZSYg1aVzcmH98": {
-      "label": "Casa de cambio — Shopping Cassino Atlântico",
+      "label": "Casa de cambio",
       "status": "walking",
       "coordinates": [
         -43.1893309,
@@ -166,7 +166,7 @@
       "walking_m": 433
     },
     "https://maps.app.goo.gl/kmV2KPYovArY2sfZ6": {
-      "label": "Oficina de Correos",
+      "label": "Correios",
       "status": "walking",
       "coordinates": [
         -43.1981313,
@@ -218,7 +218,7 @@
       "walking_m": 852
     },
     "https://maps.app.goo.gl/14bbzSfMGoZmZEFn7": {
-      "label": "Rua Francisco Sá, 35 — Copacabana",
+      "label": "Zona Sul",
       "status": "walking",
       "coordinates": [
         -43.1915368,
@@ -228,7 +228,7 @@
       "walking_m": 204
     },
     "https://maps.app.goo.gl/SvBjNeQGZ3u6SFXw8": {
-      "label": "Av. Nossa Senhora de Copacabana, 1369",
+      "label": "Zona Sul",
       "status": "walking",
       "coordinates": [
         -43.1900475,
@@ -238,7 +238,7 @@
       "walking_m": 455
     },
     "https://maps.app.goo.gl/fw5pwaBFojaXjtzg9": {
-      "label": "Av. Rainha Elisabeth, 325",
+      "label": "Zona Sul",
       "status": "walking",
       "coordinates": [
         -43.1926613,
@@ -329,6 +329,18 @@
     "https://maps.google.com/?q=Rio+Scenarium%2C+Rua+do+Lavradio%2C+20%2C+Centro%2C+Rio+de+Janeiro%2C+RJ": {
       "label": "Rio Scenarium",
       "status": "unresolved"
+    },
+    "https://www.google.com/maps/search/?api=1&query=Braseiro+Colarinho+Arpoador%2C+Rua+Francisco+Otaviano%2C+30%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "Braseiro Colarinho",
+      "status": "walking",
+      "coordinates": [
+        -43.190184013541,
+        -22.986704019358
+      ],
+      "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 334,
+      "walking_m": 412
     },
     "https://maps.app.goo.gl/EZtzSazB4E8xd2AaA": {
       "label": "Apetite Café",
@@ -468,6 +480,67 @@
       "straight_line_m": 90,
       "walking_m": 121
     },
+    "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9": {
+      "label": "Garota de Ipanema",
+      "status": "outside-radius",
+      "coordinates": [
+        -43.2030501,
+        -22.9852626
+      ],
+      "straight_line_m": 1147
+    },
+    "https://maps.app.goo.gl/BcNT46YCfMs1STnXA": {
+      "label": "Mercearia da Praça",
+      "status": "walking",
+      "coordinates": [
+        -43.1967116,
+        -22.9849179
+      ],
+      "straight_line_m": 499,
+      "walking_m": 733
+    },
+    "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "il Piccolo Cucina Bar",
+      "status": "outside-walking-radius",
+      "coordinates": [
+        -43.200700535998,
+        -22.986502518405
+      ],
+      "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 937,
+      "walking_m": 1095
+    },
+    "https://www.google.com/maps/search/?api=1&query=Restaurante+Faraj%2C+Rua+Gomes+Carneiro%2C+131+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "Restaurante Faraj",
+      "status": "walking",
+      "coordinates": [
+        -43.195176023615,
+        -22.984833010931
+      ],
+      "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 343,
+      "walking_m": 460
+    },
+    "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6": {
+      "label": "Gurumê",
+      "status": "outside-radius",
+      "coordinates": [
+        -43.2110776,
+        -22.982995
+      ],
+      "straight_line_m": 1966
+    },
+    "https://maps.app.goo.gl/NeD2CAwRcsbJ3yhg7": {
+      "label": "Boucherie",
+      "status": "outside-radius",
+      "coordinates": [
+        -43.2243437,
+        -22.9820541
+      ],
+      "straight_line_m": 3328
+    },
     "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA": {
       "label": "Famiglia Marinho",
       "status": "walking",
@@ -479,7 +552,7 @@
       "walking_m": 377
     },
     "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9": {
-      "label": "Pasta &amp; Vino",
+      "label": "Pasta & Vino",
       "status": "walking",
       "coordinates": [
         -43.1916572,
@@ -487,6 +560,28 @@
       ],
       "straight_line_m": 102,
       "walking_m": 190
+    },
+    "https://maps.app.goo.gl/DMedjYZGDtrSosbU7": {
+      "label": "Venga",
+      "status": "walking",
+      "coordinates": [
+        -43.1900944,
+        -22.9828892
+      ],
+      "straight_line_m": 233,
+      "walking_m": 329
+    },
+    "https://www.google.com/maps/search/?api=1&query=Adega+do+Cesare%2C+Rua+Joaquim+Nabuco%2C+44+-+Copacabana%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "Adega do Cesare",
+      "status": "walking",
+      "coordinates": [
+        -43.190514009069,
+        -22.985764994745
+      ],
+      "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 229,
+      "walking_m": 307
     },
     "https://maps.app.goo.gl/ZRR6PTDNYgW7uhH58": {
       "label": "TT Burger",
@@ -498,15 +593,6 @@
       "straight_line_m": 372,
       "walking_m": 427
     },
-    "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9": {
-      "label": "Garota de Ipanema",
-      "status": "outside-radius",
-      "coordinates": [
-        -43.2030501,
-        -22.9852626
-      ],
-      "straight_line_m": 1147
-    },
     "https://maps.app.goo.gl/RTr1c8roFyWEHoP67": {
       "label": "Eclipse Gastronomia",
       "status": "walking",
@@ -517,15 +603,28 @@
       "straight_line_m": 161,
       "walking_m": 188
     },
-    "https://maps.app.goo.gl/DMedjYZGDtrSosbU7": {
-      "label": "Venga",
+    "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "Marius",
+      "status": "outside-radius",
+      "coordinates": [
+        -43.1663261,
+        -22.9620035
+      ],
+      "coordinate_source": "OpenStreetMap Nominatim POI",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 3595
+    },
+    "https://www.google.com/maps/search/?api=1&query=Bacio+di+Latte%2C+R.+Francisco+Otaviano%2C+23+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-040": {
+      "label": "Bacio di Latte",
       "status": "walking",
       "coordinates": [
-        -43.1900944,
-        -22.9828892
+        -43.189403825993,
+        -22.986839387094
       ],
-      "straight_line_m": 233,
-      "walking_m": 329
+      "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
+      "verified_at": "2026-11-30",
+      "straight_line_m": 394,
+      "walking_m": 553
     },
     "https://www.google.com/maps/place/Confeitaria+Colombo+Caf%C3%A9+do+Forte/@-22.9857406,-43.1892754,17z/data=!4m6!3m5!1s0x9bd53b79e1f099:0x73e72ea34289d9a6!8m2!3d-22.9857406!4d-43.1866951!16s%2Fg%2F1ptwt7kll?entry=tts&g_ep=EgoyMDI1MTEwNS4wIPu8ASoASAFQAw%3D%3D&skid=737ba8e3-700d-4ab0-a43a-ef25ca7384f2": {
       "label": "Confeitaria Colombo",

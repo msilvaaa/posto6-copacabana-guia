@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = [-43.1919094, -22.9841532]  # longitude, latitude: apartment
 DESTINATION = ROOT / 'data/walking-distances.json'
+VERIFIED = json.loads((ROOT / 'data/walking-addresses.json').read_text())
 AGENT = 'Posto6GuestGuide/1.0 (walking-distance-maintenance)'
 
 
@@ -32,6 +33,10 @@ def air_distance(point):
 def resolve(pair):
     href, label = pair
     result = {'label': label, 'status': 'unresolved'}
+    if href in VERIFIED:
+        result.update(VERIFIED[href])
+        result.update(straight_line_m=round(air_distance(result['coordinates'])), status='outside-radius')
+        return href, result
     try:
         with fetch(href) as response:
             final = urllib.parse.unquote(response.geturl())
