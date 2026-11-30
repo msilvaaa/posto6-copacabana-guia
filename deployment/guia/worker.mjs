@@ -17,6 +17,8 @@ export function rewriteText(text) {
   return text;
 }
 // Cache only public visual assets. HTML, saved data and live APIs retain their freshness.
+const STATIC_TYPE = /text\/css|javascript|image\/|font\/|application\/(?:octet-stream|font|vnd\.ms-fontobject)/i;
+const CACHE_REVISION = '20261130-performance-v2';
 const STATIC_ASSET = /\.(?:css|m?js|svg|webp|avif|png|jpe?g|gif|ico|woff2?|ttf|otf)$/i;
 export async function handle(request, fetcher = fetch, options = {}) {
   const url = new URL(request.url);
@@ -28,11 +30,13 @@ export async function handle(request, fetcher = fetch, options = {}) {
   const target = new URL(url.pathname.slice(PREFIX.length) + url.search, UPSTREAM);
   const cacheable = request.method === 'GET' && STATIC_ASSET.test(target.pathname) && !/^\/(?:api|data)\//.test(target.pathname) && !request.headers.has('range');
   const cache = cacheable ? options.cache : null;
-  const cacheKey = new Request(url.href, {method:'GET'});
+  const cacheUrl = new URL(url);
+  cacheUrl.searchParams.set('__guia_cache', CACHE_REVISION);
+  const cacheKey = new Request(cacheUrl.href, {method:'GET'});
   if (cache) {
     try {
       const cached = await cache.match(cacheKey);
-      if (cached) {
+      if (cached && STATIC_TYPE.test(cached.headers.get('content-type') || '')) {
         const hit = new Response(cached.body, cached);
         hit.headers.set('x-guia-cache', 'HIT');
         return hit;
@@ -62,7 +66,7 @@ export async function handle(request, fetcher = fetch, options = {}) {
     body = rewriteText(await upstream.text());
     for (const name of ['content-length','content-encoding','etag','content-md5']) responseHeaders.delete(name);
   }
-  const canStore = cacheable && upstream.status === 200 && !/no-store|private|no-cache/i.test(responseHeaders.get('cache-control') || '') && !upstream.headers.has('set-cookie');
+  const canStore = cacheable && STATIC_TYPE.test(type) && upstream.status === 200 && !/no-store|private|no-cache/i.test(responseHeaders.get('cache-control') || '') && !upstream.headers.has('set-cookie');
   if (canStore) responseHeaders.set('cache-control', 'public, max-age=300');
   const response = new Response(body, {status:upstream.status, headers:responseHeaders});
   if (cache && canStore) {
