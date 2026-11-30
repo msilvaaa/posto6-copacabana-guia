@@ -595,9 +595,9 @@
               },
               {
                 "text": {
-                  "pt": "Grátis às terças, exceto feriados. Valores do guia: R$ 10 (inteira) e R$ 5 (meia-entrada). Só dinheiro.",
-                  "en": "Free on Tuesdays, except holidays. Guide prices: R$10 (full) and R$5 (reduced). Cash only.",
-                  "es": "Gratis los martes, excepto festivos. Precios de referencia: R$10 (general) y R$5 (reducida). Solo efectivo."
+                  "pt": "Grátis às terças, exceto feriados.",
+                  "en": "Free on Tuesdays, except holidays.",
+                  "es": "Gratis los martes, excepto festivos."
                 }
               }
             ]
@@ -620,9 +620,9 @@
               },
               {
                 "text": {
-                  "pt": "Todos os dias, das 8h30 às 20h. Valores do guia: R$ 85 (adultos) e R$ 42 (crianças). Pagamento: on-line, cartão, Pix ou dinheiro.",
-                  "en": "Daily, 8:30 am–8 pm. Guide prices: R$85 (adults), R$42 (children). Pay online, by card, PIX or cash.",
-                  "es": "Todos los días, de 8:30 a 20:00. Precios de referencia: R$85 (adultos), R$42 (niños). Pago en línea, con tarjeta, PIX o efectivo."
+                  "pt": "Todos os dias, das 8h30 às 20h.",
+                  "en": "Daily, 8:30 am–8 pm.",
+                  "es": "Todos los días, de 8:30 a 20:00."
                 }
               }
             ]
