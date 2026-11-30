@@ -1404,6 +1404,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Gurumê",
+              "en": "Gurumê",
+              "es": "Gurumê"
+            },
+            "icon": "food",
+            "country_flag": "🇯🇵",
+            "items": [
+              {
+                "text": {
+                  "pt": "Gurumê",
+                  "en": "Gurumê",
+                  "es": "Gurumê"
+                },
+                "href": "https://www.gurume.com.br/tabs/cardapio"
+              },
+              {
+                "text": {
+                  "pt": "Gurumê",
+                  "en": "Gurumê",
+                  "es": "Gurumê"
+                },
+                "href": "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6"
+              }
+            ]
           }
         ]
       },
