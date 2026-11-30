@@ -1542,6 +1542,33 @@
             "icon": "icecream",
             "heading_only": true,
             "items": []
+          },
+          {
+            "title": {
+              "pt": "Bacio di Latte",
+              "en": "Bacio di Latte",
+              "es": "Bacio di Latte"
+            },
+            "icon": "icecream",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Bacio di Latte",
+                  "en": "Bacio di Latte",
+                  "es": "Bacio di Latte"
+                },
+                "href": "https://loja.baciodilatte.com.br"
+              },
+              {
+                "text": {
+                  "pt": "Bacio di Latte",
+                  "en": "Bacio di Latte",
+                  "es": "Bacio di Latte"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Bacio+di+Latte%2C+R.+Francisco+Otaviano%2C+23+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-040"
+              }
+            ]
           }
         ]
       }
