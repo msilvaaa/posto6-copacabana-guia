@@ -1137,23 +1137,6 @@
           },
           {
             "title": {
-              "pt": "Serviço de entrega",
-              "en": "Delivery services",
-              "es": "Servicio de entrega"
-            },
-            "icon": "parcel",
-            "items": [
-              {
-                "text": {
-                  "pt": "Retire na portaria pedidos de restaurantes, farmácias e aplicativos. O condomínio não permite a entrada de entregadores.",
-                  "en": "Collect restaurant, pharmacy and app orders at reception. Delivery personnel may not enter the building.",
-                  "es": "Recoge en la portería los pedidos de restaurantes, farmacias y apps. No se permite la entrada de repartidores al edificio."
-                }
-              }
-            ]
-          },
-          {
-            "title": {
               "pt": "Garota de Ipanema",
               "en": "Garota de Ipanema",
               "es": "Garota de Ipanema"
@@ -1178,6 +1161,23 @@
               }
             ],
             "country_flag": "🇧🇷"
+          },
+          {
+            "title": {
+              "pt": "Serviço de entrega",
+              "en": "Delivery services",
+              "es": "Servicio de entrega"
+            },
+            "icon": "parcel",
+            "items": [
+              {
+                "text": {
+                  "pt": "Retire na portaria pedidos de restaurantes, farmácias e aplicativos. O condomínio não permite a entrada de entregadores.",
+                  "en": "Collect restaurant, pharmacy and app orders at reception. Delivery personnel may not enter the building.",
+                  "es": "Recoge en la portería los pedidos de restaurantes, farmacias y apps. No se permite la entrada de repartidores al edificio."
+                }
+              }
+            ]
           }
         ]
       },
@@ -1218,6 +1218,33 @@
           },
           {
             "title": {
+              "pt": "Adega do Cesare",
+              "en": "Adega do Cesare",
+              "es": "Adega do Cesare"
+            },
+            "icon": "food",
+            "country_flag": "🇵🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Adega do Cesare",
+                  "en": "Adega do Cesare",
+                  "es": "Adega do Cesare"
+                },
+                "href": "https://www.instagram.com/adegadocesare/"
+              },
+              {
+                "text": {
+                  "pt": "Adega do Cesare",
+                  "en": "Adega do Cesare",
+                  "es": "Adega do Cesare"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Adega+do+Cesare%2C+Rua+Joaquim+Nabuco%2C+44+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "il Piccolo Cucina Bar",
               "en": "il Piccolo Cucina Bar",
               "es": "il Piccolo Cucina Bar"
@@ -1242,6 +1269,60 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Famiglia Marinho",
+              "en": "Famiglia Marinho",
+              "es": "Famiglia Marinho"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://www.famigliamarinho.com/"
+              },
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
+              }
+            ],
+            "country_flag": "🇮🇹"
+          },
+          {
+            "title": {
+              "pt": "Pasta & Vino",
+              "en": "Pasta & Vino",
+              "es": "Pasta & Vino"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Pasta & Vino",
+                  "en": "Pasta & Vino",
+                  "es": "Pasta & Vino"
+                },
+                "href": "https://pastaevino.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Pasta & Vino",
+                  "en": "Pasta & Vino",
+                  "es": "Pasta & Vino"
+                },
+                "href": "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9"
+              }
+            ],
+            "country_flag": "🇮🇹"
           },
           {
             "title": {
@@ -1326,60 +1407,6 @@
           },
           {
             "title": {
-              "pt": "Famiglia Marinho",
-              "en": "Famiglia Marinho",
-              "es": "Famiglia Marinho"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://www.famigliamarinho.com/"
-              },
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
-              }
-            ],
-            "country_flag": "🇮🇹"
-          },
-          {
-            "title": {
-              "pt": "Pasta & Vino",
-              "en": "Pasta & Vino",
-              "es": "Pasta & Vino"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Pasta & Vino",
-                  "en": "Pasta & Vino",
-                  "es": "Pasta & Vino"
-                },
-                "href": "https://pastaevino.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Pasta & Vino",
-                  "en": "Pasta & Vino",
-                  "es": "Pasta & Vino"
-                },
-                "href": "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9"
-              }
-            ],
-            "country_flag": "🇮🇹"
-          },
-          {
-            "title": {
               "pt": "Venga",
               "en": "Venga",
               "es": "Venga"
@@ -1404,33 +1431,6 @@
               }
             ],
             "country_flag": "🇪🇸"
-          },
-          {
-            "title": {
-              "pt": "Adega do Cesare",
-              "en": "Adega do Cesare",
-              "es": "Adega do Cesare"
-            },
-            "icon": "food",
-            "country_flag": "🇵🇹",
-            "items": [
-              {
-                "text": {
-                  "pt": "Adega do Cesare",
-                  "en": "Adega do Cesare",
-                  "es": "Adega do Cesare"
-                },
-                "href": "https://www.instagram.com/adegadocesare/"
-              },
-              {
-                "text": {
-                  "pt": "Adega do Cesare",
-                  "en": "Adega do Cesare",
-                  "es": "Adega do Cesare"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Adega+do+Cesare%2C+Rua+Joaquim+Nabuco%2C+44+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
-              }
-            ]
           }
         ]
       },
@@ -1469,33 +1469,6 @@
             ],
             "country_flag": "🇧🇷",
             "inline_hours24": true
-          },
-          {
-            "title": {
-              "pt": "Teva Deli",
-              "en": "Teva Deli",
-              "es": "Teva Deli"
-            },
-            "icon": "leaf",
-            "items": [
-              {
-                "text": {
-                  "pt": "Teva Deli",
-                  "en": "Teva Deli",
-                  "es": "Teva Deli"
-                },
-                "href": "https://www.instagram.com/tevadelivegetal/"
-              },
-              {
-                "text": {
-                  "pt": "Teva Deli",
-                  "en": "Teva Deli",
-                  "es": "Teva Deli"
-                },
-                "href": "https://maps.app.goo.gl/icJQ7DifDgEB9HAk8"
-              }
-            ],
-            "venue_symbol": "🌱"
           },
           {
             "title": {
@@ -1550,6 +1523,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Teva Deli",
+              "en": "Teva Deli",
+              "es": "Teva Deli"
+            },
+            "icon": "leaf",
+            "items": [
+              {
+                "text": {
+                  "pt": "Teva Deli",
+                  "en": "Teva Deli",
+                  "es": "Teva Deli"
+                },
+                "href": "https://www.instagram.com/tevadelivegetal/"
+              },
+              {
+                "text": {
+                  "pt": "Teva Deli",
+                  "en": "Teva Deli",
+                  "es": "Teva Deli"
+                },
+                "href": "https://maps.app.goo.gl/icJQ7DifDgEB9HAk8"
+              }
+            ],
+            "venue_symbol": "🌱"
           },
           {
             "title": {
