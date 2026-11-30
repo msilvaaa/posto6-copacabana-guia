@@ -268,8 +268,17 @@ def build_native(page, content, upgrades, photos):
                     label_attributes = f' title="{e(full_label)}" aria-label="{e(full_label)}"' if full_label else ''
                     label_class = ' class="venue-name"' if item.get('single_line') else ''
                     nodes.append(f'<a class="native-link" href="{e(href)}"{location_count}{label_attributes}{external}>{telephone_icon() if href.startswith("tel:") else icon("pin") if href.startswith(("https://maps", "https://www.google.com/maps", "https://google.com/maps")) else app_icon() if href.startswith(("https://", "http://")) else ""}<span{label_class}>{text}</span></a>')
-                    if item.get('address'):
-                        nodes[-1] = '<div class="venue-reference">' + nodes[-1] + f'<p class="native-description venue-address">{e(item["address"])}</p></div>'
+                    caption = item.get('address')
+                    if item.get('walking_caption'):
+                        distance = json.loads((Path(__file__).resolve().parents[1] / 'data/walking-distances.json').read_text())['destinations'].get(href, {}).get('walking_m')
+                        if isinstance(distance, (int, float)) and distance > 0:
+                            km = format(distance / 1000, '.3f')
+                            if lang in ('pt', 'es'): km = km.replace('.', ',')
+                            caption = {'pt':f'≈ {km} km a pé','en':f'≈ {km} km walk','es':f'≈ {km} km a pie'}[lang]
+                        else:
+                            caption = None
+                    if caption:
+                        nodes[-1] = '<div class="venue-reference">' + nodes[-1] + f'<p class="native-description venue-address">{e(caption)}</p></div>'
                 else:
                     walking_attr = f' data-walking-destination="{e(item["walking_destination"])}"' if item.get("walking_destination") else ""
                     description=f'<p class="{copy_class}"{walking_attr}>{text}</p>'
