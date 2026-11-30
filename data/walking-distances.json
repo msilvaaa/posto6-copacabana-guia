@@ -155,15 +155,15 @@
       "straight_line_m": 470,
       "walking_m": 773
     },
-    "https://maps.app.goo.gl/Y66yZSYg1aVzcmH98": {
+    "https://maps.app.goo.gl/zHZBpfnEtmLZt9eZA": {
       "label": "Casa de cambio",
       "status": "walking",
       "coordinates": [
-        -43.1893309,
-        -22.9856074
+        -43.1895148,
+        -22.9864681
       ],
-      "straight_line_m": 310,
-      "walking_m": 433
+      "straight_line_m": 355,
+      "walking_m": 495
     },
     "https://maps.app.goo.gl/kmV2KPYovArY2sfZ6": {
       "label": "Correios",
