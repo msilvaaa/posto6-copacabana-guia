@@ -644,6 +644,15 @@
       ],
       "status": "walking",
       "walking_m": 548
+    },
+    "https://www.google.com/maps/search/?api=1&query=La+Parisiense%2C+R.+Francisco+S%C3%A1%2C+51+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-001": {
+      "label": "La Parisiense — Rua Francisco Sá, 51",
+      "coordinates": [
+        -43.192220983651,
+        -22.983359011348
+      ],
+      "walking_m": 190,
+      "status": "walking"
     }
   }
 }
