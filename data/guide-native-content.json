@@ -1143,6 +1143,33 @@
                 }
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Garota de Ipanema",
+              "en": "Garota de Ipanema",
+              "es": "Garota de Ipanema"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Garota de Ipanema",
+                  "en": "Garota de Ipanema",
+                  "es": "Garota de Ipanema"
+                },
+                "href": "https://www.instagram.com/restaurantesgarota/"
+              },
+              {
+                "text": {
+                  "pt": "Garota de Ipanema",
+                  "en": "Garota de Ipanema",
+                  "es": "Garota de Ipanema"
+                },
+                "href": "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9"
+              }
+            ],
+            "country_flag": "🇧🇷"
           }
         ]
       },
@@ -1430,33 +1457,6 @@
                   "es": "TT Burger"
                 },
                 "href": "https://maps.app.goo.gl/ZRR6PTDNYgW7uhH58"
-              }
-            ],
-            "country_flag": "🇧🇷"
-          },
-          {
-            "title": {
-              "pt": "Garota de Ipanema",
-              "en": "Garota de Ipanema",
-              "es": "Garota de Ipanema"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Garota de Ipanema",
-                  "en": "Garota de Ipanema",
-                  "es": "Garota de Ipanema"
-                },
-                "href": "https://www.instagram.com/restaurantesgarota/"
-              },
-              {
-                "text": {
-                  "pt": "Garota de Ipanema",
-                  "en": "Garota de Ipanema",
-                  "es": "Garota de Ipanema"
-                },
-                "href": "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9"
               }
             ],
             "country_flag": "🇧🇷"
