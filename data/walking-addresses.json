@@ -54,5 +54,13 @@
     ],
     "coordinate_source": "ArcGIS PointAddress score 100",
     "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=La+Parisiense%2C+R.+Francisco+S%C3%A1%2C+51+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-001": {
+    "coordinates": [
+      -43.192220983651,
+      -22.983359011348
+    ],
+    "coordinate_source": "ArcGIS PointAddress",
+    "verified_at": "2026-11-30"
   }
 }
