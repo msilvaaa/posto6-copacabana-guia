@@ -1595,6 +1595,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Bacio+di+Latte%2C+R.+Francisco+Otaviano%2C+23+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-040"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Momo Gelato Ipanema",
+              "en": "Momo Gelato Ipanema",
+              "es": "Momo Gelato Ipanema"
+            },
+            "icon": "icecream",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Momo Gelato Ipanema",
+                  "en": "Momo Gelato Ipanema",
+                  "es": "Momo Gelato Ipanema"
+                },
+                "href": "https://momogelato.com.br"
+              },
+              {
+                "text": {
+                  "pt": "Momo Gelato Ipanema",
+                  "en": "Momo Gelato Ipanema",
+                  "es": "Momo Gelato Ipanema"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
+              }
+            ]
           }
         ]
       }
