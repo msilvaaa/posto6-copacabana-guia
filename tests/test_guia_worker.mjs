@@ -89,3 +89,11 @@ test('cache outages fall back to upstream and bodyless responses remain valid',a
   assert.equal(response.status,status);assert.equal(await response.text(),'');
  }
 });
+
+test('Pages HTML fallbacks for missing assets never poison the static cache',async()=>{
+ const cache=memoryCache();const request=new Request('https://example.com/guia/new-photo.webp');
+ await handle(request,async()=>new Response('<meta http-equiv="refresh" content="0; url=/pt/">',{headers:{'content-type':'text/html'}}),{cache});
+ assert.equal(cache.entries.size,0);
+ const response=await handle(request,async()=>new Response('photo',{headers:{'content-type':'image/webp'}}),{cache});
+ assert.equal(await response.text(),'photo');assert.equal(cache.entries.size,1);
+});
