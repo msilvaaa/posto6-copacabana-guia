@@ -135,15 +135,15 @@
       "straight_line_m": 809,
       "walking_m": 1047
     },
-    "https://maps.app.goo.gl/LfBjDrsDpUoKh34t6": {
+    "https://maps.app.goo.gl/H6MWXrxgMsnLVUeG7": {
       "label": "Banco do Brasil",
       "status": "walking",
       "coordinates": [
-        -43.1910039,
-        -22.9830915
+        -43.191114,
+        -22.9832474
       ],
-      "straight_line_m": 150,
-      "walking_m": 259
+      "straight_line_m": 130,
+      "walking_m": 257
     },
     "https://maps.app.goo.gl/6voiU2QM6yEgBB7SA": {
       "label": "Caixa Econômica Federal",
