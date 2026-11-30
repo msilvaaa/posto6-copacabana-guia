@@ -1413,6 +1413,33 @@
               }
             ],
             "country_flag": "🇪🇸"
+          },
+          {
+            "title": {
+              "pt": "Adega do Cesare",
+              "en": "Adega do Cesare",
+              "es": "Adega do Cesare"
+            },
+            "icon": "food",
+            "country_flag": "🇵🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Adega do Cesare",
+                  "en": "Adega do Cesare",
+                  "es": "Adega do Cesare"
+                },
+                "href": "https://www.instagram.com/adegadocesare/"
+              },
+              {
+                "text": {
+                  "pt": "Adega do Cesare",
+                  "en": "Adega do Cesare",
+                  "es": "Adega do Cesare"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Adega+do+Cesare%2C+Rua+Joaquim+Nabuco%2C+44+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
           }
         ]
       },
