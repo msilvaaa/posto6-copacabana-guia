@@ -302,7 +302,10 @@ def build_native(page, content, upgrades, photos):
             if page['image']['src'].endswith('-12.jpg'):
                 links=''.join(node for node in nodes if node.startswith('<a '))
                 flag = f' <span class="restaurant-country-flag" style="display:inline-block;font:14px/1 Arial,sans-serif;vertical-align:middle;margin-left:4px">{e(section["country_flag"])}</span>' if section.get("country_flag") else ""
-                if flag: links = links.replace("</a>", flag + "</a>", 1)
+                if flag:
+                    links = links.replace('<a ', '<a style="text-decoration:none" ', 1)
+                    links = links.replace('<span', '<span style="text-decoration:underline;text-underline-offset:3px"', 1)
+                    links = links.replace("</a>", flag + "</a>", 1)
                 parts.append(f'<section class="native-card native-restaurant-card"><h2 class="native-title-text">{e(section["title"][lang])}</h2>{links}{"".join(descriptions)}</section>')
                 continue
             if page['image']['src'].endswith('-11.jpg') and section['icon']=='bread' and len(nodes)>1:
