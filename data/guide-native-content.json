@@ -1129,60 +1129,6 @@
           },
           {
             "title": {
-              "pt": "Famiglia Marinho",
-              "en": "Famiglia Marinho",
-              "es": "Famiglia Marinho"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://www.famigliamarinho.com/"
-              },
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
-              }
-            ],
-            "country_flag": "🇮🇹"
-          },
-          {
-            "title": {
-              "pt": "Pasta & Vino",
-              "en": "Pasta & Vino",
-              "es": "Pasta & Vino"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Pasta & Vino",
-                  "en": "Pasta & Vino",
-                  "es": "Pasta & Vino"
-                },
-                "href": "https://pastaevino.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Pasta & Vino",
-                  "en": "Pasta & Vino",
-                  "es": "Pasta & Vino"
-                },
-                "href": "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9"
-              }
-            ],
-            "country_flag": "🇮🇹"
-          },
-          {
-            "title": {
               "pt": "Serviço de entrega",
               "en": "Delivery services",
               "es": "Servicio de entrega"
@@ -1342,17 +1288,61 @@
                 "href": "https://maps.app.goo.gl/NeD2CAwRcsbJ3yhg7"
               }
             ]
-          }
-        ]
-      },
-      {
-        "title": {
-          "pt": "Outras opções",
-          "en": "Other options",
-          "es": "Otras opciones"
-        },
-        "tile": 2,
-        "sections": [
+          },
+          {
+            "title": {
+              "pt": "Famiglia Marinho",
+              "en": "Famiglia Marinho",
+              "es": "Famiglia Marinho"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://www.famigliamarinho.com/"
+              },
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
+              }
+            ],
+            "country_flag": "🇮🇹"
+          },
+          {
+            "title": {
+              "pt": "Pasta & Vino",
+              "en": "Pasta & Vino",
+              "es": "Pasta & Vino"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Pasta & Vino",
+                  "en": "Pasta & Vino",
+                  "es": "Pasta & Vino"
+                },
+                "href": "https://pastaevino.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Pasta & Vino",
+                  "en": "Pasta & Vino",
+                  "es": "Pasta & Vino"
+                },
+                "href": "https://maps.app.goo.gl/QSqNE4KcNhkpK4nY9"
+              }
+            ],
+            "country_flag": "🇮🇹"
+          },
           {
             "title": {
               "pt": "Venga",
@@ -1379,7 +1369,17 @@
               }
             ],
             "country_flag": "🇪🇸"
-          },
+          }
+        ]
+      },
+      {
+        "title": {
+          "pt": "Outras opções",
+          "en": "Other options",
+          "es": "Otras opciones"
+        },
+        "tile": 2,
+        "sections": [
           {
             "title": {
               "pt": "Teva Deli",
