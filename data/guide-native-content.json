@@ -1210,88 +1210,6 @@
         "sections": [
           {
             "title": {
-              "pt": "TT Burger",
-              "en": "TT Burger",
-              "es": "TT Burger"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "TT Burger",
-                  "en": "TT Burger",
-                  "es": "TT Burger"
-                },
-                "href": "https://ttburger.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "TT Burger",
-                  "en": "TT Burger",
-                  "es": "TT Burger"
-                },
-                "href": "https://maps.app.goo.gl/ZRR6PTDNYgW7uhH58"
-              }
-            ],
-            "country_flag": "🇧🇷"
-          },
-          {
-            "title": {
-              "pt": "Garota de Ipanema",
-              "en": "Garota de Ipanema",
-              "es": "Garota de Ipanema"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Garota de Ipanema",
-                  "en": "Garota de Ipanema",
-                  "es": "Garota de Ipanema"
-                },
-                "href": "https://www.instagram.com/restaurantesgarota/"
-              },
-              {
-                "text": {
-                  "pt": "Garota de Ipanema",
-                  "en": "Garota de Ipanema",
-                  "es": "Garota de Ipanema"
-                },
-                "href": "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9"
-              }
-            ],
-            "country_flag": "🇧🇷"
-          },
-          {
-            "title": {
-              "pt": "Eclipse Gastronomia",
-              "en": "Eclipse Gastronomia",
-              "es": "Eclipse Gastronomia"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://www.bareclipse.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://maps.app.goo.gl/RTr1c8roFyWEHoP67"
-              }
-            ],
-            "country_flag": "🇧🇷",
-            "inline_hours24": true
-          },
-          {
-            "title": {
               "pt": "Mercearia da Praça",
               "en": "Mercearia da Praça",
               "es": "Mercearia da Praça"
@@ -1368,33 +1286,6 @@
                   "es": "Restaurante Faraj"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Restaurante+Faraj%2C+Rua+Gomes+Carneiro%2C+131+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
-              }
-            ]
-          },
-          {
-            "title": {
-              "pt": "Marius",
-              "en": "Marius",
-              "es": "Marius"
-            },
-            "icon": "food",
-            "country_flag": "🇧🇷",
-            "items": [
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://marius.com.br/home"
-              },
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
           },
@@ -1515,6 +1406,115 @@
               }
             ],
             "venue_symbol": "🌱"
+          },
+          {
+            "title": {
+              "pt": "TT Burger",
+              "en": "TT Burger",
+              "es": "TT Burger"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "TT Burger",
+                  "en": "TT Burger",
+                  "es": "TT Burger"
+                },
+                "href": "https://ttburger.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "TT Burger",
+                  "en": "TT Burger",
+                  "es": "TT Burger"
+                },
+                "href": "https://maps.app.goo.gl/ZRR6PTDNYgW7uhH58"
+              }
+            ],
+            "country_flag": "🇧🇷"
+          },
+          {
+            "title": {
+              "pt": "Garota de Ipanema",
+              "en": "Garota de Ipanema",
+              "es": "Garota de Ipanema"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Garota de Ipanema",
+                  "en": "Garota de Ipanema",
+                  "es": "Garota de Ipanema"
+                },
+                "href": "https://www.instagram.com/restaurantesgarota/"
+              },
+              {
+                "text": {
+                  "pt": "Garota de Ipanema",
+                  "en": "Garota de Ipanema",
+                  "es": "Garota de Ipanema"
+                },
+                "href": "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9"
+              }
+            ],
+            "country_flag": "🇧🇷"
+          },
+          {
+            "title": {
+              "pt": "Eclipse Gastronomia",
+              "en": "Eclipse Gastronomia",
+              "es": "Eclipse Gastronomia"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://www.bareclipse.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://maps.app.goo.gl/RTr1c8roFyWEHoP67"
+              }
+            ],
+            "country_flag": "🇧🇷",
+            "inline_hours24": true
+          },
+          {
+            "title": {
+              "pt": "Marius",
+              "en": "Marius",
+              "es": "Marius"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://marius.com.br/home"
+              },
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
           }
         ]
       }
