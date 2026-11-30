@@ -1123,15 +1123,9 @@
                   "es": "Galetos Copa Rio"
                 },
                 "href": "https://maps.app.goo.gl/BRMtrQuKAoKnMoR3A"
-              },
-              {
-                "text": {
-                  "pt": "A 60 metros.",
-                  "en": "60 metres away.",
-                  "es": "A 60 metros."
-                }
               }
-            ]
+            ],
+            "country_flag": "🇧🇷"
           },
           {
             "title": {
@@ -1157,7 +1151,8 @@
                 },
                 "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
               }
-            ]
+            ],
+            "country_flag": "🇮🇹"
           },
           {
             "title": {
@@ -1322,7 +1317,8 @@
                 },
                 "href": "https://maps.app.goo.gl/BcNT46YCfMs1STnXA"
               }
-            ]
+            ],
+            "country_flag": "🇵🇹"
           }
         ]
       },
@@ -1358,7 +1354,8 @@
                 },
                 "href": "https://maps.app.goo.gl/DMedjYZGDtrSosbU7"
               }
-            ]
+            ],
+            "country_flag": "🇪🇸"
           },
           {
             "title": {
