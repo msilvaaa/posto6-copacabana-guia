@@ -46,5 +46,13 @@
     ],
     "coordinate_source": "ArcGIS World Geocoding, PointAddress, score 100",
     "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=P%C3%A3o+de+A%C3%A7%C3%BAcar%2C+Av.+Nossa+Sra.+de+Copacabana%2C+1162+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22070-011": {
+    "coordinates": [
+      -43.191221022602,
+      -22.980544074895
+    ],
+    "coordinate_source": "ArcGIS PointAddress score 100",
+    "verified_at": "2026-11-30"
   }
 }
