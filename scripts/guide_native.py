@@ -307,7 +307,8 @@ def build_native(page, content, upgrades, photos):
                     links = links.replace('<span', '<span style="text-decoration:underline;text-underline-offset:3px"', 1)
                     links = links.replace("</a>", flag + "</a>", 1)
                 if section.get('inline_hours24'):
-                    links = links.replace('</a>', '<small class="restaurant-inline-hours" style="font:11px/1.2 Arial,sans-serif;white-space:nowrap;margin-left:4px;text-decoration:none">◷ 24h</small></a>', 1)
+                    open_label = {'pt':'Aberto 24h','en':'Open 24h','es':'Abierto 24h'}[lang]
+                    links = links.replace('</a>', f'<small class="restaurant-inline-hours" style="font:11px/1.2 Arial,sans-serif;white-space:nowrap;margin-left:4px;text-decoration:none">🟢 <strong>{open_label}</strong></small></a>', 1)
                 parts.append(f'<section class="native-card native-restaurant-card"><h2 class="native-title-text">{e(section["title"][lang])}</h2>{links}{"".join(descriptions)}</section>')
                 continue
             if page['image']['src'].endswith('-11.jpg') and section['icon']=='bread' and len(nodes)>1:
