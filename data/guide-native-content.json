@@ -1297,6 +1297,32 @@
                 "hours24": true
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Mercearia da Praça",
+              "en": "Mercearia da Praça",
+              "es": "Mercearia da Praça"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Mercearia da Praça",
+                  "en": "Mercearia da Praça",
+                  "es": "Mercearia da Praça"
+                },
+                "href": "https://merceariadapraca.com.br"
+              },
+              {
+                "text": {
+                  "pt": "Mercearia da Praça",
+                  "en": "Mercearia da Praça",
+                  "es": "Mercearia da Praça"
+                },
+                "href": "https://maps.app.goo.gl/BcNT46YCfMs1STnXA"
+              }
+            ]
           }
         ]
       },
