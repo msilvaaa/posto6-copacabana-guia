@@ -1285,17 +1285,10 @@
                   "es": "Eclipse Gastronomia"
                 },
                 "href": "https://maps.app.goo.gl/RTr1c8roFyWEHoP67"
-              },
-              {
-                "text": {
-                  "pt": "Aberto 24 horas.",
-                  "en": "Open 24 hours.",
-                  "es": "Abierto las 24 horas."
-                },
-                "hours24": true
               }
             ],
-            "country_flag": "🇧🇷"
+            "country_flag": "🇧🇷",
+            "inline_hours24": true
           },
           {
             "title": {
@@ -1519,13 +1512,6 @@
                   "es": "Teva Deli"
                 },
                 "href": "https://maps.app.goo.gl/icJQ7DifDgEB9HAk8"
-              },
-              {
-                "text": {
-                  "pt": "Restaurante vegano.",
-                  "en": "Vegan restaurant.",
-                  "es": "Restaurante vegano."
-                }
               }
             ],
             "venue_symbol": "🌱"
