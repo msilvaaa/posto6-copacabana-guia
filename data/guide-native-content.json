@@ -1848,6 +1848,21 @@
                   "en": "Sundays, 8 am–2 pm, except during major city events.",
                   "es": "Domingos: 8:00–14:00, excepto durante grandes eventos en la ciudad."
                 }
+              },
+              {
+                "text": {
+                  "pt": "Praça General Osório",
+                  "en": "Praça General Osório",
+                  "es": "Praça General Osório"
+                },
+                "href": "https://maps.app.goo.gl/phxiYuzzk6YsTrVg9"
+              },
+              {
+                "text": {
+                  "pt": "Terças feiras: 8h–14h, exceto durante eventos importantes na cidade.",
+                  "en": "Tuesdays: 8 am–2 pm, except during major city events.",
+                  "es": "Martes: 8:00–14:00, excepto durante grandes eventos en la ciudad."
+                }
               }
             ]
           }
