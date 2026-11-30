@@ -1071,31 +1071,6 @@
                 "href": "https://maps.app.goo.gl/iEN7XJfTT9w6AtVo7"
               }
             ]
-          },
-          {
-            "title": {
-              "pt": "Feira de rua",
-              "en": "Street market",
-              "es": "Mercado callejero"
-            },
-            "icon": "fruit-cart",
-            "items": [
-              {
-                "text": {
-                  "pt": "Rua Rainha Elizabeth, 33",
-                  "en": "Rua Rainha Elizabeth, 33",
-                  "es": "Rua Rainha Elizabeth, 33"
-                },
-                "href": "https://maps.app.goo.gl/dGMnDWpghWgSuNSEA"
-              },
-              {
-                "text": {
-                  "pt": "Domingos: 8h–14h, exceto durante eventos importantes na cidade.",
-                  "en": "Sundays, 8 am–2 pm, except during major city events.",
-                  "es": "Domingos: 8:00–14:00, excepto durante grandes eventos en la ciudad."
-                }
-              }
-            ]
           }
         ]
       }
@@ -1848,6 +1823,31 @@
                   "es": "Pão de Açúcar"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=P%C3%A3o+de+A%C3%A7%C3%BAcar%2C+Av.+Nossa+Sra.+de+Copacabana%2C+1162+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22070-011"
+              }
+            ]
+          },
+          {
+            "title": {
+              "pt": "Feira de rua",
+              "en": "Street market",
+              "es": "Mercado callejero"
+            },
+            "icon": "fruit-cart",
+            "items": [
+              {
+                "text": {
+                  "pt": "Rua Rainha Elizabeth, 33",
+                  "en": "Rua Rainha Elizabeth, 33",
+                  "es": "Rua Rainha Elizabeth, 33"
+                },
+                "href": "https://maps.app.goo.gl/dGMnDWpghWgSuNSEA"
+              },
+              {
+                "text": {
+                  "pt": "Domingos: 8h–14h, exceto durante eventos importantes na cidade.",
+                  "en": "Sundays, 8 am–2 pm, except during major city events.",
+                  "es": "Domingos: 8:00–14:00, excepto durante grandes eventos en la ciudad."
+                }
               }
             ]
           }
