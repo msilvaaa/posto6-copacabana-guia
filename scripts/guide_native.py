@@ -272,9 +272,8 @@ def build_native(page, content, upgrades, photos):
                     if item.get('walking_caption'):
                         distance = json.loads((Path(__file__).resolve().parents[1] / 'data/walking-distances.json').read_text())['destinations'].get(href, {}).get('walking_m')
                         if isinstance(distance, (int, float)) and distance > 0:
-                            km = format(distance / 1000, '.3f')
-                            if lang in ('pt', 'es'): km = km.replace('.', ',')
-                            caption = {'pt':f'≈ {km} km a pé','en':f'≈ {km} km walk','es':f'≈ {km} km a pie'}[lang]
+                            metres = round(distance)
+                            caption = {'pt':f'≈ {metres} m a pé','en':f'≈ {metres} m walk','es':f'≈ {metres} m a pie'}[lang]
                         else:
                             caption = None
                     if caption:
