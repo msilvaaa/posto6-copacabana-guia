@@ -1,6 +1,8 @@
 {
   "pt": {
     "title": "Posto 6 Copacabana - Principal",
+    "social_title": "Posto 6 Copacabana | Português",
+    "social_description": "Guia em português: conheça o apartamento, restaurantes, passeios e informações para sua estadia em Copacabana.",
     "description": "Guia online Posto 6 Copacabana",
     "menu_label": "Guia do hóspede",
     "next_label": "PRÓXIMA",
@@ -133,6 +135,8 @@
   },
   "en": {
     "title": "Posto 6 Copacabana - Home",
+    "social_title": "Posto 6 Copacabana | English",
+    "social_description": "English guest guide: explore the apartment, restaurants, things to do and useful information for your stay in Copacabana.",
     "description": "Posto 6 Copacabana online guest guide",
     "menu_label": "Guest guide",
     "next_label": "NEXT",
@@ -265,6 +269,8 @@
   },
   "es": {
     "title": "Posto 6 Copacabana - Inicio",
+    "social_title": "Posto 6 Copacabana | Español",
+    "social_description": "Guía en español: descubre el apartamento, restaurantes, paseos e información para tu estancia en Copacabana.",
     "description": "Guía online Posto 6 Copacabana",
     "menu_label": "Guía del huésped",
     "next_label": "SIGUIENTE",
