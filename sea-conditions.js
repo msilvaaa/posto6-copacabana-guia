@@ -29,7 +29,7 @@ if (panel) {
     for (const key of ['waveHeight','windSpeed','windGusts']) {
       const output = panel.querySelector(`[data-sea-value="${key}"]`);
       const unit = key === 'waveHeight' ? 'm' : 'km/h';
-      output.textContent = Number.isFinite(data[key]) ? `${number.format(data[key])} ${unit}` : '—';
+      output.textContent = Number.isFinite(data[key]) ? `${number.format(data[key])} ${unit}` : '-';
     }
     panel.querySelector('[data-sea-period]').textContent = Number.isFinite(data.wavePeriod) ? `${number.format(data.wavePeriod)} s` : '';
     panel.querySelector('[data-sea-direction]').textContent = Number.isFinite(data.windDirection) ? words.directions[Math.round(data.windDirection / 45) % 8] : '';

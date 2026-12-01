@@ -64,7 +64,7 @@ def app_icon(spaced=False):
 
 
 def page_title(lang,name):
- return f'Posto 6 Copacabana — {name}'
+ return f'Posto 6 Copacabana - {name}'
 
 
 def flag_src(code):
@@ -112,7 +112,7 @@ def sun_times(lang):
          'en':('Sunrise','Sunset',"Today's times in Copacabana, Rio de Janeiro time"),
          'es':('Amanecer','Atardecer','Horarios de hoy en Copacabana, hora de Río de Janeiro')}[lang]
  def entry(key,label):
-  stamp=day.get(key,'');time=stamp[11:16] if stamp else '—'
+  stamp=day.get(key,'');time=stamp[11:16] if stamp else '-'
   arrow='m9 10 3-3 3 3M12 7v8' if key=='sunrise' else 'm9 12 3 3 3-3M12 7v8'
   symbol=('<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
           '<path d="M3 19h18M5 16a7 7 0 0 1 14 0M2 13h2m16 0h2M5 5l2 2m12-2-2 2"/>'

@@ -2,7 +2,7 @@
   {
     "path": "pt/atividades/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 9",
+    "title": "Posto 6 Copacabana - PT - página 9",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -96,7 +96,7 @@
   {
     "path": "pt/bares/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 11",
+    "title": "Posto 6 Copacabana - PT - página 11",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -200,7 +200,7 @@
   {
     "path": "pt/bem-vindos/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 2",
+    "title": "Posto 6 Copacabana - PT - página 2",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -233,7 +233,7 @@
   {
     "path": "pt/checkin/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 3",
+    "title": "Posto 6 Copacabana - PT - página 3",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -282,7 +282,7 @@
   {
     "path": "pt/checkout/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 15",
+    "title": "Posto 6 Copacabana - PT - página 15",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -332,8 +332,8 @@
   {
     "path": "pt/comodidades/arcondicionado/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Ar-condicionado",
-    "description": "Guia online Posto 6 Copacabana — Ar-condicionado",
+    "title": "Posto 6 Copacabana - Ar-condicionado",
+    "description": "Guia online Posto 6 Copacabana - Ar-condicionado",
     "heading": "Ar-condicionado",
     "kind": "detail",
     "home": "/pt/",
@@ -344,7 +344,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-arcondicionado-1.jpg",
-      "alt": "Ar-condicionado — Posto 6 Copacabana",
+      "alt": "Ar-condicionado - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -361,7 +361,7 @@
   {
     "path": "pt/comodidades/banheiro/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Banheiro",
+    "title": "Posto 6 Copacabana - Banheiro",
     "description": "",
     "heading": null,
     "kind": "detail",
@@ -395,8 +395,8 @@
   {
     "path": "pt/comodidades/cofre/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Cofre",
-    "description": "Guia online Posto 6 Copacabana — Cofre",
+    "title": "Posto 6 Copacabana - Cofre",
+    "description": "Guia online Posto 6 Copacabana - Cofre",
     "heading": "Cofre",
     "kind": "detail",
     "home": "/pt/",
@@ -407,7 +407,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-cofre-1.jpg",
-      "alt": "Cofre — Posto 6 Copacabana",
+      "alt": "Cofre - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -424,8 +424,8 @@
   {
     "path": "pt/comodidades/fechadura/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Fechadura",
-    "description": "Guia online Posto 6 Copacabana — Fechadura",
+    "title": "Posto 6 Copacabana - Fechadura",
+    "description": "Guia online Posto 6 Copacabana - Fechadura",
     "heading": "Fechadura",
     "kind": "detail",
     "home": "/pt/",
@@ -436,7 +436,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-fechadura-1.jpg",
-      "alt": "Fechadura — Posto 6 Copacabana",
+      "alt": "Fechadura - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -453,8 +453,8 @@
   {
     "path": "pt/comodidades/geladeira/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Geladeira",
-    "description": "Guia online Posto 6 Copacabana — Geladeira",
+    "title": "Posto 6 Copacabana - Geladeira",
+    "description": "Guia online Posto 6 Copacabana - Geladeira",
     "heading": "Geladeira",
     "kind": "detail",
     "home": "/pt/",
@@ -465,7 +465,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-geladeira-1.jpg",
-      "alt": "Geladeira — Posto 6 Copacabana",
+      "alt": "Geladeira - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -482,7 +482,7 @@
   {
     "path": "pt/comodidades/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 8",
+    "title": "Posto 6 Copacabana - PT - página 8",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -596,8 +596,8 @@
   {
     "path": "pt/comodidades/lavabo/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Banheiro",
-    "description": "Guia online Posto 6 Copacabana — Banheiro",
+    "title": "Posto 6 Copacabana - Banheiro",
+    "description": "Guia online Posto 6 Copacabana - Banheiro",
     "heading": "Banheiro",
     "kind": "detail",
     "home": "/pt/",
@@ -608,7 +608,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-lavabo-1.jpg",
-      "alt": "Banheiro — Posto 6 Copacabana",
+      "alt": "Banheiro - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -625,8 +625,8 @@
   {
     "path": "pt/comodidades/lixeira/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Lixeira",
-    "description": "Guia online Posto 6 Copacabana — Lixeira",
+    "title": "Posto 6 Copacabana - Lixeira",
+    "description": "Guia online Posto 6 Copacabana - Lixeira",
     "heading": "Lixeira",
     "kind": "detail",
     "home": "/pt/",
@@ -637,7 +637,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-lixeira-1.jpg",
-      "alt": "Lixeira — Posto 6 Copacabana",
+      "alt": "Lixeira - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -654,8 +654,8 @@
   {
     "path": "pt/comodidades/louca/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Máquina de lavar louça",
-    "description": "Guia online Posto 6 Copacabana — Máquina de lavar louça",
+    "title": "Posto 6 Copacabana - Máquina de lavar louça",
+    "description": "Guia online Posto 6 Copacabana - Máquina de lavar louça",
     "heading": "Máquina de lavar louça",
     "kind": "detail",
     "home": "/pt/",
@@ -666,7 +666,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-louca-1.jpg",
-      "alt": "Máquina de lavar louça — Posto 6 Copacabana",
+      "alt": "Máquina de lavar louça - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -683,8 +683,8 @@
   {
     "path": "pt/comodidades/luminaria/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Luminária",
-    "description": "Guia online Posto 6 Copacabana — Luminária",
+    "title": "Posto 6 Copacabana - Luminária",
+    "description": "Guia online Posto 6 Copacabana - Luminária",
     "heading": "Luminária",
     "kind": "detail",
     "home": "/pt/",
@@ -695,7 +695,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-luminaria-1.jpg",
-      "alt": "Luminária — Posto 6 Copacabana",
+      "alt": "Luminária - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -712,8 +712,8 @@
   {
     "path": "pt/comodidades/luzquarto/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Luz quarto",
-    "description": "Guia online Posto 6 Copacabana — Luz quarto",
+    "title": "Posto 6 Copacabana - Luz quarto",
+    "description": "Guia online Posto 6 Copacabana - Luz quarto",
     "heading": "Luz quarto",
     "kind": "detail",
     "home": "/pt/",
@@ -724,7 +724,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-luzquarto-1.jpg",
-      "alt": "Luz quarto — Posto 6 Copacabana",
+      "alt": "Luz quarto - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -741,8 +741,8 @@
   {
     "path": "pt/comodidades/portao/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Portão do prédio",
-    "description": "Guia online Posto 6 Copacabana — Portão do prédio",
+    "title": "Posto 6 Copacabana - Portão do prédio",
+    "description": "Guia online Posto 6 Copacabana - Portão do prédio",
     "heading": "Portão do prédio",
     "kind": "detail",
     "home": "/pt/",
@@ -753,7 +753,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-portao-1.jpg",
-      "alt": "Portão do prédio — Posto 6 Copacabana",
+      "alt": "Portão do prédio - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -770,8 +770,8 @@
   {
     "path": "pt/comodidades/roupas/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Máquina de lavar roupas",
-    "description": "Guia online Posto 6 Copacabana — Máquina de lavar roupas",
+    "title": "Posto 6 Copacabana - Máquina de lavar roupas",
+    "description": "Guia online Posto 6 Copacabana - Máquina de lavar roupas",
     "heading": "Máquina de lavar roupas",
     "kind": "detail",
     "home": "/pt/",
@@ -782,7 +782,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-roupas-1.jpg",
-      "alt": "Máquina de lavar roupas — Posto 6 Copacabana",
+      "alt": "Máquina de lavar roupas - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -799,8 +799,8 @@
   {
     "path": "pt/comodidades/sofacama/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Sofá cama",
-    "description": "Guia online Posto 6 Copacabana — Sofá cama",
+    "title": "Posto 6 Copacabana - Sofá cama",
+    "description": "Guia online Posto 6 Copacabana - Sofá cama",
     "heading": "Sofá cama",
     "kind": "detail",
     "home": "/pt/",
@@ -811,7 +811,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-sofacama-1.jpg",
-      "alt": "Sofá cama — Posto 6 Copacabana",
+      "alt": "Sofá cama - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -828,8 +828,8 @@
   {
     "path": "pt/comodidades/tabua/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Tábua de passar roupas",
-    "description": "Guia online Posto 6 Copacabana — Tábua de passar roupas",
+    "title": "Posto 6 Copacabana - Tábua de passar roupas",
+    "description": "Guia online Posto 6 Copacabana - Tábua de passar roupas",
     "heading": "Tábua de passar roupas",
     "kind": "detail",
     "home": "/pt/",
@@ -840,7 +840,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-tabua-1.jpg",
-      "alt": "Tábua de passar roupas — Posto 6 Copacabana",
+      "alt": "Tábua de passar roupas - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -857,8 +857,8 @@
   {
     "path": "pt/comodidades/tvquarto/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — TV Quarto",
-    "description": "Guia online Posto 6 Copacabana — TV Quarto",
+    "title": "Posto 6 Copacabana - TV Quarto",
+    "description": "Guia online Posto 6 Copacabana - TV Quarto",
     "heading": "TV Quarto",
     "kind": "detail",
     "home": "/pt/",
@@ -869,7 +869,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-tvquarto-1.jpg",
-      "alt": "TV Quarto — Posto 6 Copacabana",
+      "alt": "TV Quarto - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -886,8 +886,8 @@
   {
     "path": "pt/comodidades/tvsala/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — TV Sala",
-    "description": "Guia online Posto 6 Copacabana — TV Sala",
+    "title": "Posto 6 Copacabana - TV Sala",
+    "description": "Guia online Posto 6 Copacabana - TV Sala",
     "heading": "TV Sala",
     "kind": "detail",
     "home": "/pt/",
@@ -898,7 +898,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-tvsala-1.jpg",
-      "alt": "TV Sala — Posto 6 Copacabana",
+      "alt": "TV Sala - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -915,8 +915,8 @@
   {
     "path": "pt/comodidades/uber/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Uber aeroporto",
-    "description": "Guia online Posto 6 Copacabana — Uber aeroporto",
+    "title": "Posto 6 Copacabana - Uber aeroporto",
+    "description": "Guia online Posto 6 Copacabana - Uber aeroporto",
     "heading": "Uber aeroporto",
     "kind": "detail",
     "home": "/pt/",
@@ -927,7 +927,7 @@
     },
     "image": {
       "src": "/comod-assets/pt-uber-1.jpg",
-      "alt": "Uber aeroporto — Posto 6 Copacabana",
+      "alt": "Uber aeroporto - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -944,7 +944,7 @@
   {
     "path": "pt/emergencia/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 14",
+    "title": "Posto 6 Copacabana - PT - página 14",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1049,7 +1049,7 @@
   {
     "path": "pt/estabelecimentos/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 13",
+    "title": "Posto 6 Copacabana - PT - página 13",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1240,7 +1240,7 @@
   {
     "path": "pt/bancos/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — Bancos",
+    "title": "Posto 6 Copacabana - Bancos",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1345,7 +1345,7 @@
   {
     "path": "pt/localizacao/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 4",
+    "title": "Posto 6 Copacabana - PT - página 4",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1394,7 +1394,7 @@
   {
     "path": "pt/regras/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 6",
+    "title": "Posto 6 Copacabana - PT - página 6",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1427,7 +1427,7 @@
   {
     "path": "pt/restaurantes/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 12",
+    "title": "Posto 6 Copacabana - PT - página 12",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1558,7 +1558,7 @@
   {
     "path": "pt/transportes/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 7",
+    "title": "Posto 6 Copacabana - PT - página 7",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1642,7 +1642,7 @@
   {
     "path": "pt/wifi/index.html",
     "lang": "pt",
-    "title": "Posto 6 Copacabana — PT — página 5",
+    "title": "Posto 6 Copacabana - PT - página 5",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1681,7 +1681,7 @@
   {
     "path": "en/activities/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 9",
+    "title": "Posto 6 Copacabana - EN - página 9",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1805,7 +1805,7 @@
   {
     "path": "en/amenities/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 8",
+    "title": "Posto 6 Copacabana - EN - página 8",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -1929,7 +1929,7 @@
   {
     "path": "en/bars/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 11",
+    "title": "Posto 6 Copacabana - EN - página 11",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -2028,7 +2028,7 @@
   {
     "path": "en/check-in/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 3",
+    "title": "Posto 6 Copacabana - EN - página 3",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -2077,7 +2077,7 @@
   {
     "path": "en/check-out/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 15",
+    "title": "Posto 6 Copacabana - EN - página 15",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -2127,8 +2127,8 @@
   {
     "path": "en/comodidades/arcondicionado/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Air Conditioner",
-    "description": "Guia online Posto 6 Copacabana — Air Conditioner",
+    "title": "Posto 6 Copacabana - Air Conditioner",
+    "description": "Guia online Posto 6 Copacabana - Air Conditioner",
     "heading": "Air Conditioner",
     "kind": "detail",
     "home": "/en/",
@@ -2139,7 +2139,7 @@
     },
     "image": {
       "src": "/comod-assets/en-arcondicionado-1.jpg",
-      "alt": "Air Conditioner — Posto 6 Copacabana",
+      "alt": "Air Conditioner - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2156,7 +2156,7 @@
   {
     "path": "en/comodidades/banheiro/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Bathroom",
+    "title": "Posto 6 Copacabana - Bathroom",
     "description": "",
     "heading": null,
     "kind": "detail",
@@ -2190,8 +2190,8 @@
   {
     "path": "en/comodidades/cofre/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Safe",
-    "description": "Guia online Posto 6 Copacabana — Safe",
+    "title": "Posto 6 Copacabana - Safe",
+    "description": "Guia online Posto 6 Copacabana - Safe",
     "heading": "Safe",
     "kind": "detail",
     "home": "/en/",
@@ -2202,7 +2202,7 @@
     },
     "image": {
       "src": "/comod-assets/en-cofre-1.jpg",
-      "alt": "Safe — Posto 6 Copacabana",
+      "alt": "Safe - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2219,8 +2219,8 @@
   {
     "path": "en/comodidades/fechadura/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Digital Lock",
-    "description": "Guia online Posto 6 Copacabana — Digital Lock",
+    "title": "Posto 6 Copacabana - Digital Lock",
+    "description": "Guia online Posto 6 Copacabana - Digital Lock",
     "heading": "Digital Lock",
     "kind": "detail",
     "home": "/en/",
@@ -2231,7 +2231,7 @@
     },
     "image": {
       "src": "/comod-assets/en-fechadura-1.jpg",
-      "alt": "Digital Lock — Posto 6 Copacabana",
+      "alt": "Digital Lock - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2248,8 +2248,8 @@
   {
     "path": "en/comodidades/geladeira/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Refrigerator",
-    "description": "Guia online Posto 6 Copacabana — Refrigerator",
+    "title": "Posto 6 Copacabana - Refrigerator",
+    "description": "Guia online Posto 6 Copacabana - Refrigerator",
     "heading": "Refrigerator",
     "kind": "detail",
     "home": "/en/",
@@ -2260,7 +2260,7 @@
     },
     "image": {
       "src": "/comod-assets/en-geladeira-1.jpg",
-      "alt": "Refrigerator — Posto 6 Copacabana",
+      "alt": "Refrigerator - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2277,8 +2277,8 @@
   {
     "path": "en/comodidades/lavabo/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Bathroom",
-    "description": "Guia online Posto 6 Copacabana — Bathroom",
+    "title": "Posto 6 Copacabana - Bathroom",
+    "description": "Guia online Posto 6 Copacabana - Bathroom",
     "heading": "Bathroom",
     "kind": "detail",
     "home": "/en/",
@@ -2289,7 +2289,7 @@
     },
     "image": {
       "src": "/comod-assets/en-lavabo-1.jpg",
-      "alt": "Bathroom — Posto 6 Copacabana",
+      "alt": "Bathroom - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2306,8 +2306,8 @@
   {
     "path": "en/comodidades/lixeira/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Trash",
-    "description": "Guia online Posto 6 Copacabana — Trash",
+    "title": "Posto 6 Copacabana - Trash",
+    "description": "Guia online Posto 6 Copacabana - Trash",
     "heading": "Trash",
     "kind": "detail",
     "home": "/en/",
@@ -2318,7 +2318,7 @@
     },
     "image": {
       "src": "/comod-assets/en-lixeira-1.jpg",
-      "alt": "Trash — Posto 6 Copacabana",
+      "alt": "Trash - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2335,8 +2335,8 @@
   {
     "path": "en/comodidades/louca/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Dishwasher",
-    "description": "Guia online Posto 6 Copacabana — Dishwasher",
+    "title": "Posto 6 Copacabana - Dishwasher",
+    "description": "Guia online Posto 6 Copacabana - Dishwasher",
     "heading": "Dishwasher",
     "kind": "detail",
     "home": "/en/",
@@ -2347,7 +2347,7 @@
     },
     "image": {
       "src": "/comod-assets/en-louca-1.jpg",
-      "alt": "Dishwasher — Posto 6 Copacabana",
+      "alt": "Dishwasher - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2364,8 +2364,8 @@
   {
     "path": "en/comodidades/luminaria/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Lighting",
-    "description": "Guia online Posto 6 Copacabana — Lighting",
+    "title": "Posto 6 Copacabana - Lighting",
+    "description": "Guia online Posto 6 Copacabana - Lighting",
     "heading": "Lighting",
     "kind": "detail",
     "home": "/en/",
@@ -2376,7 +2376,7 @@
     },
     "image": {
       "src": "/comod-assets/en-luminaria-1.jpg",
-      "alt": "Lighting — Posto 6 Copacabana",
+      "alt": "Lighting - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2393,8 +2393,8 @@
   {
     "path": "en/comodidades/luzquarto/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Bedroom Light",
-    "description": "Guia online Posto 6 Copacabana — Bedroom Light",
+    "title": "Posto 6 Copacabana - Bedroom Light",
+    "description": "Guia online Posto 6 Copacabana - Bedroom Light",
     "heading": "Bedroom Light",
     "kind": "detail",
     "home": "/en/",
@@ -2405,7 +2405,7 @@
     },
     "image": {
       "src": "/comod-assets/en-luzquarto-1.jpg",
-      "alt": "Bedroom Light — Posto 6 Copacabana",
+      "alt": "Bedroom Light - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2422,8 +2422,8 @@
   {
     "path": "en/comodidades/portao/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Entrance Gate",
-    "description": "Guia online Posto 6 Copacabana — Entrance Gate",
+    "title": "Posto 6 Copacabana - Entrance Gate",
+    "description": "Guia online Posto 6 Copacabana - Entrance Gate",
     "heading": "Entrance Gate",
     "kind": "detail",
     "home": "/en/",
@@ -2434,7 +2434,7 @@
     },
     "image": {
       "src": "/comod-assets/en-portao-1.jpg",
-      "alt": "Entrance Gate — Posto 6 Copacabana",
+      "alt": "Entrance Gate - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2451,8 +2451,8 @@
   {
     "path": "en/comodidades/roupas/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Laundry machine",
-    "description": "Guia online Posto 6 Copacabana — Laundry machine",
+    "title": "Posto 6 Copacabana - Laundry machine",
+    "description": "Guia online Posto 6 Copacabana - Laundry machine",
     "heading": "Laundry machine",
     "kind": "detail",
     "home": "/en/",
@@ -2463,7 +2463,7 @@
     },
     "image": {
       "src": "/comod-assets/en-roupas-1.jpg",
-      "alt": "Laundry machine — Posto 6 Copacabana",
+      "alt": "Laundry machine - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2480,8 +2480,8 @@
   {
     "path": "en/comodidades/sofacama/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Sleeper Sofa",
-    "description": "Guia online Posto 6 Copacabana — Sleeper Sofa",
+    "title": "Posto 6 Copacabana - Sleeper Sofa",
+    "description": "Guia online Posto 6 Copacabana - Sleeper Sofa",
     "heading": "Sleeper Sofa",
     "kind": "detail",
     "home": "/en/",
@@ -2492,7 +2492,7 @@
     },
     "image": {
       "src": "/comod-assets/en-sofacama-1.jpg",
-      "alt": "Sleeper Sofa — Posto 6 Copacabana",
+      "alt": "Sleeper Sofa - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2509,8 +2509,8 @@
   {
     "path": "en/comodidades/tabua/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Ironing Table",
-    "description": "Guia online Posto 6 Copacabana — Ironing Table",
+    "title": "Posto 6 Copacabana - Ironing Table",
+    "description": "Guia online Posto 6 Copacabana - Ironing Table",
     "heading": "Ironing Table",
     "kind": "detail",
     "home": "/en/",
@@ -2521,7 +2521,7 @@
     },
     "image": {
       "src": "/comod-assets/en-tabua-1.jpg",
-      "alt": "Ironing Table — Posto 6 Copacabana",
+      "alt": "Ironing Table - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2538,8 +2538,8 @@
   {
     "path": "en/comodidades/tvquarto/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Television Bedroom",
-    "description": "Guia online Posto 6 Copacabana — Television Bedroom",
+    "title": "Posto 6 Copacabana - Television Bedroom",
+    "description": "Guia online Posto 6 Copacabana - Television Bedroom",
     "heading": "Television Bedroom",
     "kind": "detail",
     "home": "/en/",
@@ -2550,7 +2550,7 @@
     },
     "image": {
       "src": "/comod-assets/en-tvquarto-1.jpg",
-      "alt": "Television Bedroom — Posto 6 Copacabana",
+      "alt": "Television Bedroom - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2567,8 +2567,8 @@
   {
     "path": "en/comodidades/tvsala/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Television Room",
-    "description": "Guia online Posto 6 Copacabana — Television Room",
+    "title": "Posto 6 Copacabana - Television Room",
+    "description": "Guia online Posto 6 Copacabana - Television Room",
     "heading": "Television Room",
     "kind": "detail",
     "home": "/en/",
@@ -2579,7 +2579,7 @@
     },
     "image": {
       "src": "/comod-assets/en-tvsala-1.jpg",
-      "alt": "Television Room — Posto 6 Copacabana",
+      "alt": "Television Room - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2596,8 +2596,8 @@
   {
     "path": "en/comodidades/uber/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Uber at the airport",
-    "description": "Guia online Posto 6 Copacabana — Uber at the airport",
+    "title": "Posto 6 Copacabana - Uber at the airport",
+    "description": "Guia online Posto 6 Copacabana - Uber at the airport",
     "heading": "Uber at the airport",
     "kind": "detail",
     "home": "/en/",
@@ -2608,7 +2608,7 @@
     },
     "image": {
       "src": "/comod-assets/en-uber-1.jpg",
-      "alt": "Uber at the airport — Posto 6 Copacabana",
+      "alt": "Uber at the airport - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -2625,7 +2625,7 @@
   {
     "path": "en/emergency/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 14",
+    "title": "Posto 6 Copacabana - EN - página 14",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -2730,7 +2730,7 @@
   {
     "path": "en/establishments/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 13",
+    "title": "Posto 6 Copacabana - EN - página 13",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -2911,7 +2911,7 @@
   {
     "path": "en/banks/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — Banks",
+    "title": "Posto 6 Copacabana - Banks",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3021,7 +3021,7 @@
   {
     "path": "en/location/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 4",
+    "title": "Posto 6 Copacabana - EN - página 4",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3070,7 +3070,7 @@
   {
     "path": "en/restaurants/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 12",
+    "title": "Posto 6 Copacabana - EN - página 12",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3206,7 +3206,7 @@
   {
     "path": "en/rules/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 6",
+    "title": "Posto 6 Copacabana - EN - página 6",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3239,7 +3239,7 @@
   {
     "path": "en/transportation/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 7",
+    "title": "Posto 6 Copacabana - EN - página 7",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3338,7 +3338,7 @@
   {
     "path": "en/welcome/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 2",
+    "title": "Posto 6 Copacabana - EN - página 2",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3371,7 +3371,7 @@
   {
     "path": "en/wifi/index.html",
     "lang": "en",
-    "title": "Posto 6 Copacabana — EN — página 5",
+    "title": "Posto 6 Copacabana - EN - página 5",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3410,7 +3410,7 @@
   {
     "path": "es/actividades/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 9",
+    "title": "Posto 6 Copacabana - ES - página 9",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3519,7 +3519,7 @@
   {
     "path": "es/bienvenido/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 2",
+    "title": "Posto 6 Copacabana - ES - página 2",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3552,7 +3552,7 @@
   {
     "path": "es/check-in/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 3",
+    "title": "Posto 6 Copacabana - ES - página 3",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3601,7 +3601,7 @@
   {
     "path": "es/checkout/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 15",
+    "title": "Posto 6 Copacabana - ES - página 15",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3651,8 +3651,8 @@
   {
     "path": "es/comodidades/arcondicionado/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Aire acondicionado",
-    "description": "Guia online Posto 6 Copacabana — Aire acondicionado",
+    "title": "Posto 6 Copacabana - Aire acondicionado",
+    "description": "Guia online Posto 6 Copacabana - Aire acondicionado",
     "heading": "Aire acondicionado",
     "kind": "detail",
     "home": "/es/",
@@ -3663,7 +3663,7 @@
     },
     "image": {
       "src": "/comod-assets/es-arcondicionado-1.jpg",
-      "alt": "Aire acondicionado — Posto 6 Copacabana",
+      "alt": "Aire acondicionado - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3680,7 +3680,7 @@
   {
     "path": "es/comodidades/banheiro/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Baño",
+    "title": "Posto 6 Copacabana - Baño",
     "description": "",
     "heading": null,
     "kind": "detail",
@@ -3714,8 +3714,8 @@
   {
     "path": "es/comodidades/cofre/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Caja Fuerte",
-    "description": "Guia online Posto 6 Copacabana — Caja Fuerte",
+    "title": "Posto 6 Copacabana - Caja Fuerte",
+    "description": "Guia online Posto 6 Copacabana - Caja Fuerte",
     "heading": "Caja Fuerte",
     "kind": "detail",
     "home": "/es/",
@@ -3726,7 +3726,7 @@
     },
     "image": {
       "src": "/comod-assets/es-cofre-1.jpg",
-      "alt": "Caja Fuerte — Posto 6 Copacabana",
+      "alt": "Caja Fuerte - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3743,8 +3743,8 @@
   {
     "path": "es/comodidades/fechadura/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Cerradura digital",
-    "description": "Guia online Posto 6 Copacabana — Cerradura digital",
+    "title": "Posto 6 Copacabana - Cerradura digital",
+    "description": "Guia online Posto 6 Copacabana - Cerradura digital",
     "heading": "Cerradura digital",
     "kind": "detail",
     "home": "/es/",
@@ -3755,7 +3755,7 @@
     },
     "image": {
       "src": "/comod-assets/es-fechadura-1.jpg",
-      "alt": "Cerradura digital — Posto 6 Copacabana",
+      "alt": "Cerradura digital - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3772,8 +3772,8 @@
   {
     "path": "es/comodidades/geladeira/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Refrigerador",
-    "description": "Guia online Posto 6 Copacabana — Refrigerador",
+    "title": "Posto 6 Copacabana - Refrigerador",
+    "description": "Guia online Posto 6 Copacabana - Refrigerador",
     "heading": "Refrigerador",
     "kind": "detail",
     "home": "/es/",
@@ -3784,7 +3784,7 @@
     },
     "image": {
       "src": "/comod-assets/es-geladeira-1.jpg",
-      "alt": "Refrigerador — Posto 6 Copacabana",
+      "alt": "Refrigerador - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3801,7 +3801,7 @@
   {
     "path": "es/comodidades/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 8",
+    "title": "Posto 6 Copacabana - ES - página 8",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -3925,8 +3925,8 @@
   {
     "path": "es/comodidades/lavabo/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Baño",
-    "description": "Guia online Posto 6 Copacabana — Baño",
+    "title": "Posto 6 Copacabana - Baño",
+    "description": "Guia online Posto 6 Copacabana - Baño",
     "heading": "Baño",
     "kind": "detail",
     "home": "/es/",
@@ -3937,7 +3937,7 @@
     },
     "image": {
       "src": "/comod-assets/es-lavabo-1.jpg",
-      "alt": "Baño — Posto 6 Copacabana",
+      "alt": "Baño - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3954,8 +3954,8 @@
   {
     "path": "es/comodidades/lixeira/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Basura",
-    "description": "Guia online Posto 6 Copacabana — Basura",
+    "title": "Posto 6 Copacabana - Basura",
+    "description": "Guia online Posto 6 Copacabana - Basura",
     "heading": "Basura",
     "kind": "detail",
     "home": "/es/",
@@ -3966,7 +3966,7 @@
     },
     "image": {
       "src": "/comod-assets/es-lixeira-1.jpg",
-      "alt": "Basura — Posto 6 Copacabana",
+      "alt": "Basura - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -3983,8 +3983,8 @@
   {
     "path": "es/comodidades/louca/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Lavavajillas",
-    "description": "Guia online Posto 6 Copacabana — Lavavajillas",
+    "title": "Posto 6 Copacabana - Lavavajillas",
+    "description": "Guia online Posto 6 Copacabana - Lavavajillas",
     "heading": "Lavavajillas",
     "kind": "detail",
     "home": "/es/",
@@ -3995,7 +3995,7 @@
     },
     "image": {
       "src": "/comod-assets/es-louca-1.jpg",
-      "alt": "Lavavajillas — Posto 6 Copacabana",
+      "alt": "Lavavajillas - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4012,8 +4012,8 @@
   {
     "path": "es/comodidades/luminaria/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Iluminación",
-    "description": "Guia online Posto 6 Copacabana — Iluminación",
+    "title": "Posto 6 Copacabana - Iluminación",
+    "description": "Guia online Posto 6 Copacabana - Iluminación",
     "heading": "Iluminación",
     "kind": "detail",
     "home": "/es/",
@@ -4024,7 +4024,7 @@
     },
     "image": {
       "src": "/comod-assets/es-luminaria-1.jpg",
-      "alt": "Iluminación — Posto 6 Copacabana",
+      "alt": "Iluminación - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4041,8 +4041,8 @@
   {
     "path": "es/comodidades/luzquarto/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Lámpara dormitorio",
-    "description": "Guia online Posto 6 Copacabana — Lámpara dormitorio",
+    "title": "Posto 6 Copacabana - Lámpara dormitorio",
+    "description": "Guia online Posto 6 Copacabana - Lámpara dormitorio",
     "heading": "Lámpara dormitorio",
     "kind": "detail",
     "home": "/es/",
@@ -4053,7 +4053,7 @@
     },
     "image": {
       "src": "/comod-assets/es-luzquarto-1.jpg",
-      "alt": "Lámpara dormitorio — Posto 6 Copacabana",
+      "alt": "Lámpara dormitorio - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4070,8 +4070,8 @@
   {
     "path": "es/comodidades/portao/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Entrada del edificio",
-    "description": "Guia online Posto 6 Copacabana — Entrada del edificio",
+    "title": "Posto 6 Copacabana - Entrada del edificio",
+    "description": "Guia online Posto 6 Copacabana - Entrada del edificio",
     "heading": "Entrada del edificio",
     "kind": "detail",
     "home": "/es/",
@@ -4082,7 +4082,7 @@
     },
     "image": {
       "src": "/comod-assets/es-portao-1.jpg",
-      "alt": "Entrada del edificio — Posto 6 Copacabana",
+      "alt": "Entrada del edificio - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4099,8 +4099,8 @@
   {
     "path": "es/comodidades/roupas/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Lavadora",
-    "description": "Guia online Posto 6 Copacabana — Lavadora",
+    "title": "Posto 6 Copacabana - Lavadora",
+    "description": "Guia online Posto 6 Copacabana - Lavadora",
     "heading": "Lavadora",
     "kind": "detail",
     "home": "/es/",
@@ -4111,7 +4111,7 @@
     },
     "image": {
       "src": "/comod-assets/es-roupas-1.jpg",
-      "alt": "Lavadora — Posto 6 Copacabana",
+      "alt": "Lavadora - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4128,8 +4128,8 @@
   {
     "path": "es/comodidades/sofacama/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Sofá cama",
-    "description": "Guia online Posto 6 Copacabana — Sofá cama",
+    "title": "Posto 6 Copacabana - Sofá cama",
+    "description": "Guia online Posto 6 Copacabana - Sofá cama",
     "heading": "Sofá cama",
     "kind": "detail",
     "home": "/es/",
@@ -4140,7 +4140,7 @@
     },
     "image": {
       "src": "/comod-assets/es-sofacama-1.jpg",
-      "alt": "Sofá cama — Posto 6 Copacabana",
+      "alt": "Sofá cama - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4157,8 +4157,8 @@
   {
     "path": "es/comodidades/tabua/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Tabla de planchar",
-    "description": "Guia online Posto 6 Copacabana — Tabla de planchar",
+    "title": "Posto 6 Copacabana - Tabla de planchar",
+    "description": "Guia online Posto 6 Copacabana - Tabla de planchar",
     "heading": "Tabla de planchar",
     "kind": "detail",
     "home": "/es/",
@@ -4169,7 +4169,7 @@
     },
     "image": {
       "src": "/comod-assets/es-tabua-1.jpg",
-      "alt": "Tabla de planchar — Posto 6 Copacabana",
+      "alt": "Tabla de planchar - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4186,8 +4186,8 @@
   {
     "path": "es/comodidades/tvquarto/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Televisor Dormitorio",
-    "description": "Guia online Posto 6 Copacabana — Televisor Dormitorio",
+    "title": "Posto 6 Copacabana - Televisor Dormitorio",
+    "description": "Guia online Posto 6 Copacabana - Televisor Dormitorio",
     "heading": "Televisor Dormitorio",
     "kind": "detail",
     "home": "/es/",
@@ -4198,7 +4198,7 @@
     },
     "image": {
       "src": "/comod-assets/es-tvquarto-1.jpg",
-      "alt": "Televisor Dormitorio — Posto 6 Copacabana",
+      "alt": "Televisor Dormitorio - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4215,8 +4215,8 @@
   {
     "path": "es/comodidades/tvsala/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Televisor Sala",
-    "description": "Guia online Posto 6 Copacabana — Televisor Sala",
+    "title": "Posto 6 Copacabana - Televisor Sala",
+    "description": "Guia online Posto 6 Copacabana - Televisor Sala",
     "heading": "Televisor Sala",
     "kind": "detail",
     "home": "/es/",
@@ -4227,7 +4227,7 @@
     },
     "image": {
       "src": "/comod-assets/es-tvsala-1.jpg",
-      "alt": "Televisor Sala — Posto 6 Copacabana",
+      "alt": "Televisor Sala - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4244,8 +4244,8 @@
   {
     "path": "es/comodidades/uber/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Uber Aeropuerto",
-    "description": "Guia online Posto 6 Copacabana — Uber Aeropuerto",
+    "title": "Posto 6 Copacabana - Uber Aeropuerto",
+    "description": "Guia online Posto 6 Copacabana - Uber Aeropuerto",
     "heading": "Uber Aeropuerto",
     "kind": "detail",
     "home": "/es/",
@@ -4256,7 +4256,7 @@
     },
     "image": {
       "src": "/comod-assets/es-uber-1.jpg",
-      "alt": "Uber Aeropuerto — Posto 6 Copacabana",
+      "alt": "Uber Aeropuerto - Posto 6 Copacabana",
       "width": 900,
       "height": 1350
     },
@@ -4273,7 +4273,7 @@
   {
     "path": "es/emergencia/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 14",
+    "title": "Posto 6 Copacabana - ES - página 14",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4373,7 +4373,7 @@
   {
     "path": "es/establecimientos/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 13",
+    "title": "Posto 6 Copacabana - ES - página 13",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4564,7 +4564,7 @@
   {
     "path": "es/bancos/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — Bancos",
+    "title": "Posto 6 Copacabana - Bancos",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4669,7 +4669,7 @@
   {
     "path": "es/normas/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 6",
+    "title": "Posto 6 Copacabana - ES - página 6",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4702,7 +4702,7 @@
   {
     "path": "es/restaurantes/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 12",
+    "title": "Posto 6 Copacabana - ES - página 12",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4838,7 +4838,7 @@
   {
     "path": "es/transporte/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 7",
+    "title": "Posto 6 Copacabana - ES - página 7",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4927,7 +4927,7 @@
   {
     "path": "es/ubicacion/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 4",
+    "title": "Posto 6 Copacabana - ES - página 4",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -4976,7 +4976,7 @@
   {
     "path": "es/verja/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 11",
+    "title": "Posto 6 Copacabana - ES - página 11",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",
@@ -5075,7 +5075,7 @@
   {
     "path": "es/wifi/index.html",
     "lang": "es",
-    "title": "Posto 6 Copacabana — ES — página 5",
+    "title": "Posto 6 Copacabana - ES - página 5",
     "description": "Guia online Posto 6 Copacabana",
     "heading": null,
     "kind": "category",

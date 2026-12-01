@@ -10,7 +10,7 @@
   "attribution": "© OpenStreetMap contributors",
   "destinations": {
     "https://maps.app.goo.gl/X4f2KwakruPqYVuEA": {
-      "label": "Rio2 Parking — Rua Raul Pompéia, 94",
+      "label": "Rio2 Parking - Rua Raul Pompéia, 94",
       "status": "walking",
       "coordinates": [
         -43.1912885,
@@ -98,7 +98,7 @@
       "straight_line_m": 0
     },
     "https://maps.app.goo.gl/iq6CcoLazX9RHe7dA": {
-      "label": "Aeropuerto Santos Dumont — SDU",
+      "label": "Aeropuerto Santos Dumont - SDU",
       "status": "outside-radius",
       "coordinates": [
         -43.1638162,
@@ -107,7 +107,7 @@
       "straight_line_m": 8754
     },
     "https://maps.app.goo.gl/fYKyHM98FECg4Rh37": {
-      "label": "Aeropuerto Internacional de Galeão — GIG",
+      "label": "Aeropuerto Internacional de Galeão - GIG",
       "status": "outside-radius",
       "coordinates": [
         -43.2566277,
@@ -258,7 +258,7 @@
       "walking_m": 222
     },
     "https://maps.app.goo.gl/XGKp1kRCJ7QPTxHF8": {
-      "label": "Acceso D — Sá Ferreira",
+      "label": "Acceso D - Sá Ferreira",
       "status": "walking",
       "coordinates": [
         -43.1949597,
@@ -268,7 +268,7 @@
       "walking_m": 561
     },
     "https://maps.app.goo.gl/ticXHBt5opGRzxQU9": {
-      "label": "Acceso A — Plaza General Osório",
+      "label": "Acceso A - Plaza General Osório",
       "status": "walking",
       "coordinates": [
         -43.1977855,
@@ -423,7 +423,7 @@
       "walking_m": 546
     },
     "https://maps.app.goo.gl/Ln3fcou14Pt2jr8n8": {
-      "label": "Hospital Copa D’Or — privado",
+      "label": "Hospital Copa D’Or - privado",
       "status": "outside-radius",
       "coordinates": [
         -43.1904952,
@@ -432,7 +432,7 @@
       "straight_line_m": 2104
     },
     "https://maps.app.goo.gl/aWzNQkcHLEEktidVA": {
-      "label": "Hospital Municipal Miguel Couto — público",
+      "label": "Hospital Municipal Miguel Couto - público",
       "status": "outside-radius",
       "coordinates": [
         -43.2235881,
@@ -646,7 +646,7 @@
       "walking_m": 548
     },
     "https://www.google.com/maps/search/?api=1&query=La+Parisiense%2C+R.+Francisco+S%C3%A1%2C+51+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-001": {
-      "label": "La Parisiense — Rua Francisco Sá, 51",
+      "label": "La Parisiense - Rua Francisco Sá, 51",
       "coordinates": [
         -43.192220983651,
         -22.983359011348

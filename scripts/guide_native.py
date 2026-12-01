@@ -181,31 +181,31 @@ def sea_conditions(lang):
         'es': ('Mar y viento · Copacabana', 'Olas', 'Viento', 'Ráfagas', 'Consultando previsión…', 'Previsión regional para la costa. Sigue las banderas e indicaciones de los socorristas.'),
     }[lang]
     return (f'<section class="sea-conditions native-card" data-sea-conditions aria-labelledby="sea-title"><h2 id="sea-title">{e(title)}</h2>'
-            f'<dl class="sea-values"><div><dt><span class="sea-condition-icon">{icon_3d("sea-wave")}</span><span>{e(waves)}</span></dt><dd><strong data-sea-value="waveHeight">—</strong> <small data-sea-period></small></dd></div>'
-            f'<div><dt><span class="sea-condition-icon">{icon_3d("sea-wind")}</span><span>{e(wind)}</span></dt><dd><strong data-sea-value="windSpeed">—</strong> <small data-sea-direction></small></dd></div>'
-            f'<div><dt><span class="sea-condition-icon">{icon_3d("sea-gust")}</span><span>{e(gusts)}</span></dt><dd><strong data-sea-value="windGusts">—</strong></dd></div></dl>'
+            f'<dl class="sea-values"><div><dt><span class="sea-condition-icon">{icon_3d("sea-wave")}</span><span>{e(waves)}</span></dt><dd><strong data-sea-value="waveHeight">-</strong> <small data-sea-period></small></dd></div>'
+            f'<div><dt><span class="sea-condition-icon">{icon_3d("sea-wind")}</span><span>{e(wind)}</span></dt><dd><strong data-sea-value="windSpeed">-</strong> <small data-sea-direction></small></dd></div>'
+            f'<div><dt><span class="sea-condition-icon">{icon_3d("sea-gust")}</span><span>{e(gusts)}</span></dt><dd><strong data-sea-value="windGusts">-</strong></dd></div></dl>'
             f'<p class="sea-status" data-sea-status role="status">{e(loading)}</p><p class="sea-note">{e(note)} '
             '<a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></p></section>')
 
 
 def local_clocks(lang):
     labels = {
-        'pt': ('Horários locais', ['Brasil — Brasília', 'EUA — Washington, D.C.', 'Itália — Roma', 'Argentina — Buenos Aires', 'Singapura — Singapura', 'Reino Unido — Londres'], 'Ajuste automático de fuso e horário de verão por cidade.'),
-        'en': ('Local times', ['Brazil — Brasília', 'USA — Washington, D.C.', 'Italy — Rome', 'Argentina — Buenos Aires', 'Singapore — Singapore', 'United Kingdom — London'], 'Time zones and daylight saving adjust automatically by city.'),
-        'es': ('Horas locales', ['Brasil — Brasilia', 'EE. UU. — Washington, D. C.', 'Italia — Roma', 'Argentina — Buenos Aires', 'Singapur — Singapur', 'Reino Unido — Londres'], 'Zona horaria y horario de verano ajustados automáticamente por ciudad.'),
+        'pt': ('Horários locais', ['Brasil - Brasília', 'EUA - Washington, D.C.', 'Itália - Roma', 'Argentina - Buenos Aires', 'Singapura - Singapura', 'Reino Unido - Londres'], 'Ajuste automático de fuso e horário de verão por cidade.'),
+        'en': ('Local times', ['Brazil - Brasília', 'USA - Washington, D.C.', 'Italy - Rome', 'Argentina - Buenos Aires', 'Singapore - Singapore', 'United Kingdom - London'], 'Time zones and daylight saving adjust automatically by city.'),
+        'es': ('Horas locales', ['Brasil - Brasilia', 'EE. UU. - Washington, D. C.', 'Italia - Roma', 'Argentina - Buenos Aires', 'Singapur - Singapur', 'Reino Unido - Londres'], 'Zona horaria y horario de verano ajustados automáticamente por ciudad.'),
     }
     heading, cities, note = labels[lang]
     zones = ['America/Sao_Paulo', 'America/New_York', 'Europe/Rome', 'America/Argentina/Buenos_Aires', 'Asia/Singapore', 'Europe/London']
     flags = ['/assets/flags/pt.svg', '/assets/flags/en-round.svg', '/assets/flags/it.svg', '/assets/flags/ar.svg', '/assets/flags/sg.svg', '/assets/flags/gb.svg']
-    clocks = ''.join(f'<div class="local-clock" data-time-zone="{zone}"><h3><img class="local-clock-flag" src="{flag}" alt="{e(city.split(" — ")[0])}" width="32" height="32"/><span>{e(city.split(" — ")[1])}</span></h3><time data-clock-time>--:--:--</time><span data-clock-date></span><small data-clock-offset></small></div>' for city, zone, flag in zip(cities, zones, flags))
+    clocks = ''.join(f'<div class="local-clock" data-time-zone="{zone}"><h3><img class="local-clock-flag" src="{flag}" alt="{e(city.split(" - ")[0])}" width="32" height="32"/><span>{e(city.split(" - ")[1])}</span></h3><time data-clock-time>--:--:--</time><span data-clock-date></span><small data-clock-offset></small></div>' for city, zone, flag in zip(cities, zones, flags))
     return f'<section class="native-card local-clocks" aria-labelledby="local-clocks-title"><h2 id="local-clocks-title">{e(heading)}</h2><div class="local-clocks-grid">{clocks}</div><p>{e(note)}</p></section>'
 
 
 def airport_transfers(lang):
     labels = {
-        'pt': ('Até Rua Raul Pompéia, 131 — Copacabana', 'Ver trajeto até o prédio', 'Consulte o tempo atual no Google Maps.', 'Aeroporto Santos Dumont — SDU', 'Aeroporto Internacional do Galeão — GIG'),
-        'en': ('To Rua Raul Pompéia, 131 — Copacabana', 'View route to the building', 'Check the current travel time on Google Maps.', 'Santos Dumont Airport — SDU', 'Galeão International Airport — GIG'),
-        'es': ('Hasta Rua Raul Pompéia, 131 — Copacabana', 'Ver trayecto hasta el edificio', 'Consulta el tiempo actual en Google Maps.', 'Aeropuerto Santos Dumont — SDU', 'Aeropuerto Internacional de Galeão — GIG'),
+        'pt': ('Até Rua Raul Pompéia, 131 - Copacabana', 'Ver trajeto até o prédio', 'Consulte o tempo atual no Google Maps.', 'Aeroporto Santos Dumont - SDU', 'Aeroporto Internacional do Galeão - GIG'),
+        'en': ('To Rua Raul Pompéia, 131 - Copacabana', 'View route to the building', 'Check the current travel time on Google Maps.', 'Santos Dumont Airport - SDU', 'Galeão International Airport - GIG'),
+        'es': ('Hasta Rua Raul Pompéia, 131 - Copacabana', 'Ver trayecto hasta el edificio', 'Consulta el tiempo actual en Google Maps.', 'Aeropuerto Santos Dumont - SDU', 'Aeropuerto Internacional de Galeão - GIG'),
     }
     _destination, action, fallback, sdu, gig = labels[lang]
     airports = [('sdu', sdu, 'Aeroporto Santos Dumont (SDU), Rio de Janeiro, RJ, Brasil', 'https://maps.app.goo.gl/iq6CcoLazX9RHe7dA'), ('gig', gig, 'Aeroporto Internacional do Galeão (GIG), Terminal 2, Rio de Janeiro, RJ, Brasil', 'https://maps.app.goo.gl/fYKyHM98FECg4Rh37')]
@@ -225,7 +225,7 @@ def exchange_rates(lang):
     heading, names, note, loading, source = labels[lang]
     ids = ['usd-tourism', 'ars', 'eur', 'brl']
     flags = ['/assets/flags/en-round.svg', '/assets/flags/ar.svg', '/assets/flags/eu.svg', '/assets/flags/pt.svg']
-    cards = ''.join(f'<div class="exchange-rate" data-exchange-id="{key}"><h4><img class="exchange-flag" src="{flag}" alt="{e(name)}" title="{e(name)}" width="28" height="28"/></h4><output>—</output><small data-exchange-unit></small><time></time></div>' for key, name, flag in zip(ids, names, flags))
+    cards = ''.join(f'<div class="exchange-rate" data-exchange-id="{key}"><h4><img class="exchange-flag" src="{flag}" alt="{e(name)}" title="{e(name)}" width="28" height="28"/></h4><output>-</output><small data-exchange-unit></small><time></time></div>' for key, name, flag in zip(ids, names, flags))
     return f'<section class="exchange-rates" data-exchange-rates aria-labelledby="exchange-title"><h3 id="exchange-title">{e(heading)}</h3><div class="exchange-grid">{cards}</div><p data-exchange-status>{e(loading)}</p><p>{e(note)} <a href="https://docs.awesomeapi.com.br/api-de-moedas" target="_blank" rel="noopener noreferrer">{e(source)}: AwesomeAPI</a></p></section>'
 
 
@@ -423,9 +423,9 @@ def build_native(page, content, upgrades, photos):
         chapters.append(f'<section class="native-chapter{ " activities-chapter" if page["image"]["src"].endswith("-09.jpg") else "" }"><div class="native-visual"><div class="native-photo">{photograph(page, chapter, upgrades, photos)}</div></div><div class="native-panel">{top}{subtitle}{chapter_content}{navigation}</div></section>')
     clocks_script = '\n  <script src="/world-clocks.js?v=20261117-1" defer></script>\n  <script src="/airport-transfers.js?v=20261119-entry-refresh" defer></script>' if page['image']['src'].endswith('-04.jpg') else ''
     wifi_script = '\n  <script src="/wifi-copy.js?v=20261127-1" defer></script>' if page['image']['src'].endswith('-05.jpg') else ''
-    exchange_script = '\n  <script src="/exchange-rates.js?v=20261119-entry-refresh" defer></script>' if page['image']['src'].endswith('-10.jpg') else ''
-    sun_script = '\n  <script src="/sun-times.js?v=20261123-1" defer></script>' if page['image']['src'].endswith('-09.jpg') else ''
-    sea_script = '\n  <script type="module" src="/sea-conditions.js?v=20261119-background-refresh"></script>' if page['image']['src'].endswith(('-09.jpg','-14.jpg')) else ''
+    exchange_script = '\n  <script src="/exchange-rates.js?v=20261119-entry-refresh-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-10.jpg') else ''
+    sun_script = '\n  <script src="/sun-times.js?v=20261123-1-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-09.jpg') else ''
+    sea_script = '\n  <script type="module" src="/sea-conditions.js?v=20261119-background-refresh-short-dash-20261201"></script>' if page['image']['src'].endswith(('-09.jpg','-14.jpg')) else ''
     native_style = '20261124-activities-compact-links' if page['image']['src'].endswith('-09.jpg') else '20261123-information-reframe' if page['image']['src'].endswith(('-10.jpg','-14.jpg')) else '20261119-theme'
     if page['image']['src'].endswith('-06.jpg'):
         native_style = '20261127-rules-centered-single-line'
@@ -452,11 +452,11 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261126-desktop-reference"/>
   <link rel="stylesheet" href="/native-guide.css?v={native_style}"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261124-crisp-consistent"/>
-  <script src="/site.js?v=20261201-fixed-mobile-contact" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=20261201-fixed-mobile-contact-short-dash-20261201" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261119-dashboard-toggle"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
-<link rel="stylesheet" href="/icon-frames.css?v=20261201-consistent-topic-icons"/>
+<link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
 <link rel="stylesheet" href="/responsive-layout.css?v=20261201-consistent-phone-center"/>
 </head>

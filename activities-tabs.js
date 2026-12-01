@@ -20,7 +20,7 @@
    const destination=flag.getAttribute('data-activities-path-'+index);
    if (destination) flag.href=destination;
   }
-  document.title=document.body.dataset.activitiesTitle+' — '+tabs[index].textContent.trim();
+  document.title=document.body.dataset.activitiesTitle+' - '+tabs[index].textContent.trim();
   if (remember && new URL(tabs[index].href).pathname!==location.pathname) history.pushState({topic:index},'',tabs[index].href);
   if (focus) tabs[index].focus();
  }

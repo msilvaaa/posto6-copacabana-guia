@@ -182,9 +182,9 @@
               },
               {
                 "text": {
-                  "pt": "Rio2 Parking — Rua Raul Pompéia, 94",
-                  "en": "Rio2 Parking — Rua Raul Pompéia, 94",
-                  "es": "Rio2 Parking — Rua Raul Pompéia, 94"
+                  "pt": "Rio2 Parking - Rua Raul Pompéia, 94",
+                  "en": "Rio2 Parking - Rua Raul Pompéia, 94",
+                  "es": "Rio2 Parking - Rua Raul Pompéia, 94"
                 },
                 "href": "https://maps.app.goo.gl/X4f2KwakruPqYVuEA"
               },
@@ -250,17 +250,17 @@
             "items": [
               {
                 "text": {
-                  "pt": "Aeroporto Santos Dumont — 8,3 km",
-                  "en": "Santos Dumont Airport — 8.3 km",
-                  "es": "Aeropuerto Santos Dumont — 8,3 km"
+                  "pt": "Aeroporto Santos Dumont - 8,3 km",
+                  "en": "Santos Dumont Airport - 8.3 km",
+                  "es": "Aeropuerto Santos Dumont - 8,3 km"
                 },
                 "href": "https://maps.app.goo.gl/iq6CcoLazX9RHe7dA"
               },
               {
                 "text": {
-                  "pt": "Aeroporto Internacional do Galeão — 20 km",
-                  "en": "Galeão International Airport — 20 km",
-                  "es": "Aeropuerto Internacional de Galeão — 20 km"
+                  "pt": "Aeroporto Internacional do Galeão - 20 km",
+                  "en": "Galeão International Airport - 20 km",
+                  "es": "Aeropuerto Internacional de Galeão - 20 km"
                 },
                 "href": "https://maps.app.goo.gl/fYKyHM98FECg4Rh37"
               }
@@ -441,17 +441,17 @@
         "sections": [
           {
             "title": {
-              "pt": "Metrô — General Osório",
-              "en": "Metro — General Osório",
-              "es": "Metro — General Osório"
+              "pt": "Metrô - General Osório",
+              "en": "Metro - General Osório",
+              "es": "Metro - General Osório"
             },
             "icon": "transport",
             "items": [
               {
                 "text": {
-                  "pt": "Acesso D — Sá Ferreira",
-                  "en": "Access D — Sá Ferreira",
-                  "es": "Acceso D — Sá Ferreira"
+                  "pt": "Acesso D - Sá Ferreira",
+                  "en": "Access D - Sá Ferreira",
+                  "es": "Acceso D - Sá Ferreira"
                 },
                 "href": "https://maps.app.goo.gl/XGKp1kRCJ7QPTxHF8"
               },
@@ -464,9 +464,9 @@
               },
               {
                 "text": {
-                  "pt": "Acesso A — Praça General Osório",
-                  "en": "Access A — General Osório Square",
-                  "es": "Acceso A — Plaza General Osório"
+                  "pt": "Acesso A - Praça General Osório",
+                  "en": "Access A - General Osório Square",
+                  "es": "Acceso A - Plaza General Osório"
                 },
                 "href": "https://maps.app.goo.gl/ticXHBt5opGRzxQU9"
               },
@@ -522,17 +522,17 @@
             "items": [
               {
                 "text": {
-                  "pt": "Aeroporto Internacional do Galeão — GIG",
-                  "en": "Galeão International Airport — GIG",
-                  "es": "Aeropuerto Internacional de Galeão — GIG"
+                  "pt": "Aeroporto Internacional do Galeão - GIG",
+                  "en": "Galeão International Airport - GIG",
+                  "es": "Aeropuerto Internacional de Galeão - GIG"
                 },
                 "href": "https://maps.app.goo.gl/fYKyHM98FECg4Rh37"
               },
               {
                 "text": {
-                  "pt": "Aeroporto Santos Dumont — SDU",
-                  "en": "Santos Dumont Airport — SDU",
-                  "es": "Aeropuerto Santos Dumont — SDU"
+                  "pt": "Aeroporto Santos Dumont - SDU",
+                  "en": "Santos Dumont Airport - SDU",
+                  "es": "Aeropuerto Santos Dumont - SDU"
                 },
                 "href": "https://maps.app.goo.gl/iq6CcoLazX9RHe7dA"
               }
@@ -637,9 +637,9 @@
             "items": [
               {
                 "text": {
-                  "pt": "Bike Itaú — Tembici",
-                  "en": "Bike Itaú — Tembici",
-                  "es": "Bike Itaú — Tembici"
+                  "pt": "Bike Itaú - Tembici",
+                  "en": "Bike Itaú - Tembici",
+                  "es": "Bike Itaú - Tembici"
                 },
                 "href": "https://www.tembici.com.br/"
               },
@@ -1061,7 +1061,8 @@
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Baked+Padaria+%26+Forneria%2C+Rua+Visconde+de+Piraj%C3%A1%2C+183+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
               }
-            ]
+            ],
+            "hide_heading": true
           },
           {
             "title": {
@@ -1686,7 +1687,8 @@
                 },
                 "href": "https://maps.google.com/?q=Botafogo+Praia+Shopping%2C+Praia+de+Botafogo%2C+400%2C+Rio+de+Janeiro%2C+RJ"
               }
-            ]
+            ],
+            "hide_heading": true
           },
           {
             "title": {
@@ -1747,13 +1749,6 @@
             "items": [
               {
                 "text": {
-                  "pt": "Supermercado Zona Sul",
-                  "en": "Supermercado Zona Sul",
-                  "es": "Supermercado Zona Sul"
-                }
-              },
-              {
-                "text": {
                   "pt": "Zona Sul",
                   "en": "Zona Sul",
                   "es": "Zona Sul"
@@ -1769,9 +1764,9 @@
                 },
                 "href": "https://maps.app.goo.gl/14bbzSfMGoZmZEFn7",
                 "full_label": {
-                  "pt": "Rua Francisco Sá, 35 — Copacabana",
-                  "en": "Rua Francisco Sá, 35 — Copacabana",
-                  "es": "Rua Francisco Sá, 35 — Copacabana"
+                  "pt": "Rua Francisco Sá, 35 - Copacabana",
+                  "en": "Rua Francisco Sá, 35 - Copacabana",
+                  "es": "Rua Francisco Sá, 35 - Copacabana"
                 },
                 "single_line": true,
                 "address": "R. Francisco Sá, 35",
@@ -1841,7 +1836,8 @@
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=P%C3%A3o+de+A%C3%A7%C3%BAcar%2C+Av.+Nossa+Sra.+de+Copacabana%2C+1162+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22070-011"
               }
-            ]
+            ],
+            "hide_heading": true
           },
           {
             "title": {
@@ -1908,9 +1904,9 @@
             "items": [
               {
                 "text": {
-                  "pt": "Ligar 192 — emergência médica",
-                  "en": "Call 192 — medical emergency",
-                  "es": "Llamar al 192 — emergencia médica"
+                  "pt": "Ligar 192 - emergência médica",
+                  "en": "Call 192 - medical emergency",
+                  "es": "Llamar al 192 - emergencia médica"
                 },
                 "href": "tel:192"
               },
@@ -1951,17 +1947,17 @@
             "items": [
               {
                 "text": {
-                  "pt": "Hospital Copa D’Or — particular",
-                  "en": "Hospital Copa D’Or — private",
-                  "es": "Hospital Copa D’Or — privado"
+                  "pt": "Hospital Copa D’Or - particular",
+                  "en": "Hospital Copa D’Or - private",
+                  "es": "Hospital Copa D’Or - privado"
                 },
                 "href": "https://maps.app.goo.gl/Ln3fcou14Pt2jr8n8"
               },
               {
                 "text": {
-                  "pt": "Hospital Municipal Miguel Couto — público",
-                  "en": "Hospital Municipal Miguel Couto — public",
-                  "es": "Hospital Municipal Miguel Couto — público"
+                  "pt": "Hospital Municipal Miguel Couto - público",
+                  "en": "Hospital Municipal Miguel Couto - public",
+                  "es": "Hospital Municipal Miguel Couto - público"
                 },
                 "href": "https://maps.app.goo.gl/aWzNQkcHLEEktidVA"
               }
@@ -2117,9 +2113,9 @@
               },
               {
                 "text": {
-                  "pt": "Bounce — guarda-volumes",
-                  "en": "Bounce — luggage storage",
-                  "es": "Bounce — consigna de equipaje"
+                  "pt": "Bounce - guarda-volumes",
+                  "en": "Bounce - luggage storage",
+                  "es": "Bounce - consigna de equipaje"
                 },
                 "href": "https://pt.bounce.com/"
               }

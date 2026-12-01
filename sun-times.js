@@ -12,7 +12,7 @@
   const valid=row && ['sunrise','sunset'].every(key=>typeof row[key]==='string' && row[key].startsWith(today+'T') && Number.isFinite(Date.parse(row[key])));
   for (const key of ['sunrise','sunset']) {
    const output=panel.querySelector(`[data-sun-value="${key}"]`);
-   output.textContent=valid?time.format(new Date(row[key])):'—';
+   output.textContent=valid?time.format(new Date(row[key])):'-';
    if (valid) output.dateTime=row[key]; else output.removeAttribute('datetime');
   }
   lastDate=today;

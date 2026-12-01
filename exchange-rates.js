@@ -21,7 +21,7 @@
   }
   function unavailable() {
     for (const card of box.querySelectorAll('[data-exchange-id]')) {
-      card.querySelector('output').textContent = '—';
+      card.querySelector('output').textContent = '-';
       card.querySelector('[data-exchange-unit]').textContent = '';
       card.querySelector('time').textContent = '';
       card.querySelector('time').removeAttribute('datetime');
