@@ -179,6 +179,12 @@
  document.body.dataset.whatsappTitle='';
  let frame;
  function align() {
+  if (!desktop.matches) {
+   contact.style.visibility='visible';
+   if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
+   else heading.style.removeProperty('max-width');
+   return;
+  }
   const scale=Number(document.documentElement.dataset.guideScale)||1;
   const box=element=>{const r=element.getBoundingClientRect();return {left:r.left/scale,y:r.y/scale,width:r.width/scale,height:r.height/scale,bottom:r.bottom/scale};};
   const parent=box(container);

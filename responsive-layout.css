@@ -138,3 +138,14 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  }
  html[data-fluid-frame] .site-contact-corner .site-whatsapp { width:48px; height:48px; flex-basis:48px; padding:10px; }
 }
+
+/* Phone reading alignment and centered booking action. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .home-cover-copy { text-align:center; }
+ html[data-fluid-frame] .home-cover-copy h1 { max-width:100%; margin-inline:auto; }
+ html[data-fluid-frame] .home-cover-subtitle { margin-inline:auto; text-align:center; }
+ html[data-fluid-frame] .home-cover-cta { position:relative; left:auto; right:auto; display:flex; width:fit-content; margin-inline:auto; }
+ html[data-fluid-frame] :is(.native-card-copy,.section-copy,.native-description,.native-body-copy,.section-intro) { text-align:center; }
+ html[data-fluid-frame] .illustrated-card .native-card-copy { grid-column:1 / -1; }
+ html[data-fluid-frame] .native-link { justify-content:center; }
+}
