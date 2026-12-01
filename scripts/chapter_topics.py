@@ -78,7 +78,8 @@ def render(source,page,index=0):
  heading=panel.all(lambda n:n.tag=='h1')[0];position=panel.children.index(heading)+1
  tab_order=[1,0] if suffix=='-11.jpg' else [0,2,1] if suffix=='-12.jpg' else range(len(labels))
  tabs=''.join(f'<a id="activities-tab-{i}" role="tab" data-activities-topic="{i}" aria-controls="activities-panel-{i}" aria-selected="{str(i==index).lower()}" tabindex="{0 if i==index else -1}" href="{topic_url(page,i)}"'+(' aria-current="page"' if i==index else '')+f'>{escape(label)}</a>' for i in tab_order for label in [labels[i]])
- nav=fragment(f'<nav class="activities-topic-tabs" style="--topic-count:{len(labels)}" role="tablist" aria-label="{escape(body.attrs["data-activities-title"],quote=True)}">{tabs}</nav>')
+ reference = ' data-delivery-reference="1"' if suffix=='-12.jpg' else ''
+ nav=fragment(f'<nav{reference} class="activities-topic-tabs" style="--topic-count:{len(labels)}" role="tablist" aria-label="{escape(body.attrs["data-activities-title"],quote=True)}">{tabs}</nav>')
  panel.insert(position,nav)
  for i,topic in enumerate(panels):panel.insert(position+i+1,topic)
  for card in bottom_cards:card.remove();panel.add(card)
@@ -94,5 +95,5 @@ def render(source,page,index=0):
   head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261130-small-notes'}))
   head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
  head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261125-topic-photo-fallback'}))
- head.add(Node('script',{'src':'/activities-tabs.js?v=20261125-topic-photo-fallback-short-dash-20261201','defer':None}))
+ head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
  return doc.html()
