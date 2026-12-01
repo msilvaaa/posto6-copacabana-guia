@@ -13,6 +13,10 @@
 .native-card:has(.bakery-links) .native-link>.venue-name { font-size:14px; }
 .inline-walking-label>.walking-label-tail { white-space:nowrap; }
 .walking-label-tail>.walking-distance-symbol { display:inline-block; margin-inline-start:0; }
+/* Wrap complete cafe links as units, never the establishment name itself. */
+:root .single-line-venue-links .place-link-pair { display:flex; flex-wrap:wrap; justify-content:center; gap:0 12px; }
+.single-line-venue-links .place-link-pair>div { flex:0 0 auto; max-width:100%; }
+.single-line-venue-links .place-link-pair .venue-name { white-space:nowrap; }
 html[data-guide-layout] .guide-content :is(.bank-links,.pharmacy-links,.fort-links,.gym-links,.bakery-links)[data-stack-venue-names] { grid-template-columns:1fr; }
 .bank-links[data-stack-venue-names] { grid-template-rows:none; grid-auto-flow:row; }
 .guide-content .native-restaurant-card { width:100%; max-width:none; }
