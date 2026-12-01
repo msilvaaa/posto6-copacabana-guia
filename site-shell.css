@@ -1,4 +1,8 @@
 * { box-sizing: border-box; }
+/* One text-link size across pages, languages and screen widths. */
+:root body a,
+:root body a .venue-name,
+:root body a.cover-html-button::after { font-size:14px!important; }
 html,body { margin: 0; padding: 0; font-family: Arial,Helvetica,sans-serif; color: #111; background: #f3f1ed; }
 body.site-page { height: 100vh; height: 100dvh; overflow: hidden; }
 .site-frame { display: grid; grid-template-rows: minmax(0,1fr); width: 100%; max-width: 1664px; height: 100%; margin: auto; }
