@@ -59,6 +59,7 @@ def render(source,page,index=0):
   for cards in groups:
    for card in list(cards):
     if card.all(lambda n:n.has('parcel')):
+     card.attrs['class'] += ' restaurant-delivery-notice'
      cards.remove(card);bottom_cards.append(card)
  assert len(groups)==len(labels)
  panels=[]
@@ -94,6 +95,6 @@ def render(source,page,index=0):
  if suffix=='-11.jpg':
   head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261130-small-notes'}))
   head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
- head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261125-topic-photo-fallback'}))
+ head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261201-phone-delivery-spacing'}))
  head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
  return doc.html()

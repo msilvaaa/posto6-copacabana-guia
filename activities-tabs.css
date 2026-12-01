@@ -30,3 +30,8 @@ html[data-theme="dark"] .activities-topic-tabs>a[aria-selected="true"] { backgro
 /* Reserve scrollbar space so changing topic cannot resize the photo column. */
 .native-guide .site-reading:has(>.activities-chapter) { scrollbar-gutter:stable; }
 .activities-chapter .native-photo>[data-topic-photo] { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+
+/* One shared, slightly higher delivery notice across the phone restaurant tabs. */
+@media (max-width:640px) {
+ .restaurant-delivery-notice { margin-top:36px!important; }
+}
