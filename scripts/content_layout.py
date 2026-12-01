@@ -67,7 +67,7 @@ def add_walking_symbols(doc):
         destination = link.attrs.get('data-walking-destination') or link.attrs.get('href')
         entry = walking_distances().get(destination, {})
         distance = entry.get('walking_m')
-        if entry.get('status') != 'walking' or not isinstance(distance, (int, float)) or not 0 < distance < 1000:
+        if entry.get('status') != 'walking' or not isinstance(distance, (int, float)) or not 0 < distance <= 1300:
             continue
         if link.all(lambda node: node.has('walking-distance-symbol')):
             continue

@@ -2,22 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {handle, CANONICAL, UPSTREAM} from './worker.mjs';
 
-test('canonical entry and old bookmarks preserve language, paths and query', async () => {
+test('canonical entry and language aliases preserve paths and query', async () => {
   const cases = [
     [CANONICAL+'/',302,CANONICAL+'/pt/'],
-    [CANONICAL+'/guia',308,CANONICAL+'/pt/'],
-    [CANONICAL+'/guia/',308,CANONICAL+'/pt/'],
-    [CANONICAL+'/guia/pt/',308,CANONICAL+'/pt/'],
-    [CANONICAL+'/guia/es/restaurantes/?x=1',308,CANONICAL+'/es/restaurantes/?x=1'],
-    [CANONICAL+'/guia/en/activities/sport/',308,CANONICAL+'/en/activities/sport/'],
-    [CANONICAL+'/guia/assets/photo.webp?v=2',308,CANONICAL+'/assets/photo.webp?v=2'],
     [CANONICAL+'/eua',308,CANONICAL+'/en/'],
     [CANONICAL+'/eua/',308,CANONICAL+'/en/'],
     [CANONICAL+'/eua/activities/',308,CANONICAL+'/en/activities/'],
-    [CANONICAL+'/guia/eua/',308,CANONICAL+'/en/'],
     ['https://www.posto6copacabana.com.br/es/',308,CANONICAL+'/es/'],
     ['http://posto6copacabana.com.br/pt/',308,CANONICAL+'/pt/'],
-    ['https://posto6-guia-router.msilvawork.workers.dev/guia/pt/?x=1',308,CANONICAL+'/pt/?x=1'],
   ];
   for (const [url,status,destination] of cases) {
     const response=await handle(new Request(url),()=>{throw new Error('Redirect must not fetch the origin');});
@@ -56,4 +48,14 @@ test('public assets cache while HTML, APIs, data and private responses stay fres
     const before=entries.size;await handle(new Request(CANONICAL+path),fetcher,{cache});await handle(new Request(CANONICAL+path),fetcher,{cache});assert.equal(entries.size,before,path);
   }
   const before=entries.size;await handle(new Request(CANONICAL+'/private.css'),async()=>new Response('private',{headers:{'content-type':'text/css','cache-control':'private'}}),{cache});assert.equal(entries.size,before);
+});
+
+test('retired temporary paths and Worker addresses never reach the origin', async () => {
+  for (const url of [CANONICAL+'/guia',CANONICAL+'/guia/',CANONICAL+'/guia/pt/?x=1',CANONICAL+'/guia/assets/a.css','https://posto6-guia-router.msilvawork.workers.dev/','https://posto6-guia-router.msilvawork.workers.dev/guia/en/']) {
+    for (const method of ['GET','HEAD']) {
+      const response=await handle(new Request(url,{method}),()=>{throw Error('Retired address must not fetch upstream');});
+      assert.equal(response.status,410,url);assert.equal(response.headers.get('location'),null);
+      if (method==='HEAD') assert.equal(await response.text(),'');
+    }
+  }
 });

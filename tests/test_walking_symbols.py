@@ -1,4 +1,4 @@
-"""Walking badges require a verified pedestrian route strictly below one kilometre."""
+"""Walking badges require a verified pedestrian route up to 1,300 metres."""
 import sys
 import unittest
 from pathlib import Path
@@ -17,11 +17,12 @@ class WalkingSymbolsTests(unittest.TestCase):
         return doc.all(lambda node:node.has('walking-distance-symbol'))
 
     def test_threshold_uses_walking_route_not_straight_line(self):
-        for distance in (0,1000,1047,None):
+        for distance in (0,1301,None):
             self.assertEqual(self.render(distance),[])
         for status in ('unresolved','origin','outside-radius'):
             self.assertEqual(self.render(500,status),[])
-        self.assertEqual(len(self.render(999)),1)
+        for distance in (999,1000,1047,1300):
+            self.assertEqual(len(self.render(distance)),1)
 
     def test_symbol_is_small_localized_and_idempotent(self):
         for lang,label in [('pt','A pé'),('en','On foot'),('es','A pie')]:

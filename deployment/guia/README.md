@@ -6,8 +6,8 @@ em **https://posto6copacabana.com.br**, sem acrescentar `/guia` aos caminhos.
 - `/` abre `/pt/`.
 - Idiomas: `/pt/`, `/es/` e `/en/`.
 - `/eua` e `/eua/*` encaminham para `/en/` e `/en/*`.
-- `/guia` e `/guia/*` encaminham permanentemente aos caminhos definitivos.
-- `www` e os antigos endereços `workers.dev` encaminham ao domínio principal.
+- `/guia` e `/guia/*` estão desativados (HTTP 410).
+- `www` encaminha ao domínio principal. A URL `workers.dev` e as prévias do Worker estão desativadas.
 - Imagens, estilos, JavaScript, dados e APIs são servidos nos caminhos originais.
 
 ## Configuração
@@ -29,7 +29,7 @@ própria na chave de cache. Caminhos e datas não recebem mais o prefixo `/guia`
 ## Verificação da migração
 
 Confira a raiz, os três idiomas, a troca de idiomas, as imagens e fontes, os links
-dos estabelecimentos, as APIs e os redirecionamentos de `/guia/*`, `/eua` e `www`.
+dos estabelecimentos, as APIs e os redirecionamentos de `/eua` e `www`, e a desativação de `/guia/*` e `workers.dev`.
 O domínio definitivo usa o certificado HTTPS já emitido pela Cloudflare.
 
 ## Reversão

@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T18:33:52.710446+00:00",
+  "updated_at": "2026-12-01T18:59:16.430386+00:00",
   "origin": [
     -43.1919094,
     -22.9841532
   ],
-  "threshold_m": 1000,
+  "threshold_m": 1300,
   "mode": "foot",
   "source": "https://routing.openstreetmap.de/",
   "attribution": "© OpenStreetMap contributors",
@@ -127,7 +127,7 @@
     },
     "https://maps.app.goo.gl/CCuLTKmBoQ9qnmY48": {
       "label": "Banco Santander",
-      "status": "outside-walking-radius",
+      "status": "walking",
       "coordinates": [
         -43.1998075,
         -22.9843298
@@ -288,7 +288,7 @@
     },
     "https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9": {
       "label": "Belmonte Ipanema",
-      "status": "outside-walking-radius",
+      "status": "walking",
       "coordinates": [
         -43.2007764,
         -22.9864627
@@ -298,7 +298,7 @@
     },
     "https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9": {
       "label": "Belmonte Copacabana",
-      "status": "outside-walking-radius",
+      "status": "walking",
       "coordinates": [
         -43.1889891,
         -22.9757964
@@ -482,12 +482,13 @@
     },
     "https://maps.app.goo.gl/J4ZBPwMZKUXwW47f9": {
       "label": "Garota de Ipanema",
-      "status": "outside-radius",
+      "status": "outside-walking-radius",
       "coordinates": [
         -43.2030501,
         -22.9852626
       ],
-      "straight_line_m": 1147
+      "straight_line_m": 1147,
+      "walking_m": 1475
     },
     "https://maps.app.goo.gl/BcNT46YCfMs1STnXA": {
       "label": "Mercearia da Praça",
@@ -501,7 +502,7 @@
     },
     "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
       "label": "il Piccolo Cucina Bar",
-      "status": "outside-walking-radius",
+      "status": "walking",
       "coordinates": [
         -43.200700535998,
         -22.986502518405
