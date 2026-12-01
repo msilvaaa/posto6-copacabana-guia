@@ -3,8 +3,6 @@ export const UPSTREAM = 'https://posto6-copacabana-guia.pages.dev';
 export const CANONICAL = 'https://posto6copacabana.com.br';
 export const PREFIX = '/guia';
 export function localPath(path) {
-  if (path === PREFIX || path === PREFIX + '/') return '/pt/';
-  if (path.startsWith(PREFIX + '/')) path = path.slice(PREFIX.length);
   if (path === '/eua' || path === '/eua/') return '/en/';
   if (path.startsWith('/eua/')) return '/en/' + path.slice('/eua/'.length);
   return path;
@@ -18,6 +16,11 @@ const CACHE_REVISION = '20261201-canonical-domain-v1';
 const STATIC_ASSET = /\.(?:css|m?js|svg|webp|avif|png|jpe?g|gif|ico|woff2?|ttf|otf)$/i;
 export async function handle(request, fetcher = fetch, options = {}) {
   const url = new URL(request.url);
+  if (url.hostname.endsWith('.workers.dev') || url.pathname === PREFIX || url.pathname.startsWith(PREFIX + '/')) {
+    return new Response(request.method === 'HEAD' ? null : 'Este endereço temporário foi desativado.', {
+      status:410, headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}
+    });
+  }
   const path = localPath(url.pathname);
   if (url.origin !== CANONICAL || path !== url.pathname) {
     const destination = new URL(path, CANONICAL);

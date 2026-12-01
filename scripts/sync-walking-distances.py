@@ -66,7 +66,7 @@ def main():
     if 'https://maps.app.goo.gl/oHfNoJEv7JXWGAo18' in entries:
         entries['https://maps.app.goo.gl/oHfNoJEv7JXWGAo18']['status'] = 'origin'
     candidates = [(href, entry) for href, entry in entries.items()
-                  if entry.get('coordinates') and air_distance(entry['coordinates']) < 1000
+                  if entry.get('coordinates') and air_distance(entry['coordinates']) <= 1300
                   and href != 'https://maps.app.goo.gl/oHfNoJEv7JXWGAo18']
     coordinates = [ORIGIN] + [entry['coordinates'] for _,entry in candidates]
     encoded = ';'.join(','.join(map(str,point)) for point in coordinates)
@@ -84,13 +84,13 @@ def main():
             continue
         # Include snapping offsets, conservatively rounding upwards at the threshold.
         entry['walking_m'] = math.ceil(distance + origin_snap + snap)
-        entry['status'] = 'walking' if entry['walking_m'] < 1000 else 'outside-walking-radius'
+        entry['status'] = 'walking' if entry['walking_m'] <= 1300 else 'outside-walking-radius'
     result = {'updated_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),
-              'origin':ORIGIN, 'threshold_m':1000, 'mode':'foot',
+              'origin':ORIGIN, 'threshold_m':1300, 'mode':'foot',
               'source':'https://routing.openstreetmap.de/',
               'attribution':'© OpenStreetMap contributors', 'destinations':entries}
     DESTINATION.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n')
-    print('Destinations:',len(entries), 'walking under 1 km:',sum(e['status']=='walking' for e in entries.values()))
+    print('Destinations:',len(entries), 'walking up to 1.3 km:',sum(e['status']=='walking' for e in entries.values()))
     print('Unresolved:',sum(e['status']=='unresolved' for e in entries.values()))
 
 
