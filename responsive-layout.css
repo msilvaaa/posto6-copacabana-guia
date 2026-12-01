@@ -163,3 +163,27 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .rio-football .football-period,
  html[data-fluid-frame] .rio-football p.football-note { font:400 9px/1.3 Arial,Helvetica,sans-serif; text-align:center; }
 }
+
+/* One phone reading axis: heading, copy, notes and grouped links share the center. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.site-page :is(.native-panel,.section-panel) { text-align:center; }
+ html[data-fluid-frame] body.site-page :is(.native-panel,.section-panel) :is(h1,h2,h3,h4,p,figcaption,dt,dd,li) { text-align:center; }
+ html[data-fluid-frame] body.site-page :is(.native-panel,.section-panel) :is(.native-card-copy,.section-copy,.native-description,.native-body-copy,.sea-status,.sea-note,.football-period,.football-note) { margin-inline:auto; }
+ html[data-fluid-frame] .place-link-pair .native-link { justify-content:center; text-align:center; }
+ html[data-fluid-frame] .place-link-pair :is(.place-website,.place-locations,.venue-reference) { text-align:center; }
+ html[data-fluid-frame] body.site-page .native-card .venue-reference .venue-address { padding-inline:0!important; text-align:center; }
+ html[data-fluid-frame] .native-card-heading,
+ html[data-fluid-frame] .native-heading-text { justify-content:center; text-align:center; }
+ html[data-fluid-frame] .native-heading-text { min-width:0; }
+ html[data-fluid-frame] .native-card-heading>h2 { flex:0 1 auto; }
+ html[data-fluid-frame] .bank-links:not([data-stack-venue-names]) { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
+ html[data-fluid-frame] .local-clocks,
+ html[data-fluid-frame] .exchange-rates,
+ html[data-fluid-frame] .rio-football { margin-inline:auto; }
+ html[data-fluid-frame] .sea-values :is(dt,dd) { justify-content:center; text-align:center; }
+ html[data-fluid-frame] .native-panel :is(.service-hours,.transfer-status,.exchange-rates>p,.local-clocks>p) { text-align:center; }
+ html[data-fluid-frame] .section-panel :is(.section-copy,.instruction-list) { padding-inline:0; }
+ html[data-fluid-frame] .home-cover-brand { margin-inline:auto; text-align:center; }
+ html[data-fluid-frame] .home-cover-logo-text { align-items:center; text-align:center; }
+ html[data-fluid-frame] .home-cover-nav { justify-content:center; }
+}
