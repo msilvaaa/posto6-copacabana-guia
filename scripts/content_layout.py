@@ -113,13 +113,7 @@ def with_centered_content(source):
             content.add(child)
         panel.add(content)
     head = doc.all(lambda node: node.tag == 'head')[0]
-    version = '20261127-wifi-copy-walking' if 'class="wifi-connection"' in source else '20261127-walking-symbols-sport'
-    if 'class="information-services"' in source:
-        version = '20261130-information-services-alignment'
-    if has_place_pairs:
-        version = '20261130-guide-link-columns'
-    if doc.all(lambda node: node.has('walking-distance-symbol') or (node.has('guide-icon-3d') and node.attrs.get('data-symbol') in ('people', 'footprints'))):
-        version += '-white-indicators'
+    version = '20261201-restaurant-close-links'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
     if doc.all(lambda node: node.has('venue-name')):
         labels_version = '20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'
