@@ -187,3 +187,37 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .home-cover-logo-text { align-items:center; text-align:center; }
  html[data-fluid-frame] .home-cover-nav { justify-content:center; }
 }
+
+/* Phone-only activity alignment; the desktop composition remains untouched. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .activities-chapter .native-card:has(.fort-links) { display:block; }
+ html[data-fluid-frame] .activities-chapter .native-card:has(.fort-links) .native-card-heading { display:flex; align-items:center; justify-content:center; gap:8px; }
+ html[data-fluid-frame] .activities-chapter .native-card .native-card-copy { padding-inline:0; }
+ html[data-fluid-frame] .activities-chapter .native-card .native-description { padding-inline:0; text-align:center; }
+ html[data-fluid-frame] .activities-chapter .fort-links,
+ html[data-fluid-frame] .activities-chapter .gym-links { display:flex; flex-wrap:wrap; justify-content:center; gap:0 16px; }
+ html[data-fluid-frame] .activities-chapter .gym-links>.venue-reference { flex:0 0 auto; }
+ html[data-fluid-frame] .activities-chapter .bike-links { display:block; }
+ html[data-fluid-frame] .activities-chapter .bike-links>.place-link-pair { display:flex; flex-wrap:wrap; justify-content:center; gap:0 12px; }
+ html[data-fluid-frame] .activities-chapter .bike-links>.place-link-pair>div { flex:0 0 auto; }
+ html[data-fluid-frame] .activities-chapter .activities-agency-links { justify-content:center; }
+ html[data-fluid-frame] .activities-chapter .activities-shared-weather { grid-template-columns:1fr; justify-items:center; gap:10px; padding-inline:0; }
+ html[data-fluid-frame] .activities-chapter .activities-shared-weather .activity-weather-container { width:100%; }
+ html[data-fluid-frame] .activities-chapter .activities-shared-weather .site-weather { justify-content:center; text-align:center; }
+ /* One phone axis for bars, cafes, restaurants, shops and supermarkets. */
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .place-link-pair { display:grid; grid-template-columns:minmax(0,1fr); justify-content:center; gap:0; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-link { width:fit-content; max-width:100%; margin-inline:auto; justify-content:center; }
+ html[data-fluid-frame] .guide-topic-chapter .place-link-pair .venue-name { white-space:nowrap; }
+ html[data-fluid-frame] .guide-topic-chapter .bakery-links { grid-template-columns:minmax(0,1fr)!important; justify-items:center; }
+ html[data-fluid-frame] .activities-topic-tabs[data-delivery-reference] { display:flex; flex-wrap:wrap; justify-content:center; gap:2px; padding:3px; }
+ html[data-fluid-frame] .activities-topic-tabs[data-delivery-reference]>a { flex:1 0 auto; min-width:max-content; padding-inline:2px; white-space:nowrap; overflow-wrap:normal; }
+ /* Shopping and supermarket pictograms stay on the left of the link group. */
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) { display:grid; grid-template-columns:40px minmax(0,max-content); gap:8px; width:fit-content; max-width:100%; margin-inline:auto; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-card-heading { display:contents; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-icon { grid-column:1; grid-row:1; margin:0; align-self:start; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-card-copy { grid-column:2; grid-row:1; width:100%; padding-inline:0; }
+ html[data-fluid-frame] .emergency-services>.native-card:has(.pharmacy-delivery) { grid-column:1 / -1; display:block; }
+ html[data-fluid-frame] .pharmacy-delivery { width:100%; margin-inline:auto; text-align:center; }
+ html[data-fluid-frame] .pharmacy-delivery h3 { justify-content:center; }
+ html[data-fluid-frame] .pharmacy-delivery p { padding-inline:0; margin-inline:auto; text-align:center; }
+}
