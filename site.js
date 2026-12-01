@@ -11,7 +11,7 @@
   const url = new URL(anchor.href, location.href);
   if (/^https?:$/.test(url.protocol) && url.origin !== location.origin) {
    anchor.target = '_blank'; anchor.rel = 'noopener noreferrer';
-   anchor.title = anchor.title ? `${anchor.title} — ${strings.external}` : strings.external;
+   anchor.title = anchor.title ? `${anchor.title} - ${strings.external}` : strings.external;
   }
  }
  // Grow invisible link targets without changing the artwork or crossing another destination.

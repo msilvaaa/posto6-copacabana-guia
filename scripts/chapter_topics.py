@@ -74,7 +74,7 @@ def render(source,page,index=0):
  for chapter in chapters[1:]:chapter.remove()
  title=doc.all(lambda n:n.tag=='title')[0]
  body.attrs['data-activities-title']=''.join(str(x) for x in title.children)
- title.children=[body.attrs['data-activities-title']+' — '+labels[index]]
+ title.children=[body.attrs['data-activities-title']+' - '+labels[index]]
  heading=panel.all(lambda n:n.tag=='h1')[0];position=panel.children.index(heading)+1
  tab_order=[1,0] if suffix=='-11.jpg' else [0,2,1] if suffix=='-12.jpg' else range(len(labels))
  tabs=''.join(f'<a id="activities-tab-{i}" role="tab" data-activities-topic="{i}" aria-controls="activities-panel-{i}" aria-selected="{str(i==index).lower()}" tabindex="{0 if i==index else -1}" href="{topic_url(page,i)}"'+(' aria-current="page"' if i==index else '')+f'>{escape(label)}</a>' for i in tab_order for label in [labels[i]])
@@ -94,5 +94,5 @@ def render(source,page,index=0):
   head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261130-small-notes'}))
   head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
  head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261125-topic-photo-fallback'}))
- head.add(Node('script',{'src':'/activities-tabs.js?v=20261125-topic-photo-fallback','defer':None}))
+ head.add(Node('script',{'src':'/activities-tabs.js?v=20261125-topic-photo-fallback-short-dash-20261201','defer':None}))
  return doc.html()

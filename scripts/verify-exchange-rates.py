@@ -24,7 +24,7 @@ with sync_playwright() as p:
         cards = page.locator('.native-card.illustrated-card')
         assert cards.nth(0).locator('[data-exchange-rates]').count() == 0
         assert cards.nth(1).locator('[data-exchange-rates]').count() == 1
-        assert all(text != '—' for text in page.locator('.exchange-rate output').all_text_contents())
+        assert all(text != '-' for text in page.locator('.exchange-rate output').all_text_contents())
         assert '155223' in page.locator('[data-exchange-id="ars"] .exchange-value').inner_text().replace('.', '').replace(',', '')
         assert 'R$' in page.locator('[data-exchange-id="brl"] .exchange-value').inner_text()
         assert all('US$ 1 = ' in text for text in page.locator('.exchange-rate output').all_text_contents())
@@ -47,7 +47,7 @@ with sync_playwright() as p:
     page.route('**/api/exchange-rates', lambda route: route.fulfill(content_type='application/json', body='{"available":false}'))
     page.goto('http://127.0.0.1:8000/pt/bancos/')
     page.wait_for_function("document.querySelector('[data-exchange-status]').textContent.includes('indisponíveis')")
-    assert all(text == '—' for text in page.locator('.exchange-rate output').all_text_contents())
+    assert all(text == '-' for text in page.locator('.exchange-rate output').all_text_contents())
     page = browser.new_page()
     page.clock.install(time=now)
     page.clock.pause_at(now)

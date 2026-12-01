@@ -9,6 +9,10 @@
 .native-link>.venue-name { white-space:nowrap; font-size:var(--venue-label-size,16px); }
 .place-link-pair .venue-name { white-space:normal; }
 .uniform-venue-labels .place-link-pair { --venue-label-size:14px; }
+.uniform-venue-labels .native-link>.venue-name,
+.native-card:has(.bakery-links) .native-link>.venue-name { font-size:14px; }
+.inline-walking-label>.walking-label-tail { white-space:nowrap; }
+.walking-label-tail>.walking-distance-symbol { display:inline-block; margin-inline-start:0; }
 html[data-guide-layout] .guide-content :is(.bank-links,.pharmacy-links,.fort-links,.gym-links,.bakery-links)[data-stack-venue-names] { grid-template-columns:1fr; }
 .bank-links[data-stack-venue-names] { grid-template-rows:none; grid-auto-flow:row; }
 .guide-content .native-restaurant-card { width:100%; max-width:none; }

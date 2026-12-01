@@ -70,10 +70,22 @@ def add_walking_symbols(doc):
         if link.all(lambda node: node.has('walking-distance-symbol')):
             continue
         title = f'{label} · ≈ {distance} m · © OpenStreetMap contributors'
-        link.add(Node('img', {'class': 'walking-distance-symbol',
+        symbol = Node('img', {'class': 'walking-distance-symbol',
                              'src': '/assets/icons-3d/footprints.svg',
                              'width': '16', 'height': '16', 'alt': label,
-                             'title': title, 'data-walking-m': str(distance)}))
+                             'title': title, 'data-walking-m': str(distance)})
+        # Keep Alva's walking marker beside its last word when the label wraps.
+        labels = [node for node in link.children if isinstance(node, Node) and node.has('venue-name')]
+        if destination == 'https://maps.app.goo.gl/pQ1YUo9494iZn4rHA' and labels:
+            labels[0].attrs['class'] += ' inline-walking-label'
+            text = str(labels[0].children[0])
+            head, space, last = text.rpartition(' ')
+            labels[0].children[0] = head + space
+            tail = labels[0].add(Node('span', {'class': 'walking-label-tail'}))
+            tail.add(last + '\u00a0')
+            tail.add(symbol)
+        else:
+            link.add(symbol)
 
 
 def with_centered_content(source):
@@ -85,8 +97,10 @@ def with_centered_content(source):
     add_walking_symbols(doc)
     for link in doc.all(is_map_link):
         for label in link.all(lambda node: node.tag == 'span'):
+            if label.has('walking-label-tail'):
+                continue
             text = ''.join(str(child) for child in label.children if not isinstance(child, Node))
-            if re.search(r'\d| — ', text) or re.match(r'^(Rua|R\.|Av\.|Avenida|Praça|Praia|Rodovia|Estação|Aeroporto|Estacionamento|Estacionamiento|Parking|Aparcamiento)\b', text, re.I):
+            if re.search(r'\d| - ', text) or re.match(r'^(Rua|R\.|Av\.|Avenida|Praça|Praia|Rodovia|Estação|Aeroporto|Estacionamento|Estacionamiento|Parking|Aparcamiento)\b', text, re.I):
                 continue
             if not label.has('venue-name'):
                 label.attrs['class'] = (label.attrs.get('class', '') + ' venue-name').strip()
