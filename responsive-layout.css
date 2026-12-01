@@ -237,3 +237,19 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] body.home-page .home-menu-rule { background:transparent; justify-content:center; }
  html[data-fluid-frame] body.home-page .cover-local-clock { width:100%; padding-inline:12px; text-align:center; justify-content:center; }
 }
+
+/* Raise the phone cover details without changing the desktop composition. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .home-menu-rule { top:62px; height:20px; }
+ html[data-fluid-frame] body.home-page .home-cover-hero { padding-top:112px; }
+ html[data-fluid-frame] body.home-page .home-cover-heading-row .home-cover-nav { padding-bottom:0; }
+ html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:62px; right:20px; width:104px; }
+ html[data-fluid-frame] body.home-page .home-cover-hero>.site-utilities .site-weather { width:104px; min-height:44px; flex-direction:row; align-items:center; gap:4px; padding:0; }
+ html[data-fluid-frame] body.home-page .home-cover-hero>.site-utilities .site-weather>span:first-child>.guide-icon-3d { width:24px; height:24px; }
+ html[data-fluid-frame] body.home-page .home-cover-hero>.site-utilities .site-weather small { font-size:9px; line-height:1.2; }
+ html[data-fluid-frame] body.home-page .home-cover-hero>.site-utilities .cover-sun-times { width:max-content; max-width:none; flex-wrap:nowrap; padding-inline:0; }
+}
+@media(max-width:360px) {
+ html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { right:8px; width:96px; }
+ html[data-fluid-frame] body.home-page .home-cover-hero>.site-utilities .site-weather { width:96px; }
+}
