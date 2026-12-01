@@ -876,7 +876,8 @@
                   "en": "Belmonte Ipanema",
                   "es": "Belmonte Ipanema"
                 },
-                "href": "https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9"
+                "href": "https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9",
+                "mobile_location_label": "Ipanema"
               },
               {
                 "text": {
@@ -884,7 +885,8 @@
                   "en": "Belmonte Copacabana",
                   "es": "Belmonte Copacabana"
                 },
-                "href": "https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9"
+                "href": "https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9",
+                "mobile_location_label": "Copacabana"
               },
               {
                 "text": {

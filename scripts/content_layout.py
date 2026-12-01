@@ -44,6 +44,8 @@ def pair_place_links(doc):
             parent.insert(position, pair)
             for link in pair.all(lambda node: node.tag == 'a' and node.has('native-link')):
                 for label in link.all(lambda node: node.tag == 'span'):
+                    if label.has('phone-location-label'):
+                        continue
                     text = ''.join(str(child) for child in label.children if not isinstance(child, Node))
                     # Address details may wrap; venue names remain a single readable label.
                     if is_map_link(link) and (re.search(r'\d', text) or re.match(r'^(Rua|R\.|Av\.|Avenida|Praça|Praia|Rodovia|Estação)\b', text, re.I)):
@@ -97,7 +99,7 @@ def with_centered_content(source):
     add_walking_symbols(doc)
     for link in doc.all(is_map_link):
         for label in link.all(lambda node: node.tag == 'span'):
-            if label.has('walking-label-tail'):
+            if label.has('walking-label-tail') or label.has('phone-location-label'):
                 continue
             text = ''.join(str(child) for child in label.children if not isinstance(child, Node))
             if re.search(r'\d| - ', text) or re.match(r'^(Rua|R\.|Av\.|Avenida|Praça|Praia|Rodovia|Estação|Aeroporto|Estacionamento|Estacionamiento|Parking|Aparcamiento)\b', text, re.I):
