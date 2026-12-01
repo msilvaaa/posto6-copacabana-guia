@@ -999,38 +999,6 @@
               },
               {
                 "text": {
-                  "pt": "ARP Bar",
-                  "en": "ARP Bar",
-                  "es": "ARP Bar"
-                },
-                "href": "https://www.instagram.com/arpbar/"
-              },
-              {
-                "text": {
-                  "pt": "ARP Bar",
-                  "en": "ARP Bar",
-                  "es": "ARP Bar"
-                },
-                "href": "https://maps.app.goo.gl/78tRiKTBMk1Lfzj66"
-              },
-              {
-                "text": {
-                  "pt": "Starbucks",
-                  "en": "Starbucks",
-                  "es": "Starbucks"
-                },
-                "href": "https://www.starbucks.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Starbucks",
-                  "en": "Starbucks",
-                  "es": "Starbucks"
-                },
-                "href": "https://maps.app.goo.gl/jprnGXMRgvfriahh6"
-              },
-              {
-                "text": {
                   "pt": "Alva Padaria Artesanal",
                   "en": "Alva Padaria Artesanal",
                   "es": "Alva Padaria Artesanal"
@@ -1060,6 +1028,38 @@
                   "es": "Baked Padaria & Forneria"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Baked+Padaria+%26+Forneria%2C+Rua+Visconde+de+Piraj%C3%A1%2C+183+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
+              },
+              {
+                "text": {
+                  "pt": "ARP Bar",
+                  "en": "ARP Bar",
+                  "es": "ARP Bar"
+                },
+                "href": "https://www.instagram.com/arpbar/"
+              },
+              {
+                "text": {
+                  "pt": "ARP Bar",
+                  "en": "ARP Bar",
+                  "es": "ARP Bar"
+                },
+                "href": "https://maps.app.goo.gl/78tRiKTBMk1Lfzj66"
+              },
+              {
+                "text": {
+                  "pt": "Starbucks",
+                  "en": "Starbucks",
+                  "es": "Starbucks"
+                },
+                "href": "https://www.starbucks.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Starbucks",
+                  "en": "Starbucks",
+                  "es": "Starbucks"
+                },
+                "href": "https://maps.app.goo.gl/jprnGXMRgvfriahh6"
               }
             ],
             "hide_heading": true
