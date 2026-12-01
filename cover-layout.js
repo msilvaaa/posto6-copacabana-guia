@@ -11,6 +11,12 @@
   if (!title || !place || !index || !photo || !toggle) return;
   let frame;
   function align() {
+    const phoneEnglish=window.matchMedia('(max-width:640px)').matches && document.documentElement.lang==='en';
+    title.style.removeProperty('font-size');
+    if (phoneEnglish && title.scrollWidth>title.clientWidth) {
+      const base=parseFloat(getComputedStyle(title).fontSize);
+      title.style.fontSize=`${Math.floor(base*(title.clientWidth-1)/title.scrollWidth*100)/100}px`;
+    }
     const scale=Number(document.documentElement.dataset.guideScale)||1;
     const box=element=>{const r=element.getBoundingClientRect();return {x:r.x/scale,y:r.y/scale,left:r.left/scale,right:r.right/scale,width:r.width/scale,height:r.height/scale};};
     const area = box(hero);
