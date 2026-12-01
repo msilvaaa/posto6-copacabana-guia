@@ -383,7 +383,7 @@ def build_native(page, content, upgrades, photos):
                 heading = f'<div class="native-heading-text">{heading}{weather}</div>'
             airport = page['image']['src'].endswith('-04.jpg') and section_index==2
             card_class = ' airport-card' if airport else ''
-            if section['title']['pt']=='Café da manhã': card_class += ' uniform-venue-labels'
+            if page['image']['src'].endswith('-11.jpg'): card_class += ' uniform-venue-labels'
             icon_markup = f'<span class="native-icon original-illustration {e(name)}">{art}</span>'
             if page['image']['src'].endswith('-04.jpg') and section_index==0:
                 address = section['items'][0]
