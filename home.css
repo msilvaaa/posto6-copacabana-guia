@@ -227,3 +227,8 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 @media (max-width:640px) {
  html[data-fluid-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
 }
+
+/* Match the slightly smaller home menu captions on desktop. */
+@media (min-width:1101px) {
+ html[data-desktop-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
+}
