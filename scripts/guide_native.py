@@ -459,7 +459,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261201-phone-cover-raised"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261201-phone-dining-home-refinements"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
