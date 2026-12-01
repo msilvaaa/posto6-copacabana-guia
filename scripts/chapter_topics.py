@@ -92,7 +92,7 @@ def render(source,page,index=0):
  head=doc.all(lambda n:n.tag=='head')[0]
  if suffix=='-11.jpg':
   head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261130-small-notes'}))
-  head.add(Node('script',{'src':'/rio-football.js?v=20261127-live-next-match','defer':None}))
+  head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
  head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261125-topic-photo-fallback'}))
  head.add(Node('script',{'src':'/activities-tabs.js?v=20261125-topic-photo-fallback','defer':None}))
  return doc.html()

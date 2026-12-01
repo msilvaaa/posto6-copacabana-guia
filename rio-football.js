@@ -40,7 +40,7 @@
    if (checked && Number.isFinite(Date.parse(data.checkedAt))) checked.textContent=new Intl.DateTimeFormat(locale,{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(data.checkedAt));
    const period=schedule.querySelector('[data-football-window]');
    if (period && /^\d{4}-\d{2}-\d{2}$/.test(data.window?.start) && /^\d{4}-\d{2}-\d{2}$/.test(data.window?.end)) {
-    const short=value=>value.slice(8,10)+'/'+value.slice(5,7);
+    const short=value=>value.slice(8,10)+String.fromCharCode(47)+value.slice(5,7);
     period.textContent=short(data.window.start)+'–'+short(data.window.end);
    }
   } catch {} finally {inFlight=false;}
