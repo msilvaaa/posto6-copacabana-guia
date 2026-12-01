@@ -222,3 +222,8 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 @media (max-width:640px) {
  .cover-html-button::after,.home-cover-cta { font-weight:400; }
 }
+
+/* Slightly smaller phone menu labels; preserve icons, spacing and other text. */
+@media (max-width:640px) {
+ html[data-fluid-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
+}
