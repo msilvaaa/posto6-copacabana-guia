@@ -212,3 +212,8 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
  .home-page .page-stage .home-cover-hero>.site-utilities { top:0; }
  .home-cover-hero>.site-utilities .cover-sun-times { padding-top:0; }
 }
+
+/* Keep the phone cover photo vivid; retain the lower shade behind white text. */
+@media (max-width:640px) {
+ .home-cover-photo { background-image:linear-gradient(90deg,#ffffff26,transparent 65%),linear-gradient(0deg,#0009,transparent 60%),url('/assets/copacabana-drummond-mobile.webp'); }
+}
