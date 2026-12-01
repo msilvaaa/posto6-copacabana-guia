@@ -267,7 +267,9 @@ def build_native(page, content, upgrades, photos):
                     full_label = item.get('full_label', {}).get(lang)
                     label_attributes = f' title="{e(full_label)}" aria-label="{e(full_label)}"' if full_label else ''
                     label_class = ' class="venue-name"' if item.get('single_line') else ''
-                    nodes.append(f'<a class="native-link" href="{e(href)}"{location_count}{label_attributes}{external}>{telephone_icon() if href.startswith("tel:") else icon("pin") if href.startswith(("https://maps", "https://www.google.com/maps", "https://google.com/maps")) else app_icon() if href.startswith(("https://", "http://")) else ""}<span{label_class}>{text}</span></a>')
+                    mobile_label = item.get('mobile_location_label', '')
+                    mobile_caption = f'<span class="phone-location-label" aria-hidden="true">{e(mobile_label)}</span>' if mobile_label else ''
+                    nodes.append(f'<a class="native-link" href="{e(href)}"{location_count}{label_attributes}{external}>{telephone_icon() if href.startswith("tel:") else icon("pin") if href.startswith(("https://maps", "https://www.google.com/maps", "https://google.com/maps")) else app_icon() if href.startswith(("https://", "http://")) else ""}<span{label_class}>{text}</span>{mobile_caption}</a>')
                     caption = item.get('address')
                     if item.get('walking_caption'):
                         distance = json.loads((Path(__file__).resolve().parents[1] / 'data/walking-distances.json').read_text())['destinations'].get(href, {}).get('walking_m')
@@ -327,7 +329,8 @@ def build_native(page, content, upgrades, photos):
                 parts.append(f'<section class="native-card native-restaurant-card uniform-venue-labels"><h2 class="native-title-text">{e(section["title"][lang])}</h2>{links}{"".join(descriptions)}</section>')
                 continue
             if page['image']['src'].endswith('-11.jpg') and section['icon']=='bread' and len(nodes)>1:
-                nodes=['<div class="bakery-links">'+''.join(nodes)+'</div>']
+                bakery_items=[item for item in section['items'] if item.get('href')]
+                nodes=['<div class="bakery-links">'+''.join(f'<span class="phone-bakery-name">{e(item["text"][lang])}</span>'+node for item,node in zip(bakery_items,nodes))+'</div>']
             name=section['icon']
             if page['image']['src'].endswith('-04.jpg'):
                 name=['phone-map','plane-trail','plane'][section_index]
@@ -459,7 +462,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261201-phone-dining-home-refinements"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261201-phone-standard-maps"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>

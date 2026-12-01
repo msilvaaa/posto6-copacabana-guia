@@ -24,8 +24,9 @@
     const safeCenter = Math.max(image.left + button.width / 2 + 8, Math.min(center, image.right - button.width / 2 - 8));
     if (window.matchMedia('(max-width:640px)').matches && sun) {
       const solar = box(sun);
+      const phoneCenter = sunsetBox ? sunsetBox.x + sunsetBox.width / 2 : solar.x + solar.width / 2;
       hero.style.setProperty('--cover-theme-top', `${solar.y + solar.height + 8 - area.y}px`);
-      hero.style.setProperty('--cover-theme-right', `${area.right - solar.x - solar.width / 2 - button.width / 2}px`);
+      hero.style.setProperty('--cover-theme-right', `${area.right - phoneCenter - button.width / 2}px`);
     } else {
       hero.style.setProperty('--cover-theme-top', `${word.y + word.height / 2 - area.y - button.height / 2}px`);
       hero.style.setProperty('--cover-theme-right', `${area.right - safeCenter - button.width / 2}px`);
