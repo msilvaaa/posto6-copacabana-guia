@@ -117,3 +117,24 @@ html[data-fluid-frame] .cover-local-clock { font-size:12px; }
 }
 /* Keep the bus, rather than the upper mountain, inside the shallow photo banner. */
 html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"] { object-position:50% 90%!important; }
+
+/* Only phone/tablet: retain the desktop composition above 1100px. */
+@media(max-width:1100px) {
+ html[data-fluid-frame] { --guide-title-height:min(30px,calc((var(--fluid-content-width) - 100px) / 11)); }
+ html[data-fluid-frame] .guide-heading-row { padding-right:0; padding-left:0; justify-items:center; }
+ html[data-fluid-frame] .guide-heading-row>h1 { margin-inline:auto; text-align:center; }
+ html[data-fluid-frame] .native-card h2,
+ html[data-fluid-frame] .section-panel h2 { font-size:15px; text-align:center; }
+ html[data-fluid-frame] .native-card .native-card-copy>p.native-body-copy,
+ html[data-fluid-frame] .section-copy p { font-size:14px; line-height:1.45; }
+ html[data-fluid-frame] .native-link,
+ html[data-fluid-frame] .native-link>.venue-name { font-size:14px!important; }
+ html[data-fluid-frame] .home-cover-copy h1 { font-size:clamp(22px,4.8vw,38px); text-align:center; }
+ html[data-fluid-frame] .home-cover-subtitle { font-size:12px; }
+ html[data-fluid-frame] body:is(.site-page,.home-page) .site-contact-corner {
+  position:fixed!important; top:auto!important; bottom:calc(16px + env(safe-area-inset-bottom))!important;
+  right:calc(16px + env(safe-area-inset-right))!important; left:auto!important;
+  z-index:100; animation:none!important; transform:none!important;
+ }
+ html[data-fluid-frame] .site-contact-corner .site-whatsapp { width:48px; height:48px; flex-basis:48px; padding:10px; }
+}
