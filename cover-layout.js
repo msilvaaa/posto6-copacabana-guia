@@ -18,12 +18,19 @@
     const image = box(photo);
     const button = box(toggle);
     hero.style.setProperty('--cover-sun-shift', '0px');
-    hero.style.setProperty('--cover-theme-top', `${word.y + word.height / 2 - area.y - button.height / 2}px`);
     const sunset = sun?.querySelector('[data-sun-value="sunset"]')?.closest('.cover-sun-event');
     const sunsetBox = sunset ? box(sunset) : null;
     const center = sunsetBox ? sunsetBox.x + sunsetBox.width / 2 : image.right - 2 * 96 / 2.54 - button.width / 2;
     const safeCenter = Math.max(image.left + button.width / 2 + 8, Math.min(center, image.right - button.width / 2 - 8));
-    hero.style.setProperty('--cover-theme-right', `${area.right - safeCenter - button.width / 2}px`);
+    if (window.matchMedia('(max-width:640px)').matches && index.children.length>=5) {
+      const amenities = box(index.children[2]);
+      const emergency = box(index.children[4]);
+      hero.style.setProperty('--cover-theme-top', `${emergency.y + emergency.height + 8 - area.y}px`);
+      hero.style.setProperty('--cover-theme-right', `${area.right - amenities.x - amenities.width / 2 - button.width / 2}px`);
+    } else {
+      hero.style.setProperty('--cover-theme-top', `${word.y + word.height / 2 - area.y - button.height / 2}px`);
+      hero.style.setProperty('--cover-theme-right', `${area.right - safeCenter - button.width / 2}px`);
+    }
     if (window.matchMedia('(min-width:1101px)').matches) {
       const start = box(index).left;
       const available = Math.max(0, image.right - start - 20);
