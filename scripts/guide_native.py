@@ -324,7 +324,7 @@ def build_native(page, content, upgrades, photos):
                     links = links.replace('<a ', '<a data-hours-anchor style="position:relative" ', 1) if 'style="text-decoration:none"' not in links else links.replace('style="text-decoration:none"', 'style="text-decoration:none;position:relative"', 1)
                     open_label = {'pt':'Aberto 24 horas','en':'Open 24 hours','es':'Abierto 24 horas'}[lang]
                     links = links.replace('</a>', f'<small class="restaurant-inline-hours" style="position:absolute;left:0;top:100%;font:10px/1.2 Arial,sans-serif;white-space:nowrap;text-decoration:none;pointer-events:none">🟢 <strong>{open_label}</strong></small></a>', 1)
-                parts.append(f'<section class="native-card native-restaurant-card"><h2 class="native-title-text">{e(section["title"][lang])}</h2>{links}{"".join(descriptions)}</section>')
+                parts.append(f'<section class="native-card native-restaurant-card uniform-venue-labels"><h2 class="native-title-text">{e(section["title"][lang])}</h2>{links}{"".join(descriptions)}</section>')
                 continue
             if page['image']['src'].endswith('-11.jpg') and section['icon']=='bread' and len(nodes)>1:
                 nodes=['<div class="bakery-links">'+''.join(nodes)+'</div>']
@@ -449,7 +449,7 @@ def build_native(page, content, upgrades, photos):
   <script src="/desktop-fit.js?v=20261127-screen-fill"></script>
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
-  <link rel="stylesheet" href="/site-shell.css?v=20261126-desktop-reference"/>
+  <link rel="stylesheet" href="/site-shell.css?v=20261201-links-14px"/>
   <link rel="stylesheet" href="/native-guide.css?v={native_style}"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261124-crisp-consistent"/>
   <script src="/site.js?v=20261201-fixed-mobile-contact-short-dash-20261201" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
