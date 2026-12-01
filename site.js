@@ -7,13 +7,28 @@
   en:{external:'Opens in a new tab',unavailable:'Forecast currently unavailable',rain:'Chance of rain',updated:'Forecast data updated on',refresh:'Automatically checked every 3 hours. Also checked when opening the page. The time above changes when the forecast changes.',region:'Regional forecast for Copacabana, Rio de Janeiro.',stale:'This is the last available forecast; the data may be outdated.'},
   es:{external:'Abre en otra pestaña',unavailable:'Pronóstico no disponible por el momento',rain:'Probabilidad de lluvia',updated:'Datos del pronóstico actualizados el',refresh:'Consulta automática cada 3 horas. También se consulta al abrir la página. La hora anterior cambia cuando cambia el pronóstico.',region:'Pronóstico regional para Copacabana, Río de Janeiro.',stale:'Este es el último pronóstico disponible; los datos pueden estar desactualizados.'}
  }[lang] || {};
- for (const anchor of document.querySelectorAll('a[href]')) {
+ // Mobile in-app browsers can close a new tab back to the chat. Keep ordinary
+ // web destinations in this tab so the browser Back button returns to the guide.
+ function configureExternalLink(anchor) {
   const url = new URL(anchor.href, location.href);
-  if (/^https?:$/.test(url.protocol) && url.origin !== location.origin) {
-   anchor.target = '_blank'; anchor.rel = 'noopener noreferrer';
-   anchor.title = anchor.title ? `${anchor.title} - ${strings.external}` : strings.external;
-  }
+  if (!/^https?:$/.test(url.protocol) || url.origin === location.origin) return;
+  const mobile = matchMedia('(max-width:640px)').matches || /iPhone|iPod|Android.+Mobile/i.test(navigator.userAgent);
+  const contact = anchor.classList.contains('site-whatsapp') || /^(?:wa\.me|(?:api|web)\.whatsapp\.com|www\.whatsapp\.com)$/.test(url.hostname);
+  const sameTab = mobile && !contact;
+  anchor.target = sameTab ? '_self' : '_blank';
+  anchor.rel = 'noopener noreferrer';
+  const label = sameTab ? {pt:'Abre nesta aba',en:'Opens in this tab',es:'Abre en esta pestaña'}[lang] || 'Opens in this tab' : strings.external;
+  const originalTitle = anchor.dataset.externalOriginalTitle ?? anchor.title;
+  anchor.dataset.externalOriginalTitle = originalTitle;
+  const baseTitle = originalTitle.replace(/(?:\s*-\s*)?(?:Abre em outra aba|Opens in a new tab|Abre en otra pestaña)$/, '').trim();
+  anchor.title = baseTitle ? `${baseTitle} - ${label}` : label;
  }
+ for (const anchor of document.querySelectorAll('a[href]')) configureExternalLink(anchor);
+ // Also cover links populated later, such as live football match links.
+ document.addEventListener('click', event => {
+  const anchor = event.target.closest?.('a[href]');
+  if (anchor) configureExternalLink(anchor);
+ }, true);
  // Grow invisible link targets without changing the artwork or crossing another destination.
  const guideCanvases = document.querySelectorAll('.guide-canvas');
  function expandGuideLinks(canvas) {
