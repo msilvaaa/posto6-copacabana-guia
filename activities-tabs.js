@@ -4,6 +4,25 @@
  const visualTabs=[...bar.querySelectorAll('[data-activities-topic]')];
  const tabs=[...visualTabs].sort((a,b)=>Number(a.dataset.activitiesTopic)-Number(b.dataset.activitiesTopic));
  const panels=[...document.querySelectorAll('.activities-topic-panel')];
+ // Reserve the More flavours height so the delivery notice stays in one place.
+ const deliveryReference=bar.getAttribute('data-delivery-reference');
+ function alignDelivery() {
+  if (deliveryReference===null) return;
+  const reference=panels[Number(deliveryReference)];
+  if (!reference) return;
+  const parent=reference.parentElement;
+  const measure=reference.cloneNode(true);
+  measure.hidden=false;
+  measure.removeAttribute('id');
+  measure.setAttribute('aria-hidden','true');
+  measure.inert=true;
+  measure.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
+  measure.style.cssText=`position:absolute;visibility:hidden;pointer-events:none;display:flow-root;width:${parent.clientWidth}px;min-height:0;`;
+  parent.append(measure);
+  const height=measure.offsetHeight;
+  measure.remove();
+  panels.forEach(panel=>{panel.style.display='flow-root';panel.style.minHeight=`${height}px`;});
+ }
  function select(index,remember=false,focus=false) {
   if (!tabs[index] || !panels[index]) return;
   tabs.forEach((tab,i)=>{
@@ -23,6 +42,7 @@
   document.title=document.body.dataset.activitiesTitle+' - '+tabs[index].textContent.trim();
   if (remember && new URL(tabs[index].href).pathname!==location.pathname) history.pushState({topic:index},'',tabs[index].href);
   if (focus) tabs[index].focus();
+  alignDelivery();
  }
  function current() {return Math.max(0,tabs.findIndex(tab=>new URL(tab.href).pathname===location.pathname));}
  bar.addEventListener('click',event=>{
@@ -43,4 +63,14 @@
  });
  window.addEventListener('popstate',()=>select(current()));
  select(current());
+ if (deliveryReference!==null) {
+  let frame,previousWidth;
+  const schedule=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(alignDelivery);};
+  new ResizeObserver(entries=>{
+   const width=entries[0].contentRect.width;
+   if (width!==previousWidth) {previousWidth=width;schedule();}
+  }).observe(bar.parentElement);
+  window.addEventListener('resize',schedule);
+  document.fonts?.ready.then(schedule);
+ }
 })();
