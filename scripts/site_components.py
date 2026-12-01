@@ -13,9 +13,9 @@ LABELS = {
 HOME_ICON = '<img class="home-icon" src="/assets/icon-preview/home-flat.svg" width="36" height="36" alt="" aria-hidden="true"/>'
 WHATSAPP = 'https://wa.me/5521981020150'
 WHATSAPP_MESSAGES = {
- 'pt': 'Olá, eu gostaria de saber a disponibilidade do apartamento em Copacabana, para aluguel por temporada.',
- 'en': 'Hello, I would like to check the availability of the apartment in Copacabana for a vacation rental.',
- 'es': 'Hola, me gustaría consultar la disponibilidad del apartamento en Copacabana para un alquiler vacacional.',
+ 'pt': 'Olá, eu gostaria que você me ajudasse com uma dúvida sobre o apartamento de temporada em Copacabana.',
+ 'en': 'Hello, I would like your help with a question about the vacation apartment in Copacabana.',
+ 'es': 'Hola, me gustaría que me ayudaras con una duda sobre el apartamento vacacional en Copacabana.',
 }
 WHATSAPP_CONTEXT = json.loads((Path(__file__).resolve().parents[1]/'data/whatsapp-topics.json').read_text())
 WHATSAPP_GUEST_MESSAGES = {
