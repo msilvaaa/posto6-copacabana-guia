@@ -675,7 +675,7 @@
                   "es": "Smart Fit"
                 },
                 "href": "https://maps.app.goo.gl/infS3pCMii5sRV3M6",
-                "address": "Rua Francisco Sá, 41"
+                "walking_caption": true
               },
               {
                 "text": {
@@ -684,7 +684,7 @@
                   "es": "Smart Fit"
                 },
                 "href": "https://maps.app.goo.gl/5vWSPofpSnwqATEY6",
-                "address": "Rua Visconde de Pirajá, 138"
+                "walking_caption": true
               },
               {
                 "text": {
