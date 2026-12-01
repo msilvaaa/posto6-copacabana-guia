@@ -1,50 +1,39 @@
-# Guia novo ao lado do projeto antigo
+# Domínio definitivo do guia
 
-Este Worker encaminha apenas `/guia` e `/guia/*` ao Pages existente. Mantém
-`/pt`, `/es`, `/eua`, a raiz e os arquivos do projeto antigo no servidor atual.
-Não associe o domínio inteiro ao Pages nem substitua o registro A do projeto antigo.
+Após o encerramento do projeto antigo, este Worker serve o conteúdo do Pages
+em **https://posto6copacabana.com.br**, sem acrescentar `/guia` aos caminhos.
 
-Os caminhos de HTML, CSS, JavaScript e dados do novo guia são adaptados durante
-as respostas. APIs seguem para `/guia/api/*`, mantendo a atualização existente.
-A entrada `/guia/` abre `/guia/pt/`; idiomas ficam em `/guia/pt/`, `/guia/es/`, `/guia/en/`.
+- `/` abre `/pt/`.
+- Idiomas: `/pt/`, `/es/` e `/en/`.
+- `/eua` e `/eua/*` encaminham para `/en/` e `/en/*`.
+- `/guia` e `/guia/*` encaminham permanentemente aos caminhos definitivos.
+- `www` e os antigos endereços `workers.dev` encaminham ao domínio principal.
+- Imagens, estilos, JavaScript, dados e APIs são servidos nos caminhos originais.
 
-## Instalação pelo painel
+## Configuração
 
-1. Cloudflare → Workers & Pages → Criar aplicativo → Worker.
-2. Crie `posto6-guia-router` e abra Editar código.
-3. Substitua o código pelo conteúdo completo de `worker.mjs` e implante.
-4. Settings → Domains & Routes → Add → Route.
-5. Zona: `posto6copacabana.com.br`. Rota: `posto6copacabana.com.br/guia*`.
-6. O registro A do domínio precisa permanecer com proxy ativado (nuvem laranja),
-   mantendo o IP atual do projeto antigo.
-7. Verifique `/guia/`, idiomas, imagens, navegação e APIs. Confirme também
-   `/pt` e `/eua` antigos. O endereço espanhol antigo ainda precisa ser confirmado.
+O Worker `posto6-guia-router` recebe a rota `posto6copacabana.com.br/*` e as rotas
+anteriores de subdomínios e `/guia*`. Os registros DNS precisam estar com proxy
+ativado. Não é necessário trocar nameservers ou transferir o domínio.
 
-Também é possível usar `npx wrangler deploy` nesta pasta, autenticado na conta
-correta. A configuração não transfere a propriedade do domínio.
+A origem de conteúdo continua sendo `posto6-copacabana-guia.pages.dev`, com suas
+publicações automáticas pelo GitHub. Alterações de conteúdo continuam no mesmo
+repositório; mudanças neste Worker exigem uma implantação separada pela API ou
+com `npx wrangler deploy` nesta pasta, na conta correta.
 
-## Desfazer
+O Worker não encaminha cookies ou credenciais do visitante à origem pública.
+HTML, dados, APIs, erros e respostas privadas não entram no cache do Worker.
+Arquivos visuais públicos podem ser reutilizados por cinco minutos, com versão
+própria na chave de cache. Caminhos e datas não recebem mais o prefixo `/guia`.
 
-Remova somente a rota deste Worker. O projeto antigo continuará no seu DNS atual.
-O Pages original continua disponível independentemente deste encaminhamento.
+## Verificação da migração
 
-## Limites
+Confira a raiz, os três idiomas, a troca de idiomas, as imagens e fontes, os links
+dos estabelecimentos, as APIs e os redirecionamentos de `/guia/*`, `/eua` e `www`.
+O domínio definitivo usa o certificado HTTPS já emitido pela Cloudflare.
 
-Todas as requisições encaminhadas, inclusive arquivos, passam pelo Worker e
-consomem a cota do plano Workers da conta. O plano Free do domínio e as cotas
-Workers são serviços separados. Não habilita serviços pagos automaticamente.
+## Reversão
 
-Quando o projeto antigo for encerrado, será necessário preparar outra configuração
-para servir o novo guia na raiz e redirecionar `/guia/*` para os endereços definitivos.
-
-## Carregamento
-
-Imagens, fontes, CSS e JavaScript públicos são reutilizados por até cinco minutos
-no navegador e no cache do Worker. A chave inclui o caminho e a versão da URL.
-HTML, dados em `/data/`, APIs ao vivo, erros e respostas privadas não entram nesse
-cache. Alterações em arquivos visuais sem mudar a URL podem levar até cinco
-minutos para aparecer.
-
-A capa utiliza versões WebP de 960 e 2560 pixels da mesma fotografia, conforme
-a largura da tela. O preload e o CSS selecionam a mesma versão para evitar
-baixar duas fotos. O original é preservado.
+Antes da migração, salve o script ativo, as configurações do Worker, as rotas e os
+registros DNS. A reversão do Worker usa o script salvo; a rota nova da raiz pode
+ser removida sem alterar os DNS. O projeto antigo não é reativado por essa ação.

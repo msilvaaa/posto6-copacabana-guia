@@ -1,37 +1,37 @@
-// Route only posto6copacabana.com.br/guia* to this Worker.
-// The existing DNS origin continues serving every other path.
+// The old project is retired. Serve the guide at its canonical domain.
 export const UPSTREAM = 'https://posto6-copacabana-guia.pages.dev';
+export const CANONICAL = 'https://posto6copacabana.com.br';
 export const PREFIX = '/guia';
 export function localPath(path) {
-  return path.startsWith('/') && !path.startsWith('//') && path !== PREFIX && !path.startsWith(PREFIX + '/') ? PREFIX + path : path;
+  if (path === PREFIX || path === PREFIX + '/') return '/pt/';
+  if (path.startsWith(PREFIX + '/')) path = path.slice(PREFIX.length);
+  if (path === '/eua' || path === '/eua/') return '/en/';
+  if (path.startsWith('/eua/')) return '/en/' + path.slice('/eua/'.length);
+  return path;
 }
 export function rewriteText(text) {
-  // Root-relative HTML attributes, JS strings/template literals, JSON and CSS strings.
-  text = text.replaceAll(UPSTREAM + '/', '/');
-  text = text.replace(/(["'`])\/(?![/>])([^"'`\r\n]*?)\1/g, (_, quote, rest) => quote + localPath('/' + rest) + quote);
-  // Refresh redirects must remain inside the guide, including without JavaScript.
-  text = text.replace(/(\bcontent=["']\s*\d+\s*;\s*url=)(\/[^"']*)/gi, (_, before, path) => before + localPath(path));
-  // Unquoted CSS resource references.
-  text = text.replace(/url\(\s*(\/[^\s)'"`]+)\s*\)/g, (_, path) => 'url(' + localPath(path) + ')');
-  text = text.replace(/\bsrcset=("|')([^"']*)\1/gi, (_, quote, value) => 'srcset=' + quote + value.split(',').map(part => part.replace(/^(\s*)(\/\S+)/, (_, space, path) => space + localPath(path))).join(',') + quote);
-  return text;
+  // Root-relative paths now work directly, without adding /guia to dates or assets.
+  return text.replaceAll(UPSTREAM, CANONICAL);
 }
-// Cache only public visual assets. HTML, saved data and live APIs retain their freshness.
 const STATIC_TYPE = /text\/css|javascript|image\/|font\/|application\/(?:octet-stream|font|vnd\.ms-fontobject)/i;
-const CACHE_REVISION = '20261130-performance-v2';
+const CACHE_REVISION = '20261201-canonical-domain-v1';
 const STATIC_ASSET = /\.(?:css|m?js|svg|webp|avif|png|jpe?g|gif|ico|woff2?|ttf|otf)$/i;
 export async function handle(request, fetcher = fetch, options = {}) {
   const url = new URL(request.url);
-  if (url.pathname !== PREFIX && !url.pathname.startsWith(PREFIX + '/')) return fetcher(request);
-  if (url.pathname === PREFIX) {
-    url.pathname += '/';
-    return Response.redirect(url.href, 308);
+  const path = localPath(url.pathname);
+  if (url.origin !== CANONICAL || path !== url.pathname) {
+    const destination = new URL(path, CANONICAL);
+    destination.search = url.search;
+    return Response.redirect(destination.href, 308);
   }
-  const target = new URL(url.pathname.slice(PREFIX.length) + url.search, UPSTREAM);
+  if (path === '/') {
+    return new Response(null, {status:302, headers:{location:CANONICAL + '/pt/' + url.search, 'cache-control':'no-store'}});
+  }
+  const target = new URL(path + url.search, UPSTREAM);
   const cacheable = request.method === 'GET' && STATIC_ASSET.test(target.pathname) && !/^\/(?:api|data)\//.test(target.pathname) && !request.headers.has('range');
   const cache = cacheable ? options.cache : null;
   const cacheUrl = new URL(url);
-  cacheUrl.searchParams.set('__guia_cache', CACHE_REVISION);
+  cacheUrl.searchParams.set('__posto6_cache', CACHE_REVISION);
   const cacheKey = new Request(cacheUrl.href, {method:'GET'});
   if (cache) {
     try {
@@ -41,14 +41,13 @@ export async function handle(request, fetcher = fetch, options = {}) {
         hit.headers.set('x-guia-cache', 'HIT');
         return hit;
       }
-    } catch { /* A cache failure must never prevent the guide from loading. */ }
+    } catch { /* Cache failures must never prevent the guide from loading. */ }
   }
   const headers = new Headers(request.headers);
-  // Guest-guide upstream is public; do not forward cookies/credentials from the old project.
   for (const name of ['host', 'cookie', 'authorization']) headers.delete(name);
   let upstream;
   try {
-    upstream = await fetcher(new Request(target, {method:request.method, headers, redirect:'manual', body:['GET','HEAD'].includes(request.method) ? undefined : request.body}));
+    upstream = await fetcher(new Request(target, {method:request.method, headers, redirect:'manual', body:['GET','HEAD'].includes(request.method) ? undefined : request.body, duplex:'half'}));
   } catch {
     return new Response('Guia temporariamente indisponível. Tente novamente.', {status:502});
   }
@@ -57,12 +56,14 @@ export async function handle(request, fetcher = fetch, options = {}) {
   const location = responseHeaders.get('location');
   if (location) {
     const destination = new URL(location, target);
-    if (destination.origin === UPSTREAM) responseHeaders.set('location', url.origin + localPath(destination.pathname) + destination.search + destination.hash);
+    if (destination.origin === UPSTREAM) {
+      destination.pathname = localPath(destination.pathname);
+      responseHeaders.set('location', CANONICAL + destination.pathname + destination.search + destination.hash);
+    }
   }
   const type = responseHeaders.get('content-type') || '';
-  const transform = request.method !== 'HEAD' && ![204,205,304].includes(upstream.status) && /text\/|javascript|json|svg\+xml/i.test(type);
   let body = upstream.body;
-  if (transform) {
+  if (request.method !== 'HEAD' && ![204,205,304].includes(upstream.status) && /text\/|javascript|json|svg\+xml/i.test(type)) {
     body = rewriteText(await upstream.text());
     for (const name of ['content-length','content-encoding','etag','content-md5']) responseHeaders.delete(name);
   }
@@ -79,8 +80,5 @@ export async function handle(request, fetcher = fetch, options = {}) {
   return response;
 }
 export default {fetch(request, env, ctx) {
-  return handle(request, fetch, {
-    cache:typeof caches !== 'undefined' ? caches.default : null,
-    waitUntil:ctx ? promise => ctx.waitUntil(promise) : null,
-  });
+  return handle(request, fetch, {cache:typeof caches !== 'undefined' ? caches.default : null, waitUntil:ctx ? promise=>ctx.waitUntil(promise) : null});
 }};
