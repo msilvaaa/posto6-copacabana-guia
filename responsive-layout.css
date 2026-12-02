@@ -454,3 +454,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .rio-football .football-club { align-content:start; }
  :root[data-desktop-frame] body .rio-football .football-note a { font-size:9px!important; line-height:1.3; }
 }
+
+/* Phone game columns share each row height, divider baseline and crest top. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .rio-football .football-clubs { align-items:stretch; }
+ html[data-fluid-frame] .rio-football .football-club { align-content:start; }
+ html[data-fluid-frame] .rio-football .football-club h3 { align-self:start; min-height:26px; display:flex; align-items:flex-start; justify-content:center; }
+ html[data-fluid-frame] .rio-football .football-crest { transform-origin:top center; }
+}
