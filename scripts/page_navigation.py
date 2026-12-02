@@ -3,7 +3,7 @@ import re
 from content_layout import with_centered_content
 
 
-def with_toolbar_navigation(source):
+def with_toolbar_navigation(source, path=None):
     navigation = re.search(r'<nav\b[^>]*class="[^"]*\bsite-pagination\b[^"]*"[^>]*>.*?</nav>', source, re.S)
     if navigation is None:
         raise ValueError('Missing page navigation')
@@ -21,4 +21,8 @@ def with_toolbar_navigation(source):
     placeholder = '<span class="navigation-space" aria-hidden="true"></span>'
     controls = (previous[0] if previous else placeholder) + source[toolbar.end():end] + (following[0] if following else placeholder)
     source = source[:toolbar.end()] + controls + source[end:]
-    return with_centered_content(re.sub(r'(?m)^[ \t]+$', '', source))
+    result = with_centered_content(re.sub(r'(?m)^[ \t]+$', '', source))
+    if path is not None:
+        from social_preview import with_social_preview
+        result = with_social_preview(result, path)
+    return result

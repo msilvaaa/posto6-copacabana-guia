@@ -26,16 +26,16 @@ def build():
    lang=page['lang']
    secondary=ROOT/activities_url(lang,1).lstrip('/')/'index.html'
    secondary.parent.mkdir(parents=True,exist_ok=True)
-   secondary.write_text(with_toolbar_navigation(render_activities(output,lang,1)));count+=1
+   secondary.write_text(with_toolbar_navigation(render_activities(output,lang,1), path=secondary.relative_to(ROOT)));count+=1
    output=render_activities(output,lang)
   topic_key=next((key for key in TOPICS if page['image']['src'].endswith(key)),None)
   if topic_key:
    for topic in range(1,len(TOPICS[topic_key][page['lang']][0])):
     destination=ROOT/topic_url(page,topic).lstrip('/')/'index.html'
     destination.parent.mkdir(parents=True,exist_ok=True)
-    destination.write_text(with_toolbar_navigation(render_topics(output,page,topic)));count+=1
+    destination.write_text(with_toolbar_navigation(render_topics(output,page,topic), path=destination.relative_to(ROOT)));count+=1
    output=render_topics(output,page)
   destination=ROOT/page['path'];destination.parent.mkdir(parents=True,exist_ok=True)
-  destination.write_text(with_toolbar_navigation(output));count+=1
+  destination.write_text(with_toolbar_navigation(output, path=destination.relative_to(ROOT)));count+=1
  print(f'Generated {count} native guide routes.')
 if __name__=='__main__':build()
