@@ -243,3 +243,7 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
  html[data-fluid-frame] body.home-page .home-menu-rule { top:54px!important; }
  html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:54px!important; }
 }
+
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .home-cover-logo-text small { visibility:hidden; }
+}
