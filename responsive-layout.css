@@ -447,3 +447,10 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
   padding:7px 14px; border:2px solid #111; border-radius:999px;
  }
 }
+
+/* Desktop fixture rows share their dividing line and source caption size. */
+@media(min-width:1101px) {
+ html[data-desktop-frame] .rio-football .football-clubs { align-items:stretch; }
+ html[data-desktop-frame] .rio-football .football-club { align-content:start; }
+ :root[data-desktop-frame] body .rio-football .football-note a { font-size:9px!important; line-height:1.3; }
+}
