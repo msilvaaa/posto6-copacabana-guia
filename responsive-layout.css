@@ -429,3 +429,12 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .rio-football [data-club="3454"] .football-crest { transform:scale(1.06); }
  html[data-fluid-frame] .rio-football [data-club="6086"] .football-crest { transform:scale(1); }
 }
+
+/* The owner also requested matching crest sizes on desktop. */
+@media(min-width:1101px) {
+ html[data-desktop-frame] .rio-football .football-crest { width:24px; height:24px; object-fit:contain; transform-origin:center; }
+ html[data-desktop-frame] .rio-football [data-club="819"] .football-crest { transform:scale(1.05); }
+ html[data-desktop-frame] .rio-football [data-club="3445"] .football-crest { transform:scale(1.015); }
+ html[data-desktop-frame] .rio-football [data-club="3454"] .football-crest { transform:scale(1.06); }
+ html[data-desktop-frame] .rio-football [data-club="6086"] .football-crest { transform:scale(1); }
+}
