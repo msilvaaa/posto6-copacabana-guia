@@ -483,3 +483,8 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
   font:inherit!important; letter-spacing:inherit!important;
  }
 }
+
+/* Every Open-Meteo source link uses the same phone caption font as ESPN. */
+@media(max-width:640px) {
+ :root[data-fluid-frame] body :is(a[href*="open-meteo.com"],.rio-football .football-note a) { font:400 9px/1.3 Arial,Helvetica,sans-serif!important; letter-spacing:normal!important; }
+}
