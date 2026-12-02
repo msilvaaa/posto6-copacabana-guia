@@ -416,6 +416,16 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 
 /* Bar and cafe pictograms sit on the left, centered beside their link blocks. */
 @media(max-width:640px) {
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon:is(.beer,.coffee-bars)) { position:relative; }
- html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.beer,.coffee-bars) { position:absolute; left:0; top:50%; transform:translateY(-50%); width:40px; height:40px; margin:0; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon:is(.beer,.coffee-bars,.bread)) { position:relative; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.beer,.coffee-bars,.bread) { position:absolute; left:0; top:50%; transform:translateY(-50%); width:40px; height:40px; margin:0; }
+}
+
+/* Enlarge artwork inside existing phone slots; keep all link positions fixed. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .native-card .native-icon.original-illustration:is(.beer,.coffee-bars,.bread) { --topic-art-size:90%; }
+ html[data-fluid-frame] .rio-football .football-crest { width:24px; height:24px; object-fit:contain; transform-origin:center; }
+ html[data-fluid-frame] .rio-football [data-club="819"] .football-crest { transform:scale(1.05); }
+ html[data-fluid-frame] .rio-football [data-club="3445"] .football-crest { transform:scale(1.015); }
+ html[data-fluid-frame] .rio-football [data-club="3454"] .football-crest { transform:scale(1.06); }
+ html[data-fluid-frame] .rio-football [data-club="6086"] .football-crest { transform:scale(1); }
 }
