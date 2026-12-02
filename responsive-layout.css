@@ -287,3 +287,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .guide-topic-chapter .bakery-links>a { grid-column:2; justify-content:flex-start; }
  html[data-desktop-frame] .guide-topic-chapter .bakery-links>a>.venue-name { font-size:0!important; line-height:0; }
 }
+
+/* Bring bar and cafe maps closer while keeping a consistent right-hand column. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,240px); }
+}
+@media(min-width:1101px) {
+ html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,280px); }
+}

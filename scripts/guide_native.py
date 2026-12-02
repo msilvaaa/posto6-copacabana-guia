@@ -300,13 +300,6 @@ def build_native(page, content, upgrades, photos):
                 if section.get('delivery'):
                     delivery=section['delivery']
                     nodes.append(f'<section class="pharmacy-delivery"><h3>{illustration(delivery["icon"])}{e(delivery["title"][lang])}</h3>'+''.join(f'<p class="native-body-copy">{e(item["text"][lang])}</p>' for item in delivery['items'])+'</section>')
-            if page['image']['src'].endswith('-11.jpg') and section_index == 0:
-                branch_urls=['https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9','https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9']
-                branch_nodes=[node for node in nodes if any(url in node for url in branch_urls)]
-                if len(branch_nodes)==2:
-                    first=nodes.index(branch_nodes[0])
-                    nodes=[node for node in nodes if node not in branch_nodes]
-                    nodes.insert(first,'<div class="belmonte-branches">'+''.join(branch_nodes)+'</div>')
             if page['image']['src'].endswith('-10.jpg') and section_index == 0:
                 nodes = ['<div class="bank-links">' + ''.join(nodes) + '</div>']
             if page['image']['src'].endswith('-10.jpg') and section_index == 4:
@@ -462,7 +455,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261201-desktop-pins-phone-en-title"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261202-bars-cafes-spacing"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
