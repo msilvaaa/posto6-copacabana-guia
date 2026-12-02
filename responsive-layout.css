@@ -296,7 +296,7 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,280px); }
 }
 
-/* Center the bar links within the reading area without changing their columns. */
+/* Center bars, cafes and bakeries in the reading area without changing columns. */
 @media(min-width:1101px) {
- html[data-desktop-frame] .guide-content .native-card:has(a[href*="instagram.com/boteco_belmonte"])>.native-card-copy { position:relative; left:-44px; }
+ html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card>.native-card-copy { position:relative; left:-44px; }
 }
