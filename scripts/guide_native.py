@@ -375,7 +375,7 @@ def build_native(page, content, upgrades, photos):
                 hours = {'pt': '24 horas', 'en': '24 hours', 'es': '24 horas'}[lang]
                 heading = f'<h2 class="samu-heading">{e(section["title"][lang])}<span class="service-hours">{icon("clock")}{hours}</span></h2>'
 
-            if page['image']['src'].endswith('-09.jpg') and any('class="fort-links"' in node or 'class="bike-links"' in node for node in nodes):
+            if page['image']['src'].endswith('-09.jpg') and section_index in (0, 1):
                 map_items = [item for item in section['items'] if item.get('href','').startswith(('https://maps.', 'https://www.google.com/maps'))]
                 if len(map_items) == 1:
                     destination = map_items[0]['href']
@@ -462,7 +462,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261202-phone-information-captions"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261202-phone-sugarloaf-tembici"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
