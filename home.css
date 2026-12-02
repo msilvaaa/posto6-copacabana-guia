@@ -232,3 +232,14 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 @media (min-width:1101px) {
  html[data-desktop-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
 }
+
+/* Phone-only cover: remove index controls and raise the headline to the shoulders. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .home-cover-heading-row .home-cover-nav { visibility:hidden; pointer-events:none; }
+ html[data-fluid-frame] body.home-page .home-cover-copy { transform:translateY(-90px); }
+}
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .main-html-topbar { top:env(safe-area-inset-top,0px)!important; }
+ html[data-fluid-frame] body.home-page .home-menu-rule { top:54px!important; }
+ html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:54px!important; }
+}
