@@ -406,3 +406,10 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .activities-chapter .native-card p.native-description { font-size:11px!important; line-height:1.4; }
 }
+
+@media(max-width:640px) {
+ html[data-fluid-frame] .activities-chapter .native-card:has(.phone-activity-map) .native-card-copy>.native-link { display:none; }
+}
+@media(max-width:640px) {
+ html[data-fluid-frame] .rio-football .football-club h3 { align-self:start; }
+}
