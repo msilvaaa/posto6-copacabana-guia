@@ -28,4 +28,4 @@ html[data-theme="dark"] .football-crest { filter:drop-shadow(0 0 2px #fff8); }
 .rio-football .football-fixture time { font-size:11px; }
 
 /* Center the schedule heading and date caption without moving fixture columns. */
-.rio-football>h2,.rio-football>.football-period { width:100%; margin-inline:auto; text-align:center; justify-content:center; }
+.rio-football>h2,.rio-football>.football-period { width:100%; margin-inline:auto; text-align:center!important; justify-content:center; }
