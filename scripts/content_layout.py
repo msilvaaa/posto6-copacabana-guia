@@ -90,6 +90,26 @@ def add_walking_symbols(doc):
             link.add(symbol)
 
 
+def standardize_map_actions(doc):
+    """Keep each map pin and verified walking badge together after its label."""
+    for link in doc.all(is_map_link):
+        if link.all(lambda n:n.has('geo-map-actions')):
+            continue
+        pins = link.all(lambda n:n.tag == 'svg' and n.attrs.get('data-symbol') == 'pin')
+        if not pins:
+            continue
+        link.attrs['class'] = (link.attrs.get('class', '') + ' geo-map-link').strip()
+        for child in link.children:
+            if isinstance(child, Node) and child.tag == 'span' and not child.has('phone-location-label'):
+                child.attrs['class'] = (child.attrs.get('class', '') + ' geo-map-label').strip()
+        badges = link.all(lambda n:n.has('walking-distance-symbol'))
+        actions = Node('span', {'class':'geo-map-actions'})
+        for node in pins + badges:
+            node.remove()
+            actions.add(node)
+        link.add(actions)
+
+
 def with_centered_content(source):
     if 'class="native-panel"' not in source and 'class="section-panel"' not in source:
         return source
@@ -97,9 +117,10 @@ def with_centered_content(source):
     pair_place_links(doc)
     has_place_pairs = bool(doc.all(lambda node: node.has('place-link-pair')))
     add_walking_symbols(doc)
+    standardize_map_actions(doc)
     for link in doc.all(is_map_link):
         for label in link.all(lambda node: node.tag == 'span'):
-            if label.has('walking-label-tail') or label.has('phone-location-label'):
+            if label.has('walking-label-tail') or label.has('phone-location-label') or label.has('geo-map-actions'):
                 continue
             text = ''.join(str(child) for child in label.children if not isinstance(child, Node))
             if re.search(r'\d| - ', text) or re.match(r'^(Rua|R\.|Av\.|Avenida|Praça|Praia|Rodovia|Estação|Aeroporto|Estacionamento|Estacionamiento|Parking|Aparcamiento)\b', text, re.I):
