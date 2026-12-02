@@ -403,3 +403,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-website { position:relative; left:-12px; }
 }
+@media(max-width:640px) {
+ html[data-fluid-frame] .activities-chapter .native-card p.native-description { font-size:11px!important; line-height:1.4; }
+}
