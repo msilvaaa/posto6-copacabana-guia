@@ -21,3 +21,8 @@ html[data-theme="dark"] .rio-football :is(.football-note,.football-empty,small) 
 html[data-theme="dark"] .football-crest { filter:drop-shadow(0 0 2px #fff8); }
 
 .rio-football p.football-note { font-size:9px; line-height:1.3; }
+
+/* Compact fixture type while preserving the two-column schedule. */
+.rio-football h2 { font-size:16px; }
+:root body .rio-football .football-fixture a { font-size:12px!important; }
+.rio-football .football-fixture time { font-size:11px; }

@@ -316,3 +316,19 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(min-width:1101px) {
  html[data-desktop-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,280px); }
 }
+
+/* Shared right-hand map column across dining, shops and supermarkets. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .place-link-pair { width:min(100%,240px); grid-template-columns:minmax(0,1fr) 44px; }
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg) .place-link-pair { grid-template-columns:minmax(0,1fr) 44px; }
+}
+@media(min-width:1101px) {
+ html[data-desktop-frame] .guide-topic-chapter .guide-content .place-link-pair { width:min(100%,280px); grid-template-columns:minmax(0,1fr) 44px; }
+ html[data-desktop-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { position:relative; left:-44px; }
+}
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { grid-column:1 / -1; grid-row:2; }
+}
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:100%; grid-template-columns:40px minmax(0,1fr); }
+}
