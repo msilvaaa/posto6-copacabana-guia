@@ -1783,8 +1783,7 @@
                   "en": "Rua Francisco Sá, 35 - Copacabana",
                   "es": "Rua Francisco Sá, 35 - Copacabana"
                 },
-                "single_line": true,
-                "address": "R. Francisco Sá, 35"
+                "single_line": true
               },
               {
                 "text": {
@@ -1806,8 +1805,7 @@
                   "en": "Av. Rainha Elisabeth, 325",
                   "es": "Av. Rainha Elisabeth, 325"
                 },
-                "single_line": true,
-                "address": "Av. Rainha Elisabeth, 325"
+                "single_line": true
               },
               {
                 "text": {
@@ -1829,8 +1827,7 @@
                   "en": "Av. Nossa Senhora de Copacabana, 1369",
                   "es": "Av. Nossa Senhora de Copacabana, 1369"
                 },
-                "single_line": true,
-                "address": "Av. N. Sra. de Copacabana, 1369"
+                "single_line": true
               },
               {
                 "text": {
