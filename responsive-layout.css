@@ -413,3 +413,9 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .rio-football .football-club h3 { align-self:start; }
 }
+
+/* Bar and cafe pictograms sit on the left, centered beside their link blocks. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon:is(.beer,.coffee-bars)) { position:relative; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.beer,.coffee-bars) { position:absolute; left:0; top:50%; transform:translateY(-50%); width:40px; height:40px; margin:0; }
+}
