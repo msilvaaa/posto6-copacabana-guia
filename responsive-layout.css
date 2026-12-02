@@ -382,3 +382,15 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { grid-row:1; }
 }
+
+/* Keep tour map actions beside their headings on phones, without duplicate names. */
+.phone-activity-map { display:none; }
+@media(max-width:640px) {
+ html[data-fluid-frame] .activities-chapter .native-card:has(.phone-activity-map) .native-card-heading h2 { display:flex; align-items:center; justify-content:center; gap:6px; }
+ html[data-fluid-frame] .activities-chapter .native-card .phone-activity-map { display:inline-flex; align-items:center; justify-content:center; gap:4px; min-height:44px; padding:0; margin:0; }
+ html[data-fluid-frame] .activities-chapter .native-card:has(.phone-activity-map) :is(.fort-links,.bike-links) { display:none; }
+}
+@media(max-width:640px) {
+ html[data-fluid-frame] body.site-page .activities-chapter .sea-conditions :is(.sea-status,.sea-note),
+ html[data-fluid-frame] body.site-page .activities-chapter .sea-conditions :is(.sea-status,.sea-note) a { font-size:11px!important; line-height:1.3; margin-block:2px; }
+}
