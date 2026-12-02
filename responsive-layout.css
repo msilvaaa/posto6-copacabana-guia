@@ -400,3 +400,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note),
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note) a { font-size:9px!important; line-height:1.3; }
 }
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-website { position:relative; left:-12px; }
+}
