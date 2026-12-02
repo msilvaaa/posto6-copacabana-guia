@@ -864,9 +864,9 @@
             "items": [
               {
                 "text": {
-                  "pt": "Boteco Belmonte",
-                  "en": "Boteco Belmonte",
-                  "es": "Boteco Belmonte"
+                  "pt": "Boteco Belmonte Ipanema",
+                  "en": "Boteco Belmonte Ipanema",
+                  "es": "Boteco Belmonte Ipanema"
                 },
                 "href": "https://www.instagram.com/boteco_belmonte/?hl=pt-br"
               },
@@ -876,14 +876,13 @@
                   "en": "Belmonte Ipanema",
                   "es": "Belmonte Ipanema"
                 },
-                "href": "https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9",
-                "mobile_location_label": "Ipanema"
+                "href": "https://maps.app.goo.gl/Us8V4UhyPFq7CxSw9"
               },
               {
                 "text": {
-                  "pt": "Boteco Belmonte",
-                  "en": "Boteco Belmonte",
-                  "es": "Boteco Belmonte"
+                  "pt": "Boteco Belmonte Copacabana",
+                  "en": "Boteco Belmonte Copacabana",
+                  "es": "Boteco Belmonte Copacabana"
                 },
                 "href": "https://www.instagram.com/boteco_belmonte/?hl=pt-br"
               },
@@ -893,8 +892,7 @@
                   "en": "Belmonte Copacabana",
                   "es": "Belmonte Copacabana"
                 },
-                "href": "https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9",
-                "mobile_location_label": "Copacabana"
+                "href": "https://maps.app.goo.gl/sCiVkZfR1Fatwhdy9"
               },
               {
                 "text": {
