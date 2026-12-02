@@ -392,5 +392,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 }
 @media(max-width:640px) {
  html[data-fluid-frame] body.site-page .activities-chapter .sea-conditions :is(.sea-status,.sea-note),
- html[data-fluid-frame] body.site-page .activities-chapter .sea-conditions :is(.sea-status,.sea-note) a { font-size:11px!important; line-height:1.3; margin-block:2px; }
+ html[data-fluid-frame] body.site-page .activities-chapter .sea-conditions :is(.sea-status,.sea-note) a { font-size:9px!important; line-height:1.3; margin-block:2px; }
+}
+
+@media(max-width:640px) {
+ html[data-fluid-frame] .bank-links a[href="https://maps.app.goo.gl/6voiU2QM6yEgBB7SA"] .walking-distance-symbol { position:relative; left:6px; }
+ html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note),
+ html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note) a { font-size:9px!important; line-height:1.3; }
 }
