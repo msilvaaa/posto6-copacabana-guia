@@ -375,6 +375,12 @@ def build_native(page, content, upgrades, photos):
                 hours = {'pt': '24 horas', 'en': '24 hours', 'es': '24 horas'}[lang]
                 heading = f'<h2 class="samu-heading">{e(section["title"][lang])}<span class="service-hours">{icon("clock")}{hours}</span></h2>'
 
+            if page['image']['src'].endswith('-09.jpg') and any('class="fort-links"' in node or 'class="bike-links"' in node for node in nodes):
+                map_items = [item for item in section['items'] if item.get('href','').startswith(('https://maps.', 'https://www.google.com/maps'))]
+                if len(map_items) == 1:
+                    destination = map_items[0]['href']
+                    map_link = f'<a class="native-link phone-activity-map" href="{e(destination)}" aria-label="{e(section["title"][lang])}" target="_blank" rel="noopener noreferrer">{icon("pin")}</a>'
+                    heading = heading.replace('</h2>', map_link + '</h2>')
             if page['image']['src'].endswith('-09.jpg') and section_index == 0:
                 weather = utilities(lang).replace('class="site-utilities"', 'class="activity-weather-container"').replace('</div>', sun_times(lang)+'</div>', 1)
                 heading = f'<div class="native-heading-text">{heading}{weather}</div>'
@@ -456,7 +462,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261202-phone-pins-games-icons"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261202-phone-tour-inline-maps"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
