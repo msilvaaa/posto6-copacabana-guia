@@ -462,3 +462,9 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .rio-football .football-club h3 { align-self:start; min-height:26px; display:flex; align-items:flex-start; justify-content:center; }
  html[data-fluid-frame] .rio-football .football-crest { transform-origin:top center; }
 }
+
+/* Equal desktop crest height and top baseline; preserve each club's shape. */
+@media(min-width:1101px) {
+ html[data-desktop-frame] .rio-football .football-club h3 { align-self:start; min-height:24px; display:flex; align-items:flex-start; justify-content:center; }
+ html[data-desktop-frame] .rio-football .football-club .football-crest { width:24px; height:24px; object-fit:contain; transform:none; }
+}
