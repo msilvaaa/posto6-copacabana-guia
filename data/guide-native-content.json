@@ -1765,12 +1765,11 @@
             "items": [
               {
                 "text": {
-                  "pt": "Zona Sul",
-                  "en": "Zona Sul",
-                  "es": "Zona Sul"
+                  "pt": "Zona Sul · ≈ 204 m",
+                  "en": "Zona Sul · ≈ 204 m",
+                  "es": "Zona Sul · ≈ 204 m"
                 },
-                "href": "https://www.zonasul.com.br/",
-                "location_count": 3
+                "href": "https://www.zonasul.com.br/"
               },
               {
                 "text": {
@@ -1784,9 +1783,15 @@
                   "en": "Rua Francisco Sá, 35 - Copacabana",
                   "es": "Rua Francisco Sá, 35 - Copacabana"
                 },
-                "single_line": true,
-                "address": "R. Francisco Sá, 35",
-                "walking_caption": true
+                "single_line": true
+              },
+              {
+                "text": {
+                  "pt": "Zona Sul · ≈ 331 m",
+                  "en": "Zona Sul · ≈ 331 m",
+                  "es": "Zona Sul · ≈ 331 m"
+                },
+                "href": "https://www.zonasul.com.br/"
               },
               {
                 "text": {
@@ -1800,9 +1805,15 @@
                   "en": "Av. Rainha Elisabeth, 325",
                   "es": "Av. Rainha Elisabeth, 325"
                 },
-                "single_line": true,
-                "address": "Av. Rainha Elisabeth, 325",
-                "walking_caption": true
+                "single_line": true
+              },
+              {
+                "text": {
+                  "pt": "Zona Sul · ≈ 455 m",
+                  "en": "Zona Sul · ≈ 455 m",
+                  "es": "Zona Sul · ≈ 455 m"
+                },
+                "href": "https://www.zonasul.com.br/"
               },
               {
                 "text": {
@@ -1816,9 +1827,7 @@
                   "en": "Av. Nossa Senhora de Copacabana, 1369",
                   "es": "Av. Nossa Senhora de Copacabana, 1369"
                 },
-                "single_line": true,
-                "address": "Av. N. Sra. de Copacabana, 1369",
-                "walking_caption": true
+                "single_line": true
               },
               {
                 "text": {
