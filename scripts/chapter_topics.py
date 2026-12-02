@@ -93,7 +93,7 @@ def render(source,page,index=0):
   for i in range(len(labels)):flag.attrs[f'data-activities-path-{i}']=topic_url(translated[lang],i)
  head=doc.all(lambda n:n.tag=='head')[0]
  if suffix=='-11.jpg':
-  head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261130-small-notes'}))
+  head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261202-compact-fixtures
   head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
  head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261201-delivery-spacing'}))
  head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
