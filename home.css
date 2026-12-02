@@ -247,3 +247,7 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 @media(max-width:640px) {
  html[data-fluid-frame] body.home-page .home-cover-logo-text small { visibility:hidden; }
 }
+
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .home-cover-subtitle { visibility:hidden; }
+}
