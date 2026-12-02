@@ -438,3 +438,12 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .rio-football [data-club="3454"] .football-crest { transform:scale(1.06); }
  html[data-desktop-frame] .rio-football [data-club="6086"] .football-crest { transform:scale(1); }
 }
+
+/* One authoritative phone heading style, including shared Amenities pages. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.site-page :is(h1.native-title.original-heading,h1.section-title) {
+  font-family:'Guide Heading',cursive; font-weight:400; font-style:normal;
+  font-size:calc(var(--guide-title-height) * .882353); line-height:var(--guide-title-height);
+  padding:7px 14px; border:2px solid #111; border-radius:999px;
+ }
+}
