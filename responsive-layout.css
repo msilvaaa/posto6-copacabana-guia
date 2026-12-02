@@ -473,3 +473,13 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .activities-chapter .native-card:has(.bike-links,.gym-links) p.native-description:not(.venue-address) { font-size:10px!important; line-height:1.35; }
 }
+
+/* One identical phone caption font for games, exchange rates and sea forecasts. */
+@media(max-width:640px) {
+ :root[data-fluid-frame] body.site-page :is(.rio-football .football-note,.sea-conditions .sea-status,.sea-conditions .sea-note,.exchange-rates>p) {
+  font:400 9px/1.3 Arial,Helvetica,sans-serif!important; letter-spacing:normal!important;
+ }
+ :root[data-fluid-frame] body.site-page :is(.rio-football .football-note,.sea-conditions .sea-status,.sea-conditions .sea-note,.exchange-rates>p) a {
+  font:inherit!important; letter-spacing:inherit!important;
+ }
+}
