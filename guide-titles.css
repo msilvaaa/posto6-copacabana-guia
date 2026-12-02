@@ -33,3 +33,17 @@
  font-size:calc(var(--guide-title-height) * .882353);
  line-height:var(--guide-title-height);
 }
+
+/* Use the same live lettering for every localized internal page title. */
+@font-face { font-family:'Guide Heading'; src:url('/assets/fonts/courgette.ttf') format('truetype'); font-weight:400; font-style:normal; font-display:swap; }
+.native-title.original-heading,.section-title {
+ font-family:'Guide Heading',cursive;
+ font-weight:400;
+ font-size:calc(var(--guide-title-height) * .882353);
+ line-height:var(--guide-title-height);
+}
+.native-title.original-heading>.compact-title-art,.section-title.original-title>.compact-title-art { display:none; }
+.native-title.original-heading>.native-title-text,.section-title.original-title>.title-text {
+ position:static; width:auto; height:auto; overflow:visible; clip-path:none;
+ white-space:nowrap; font:inherit; letter-spacing:normal;
+}
