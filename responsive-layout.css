@@ -300,3 +300,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(min-width:1101px) {
  html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card>.native-card-copy { position:relative; left:-44px; }
 }
+
+/* Bakery map pins share the exact cafe map column. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .bakery-links { width:min(100%,240px); }
+}
+@media(min-width:1101px) {
+ html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .bakery-links { width:min(100%,280px); }
+}
