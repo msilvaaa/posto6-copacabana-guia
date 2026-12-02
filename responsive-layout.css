@@ -332,3 +332,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:100%; grid-template-columns:40px minmax(0,1fr); }
 }
+
+/* Align the Americanas heading with the adjacent illustrated section headings. */
+@media(max-width:1100px) {
+ html[data-fluid-frame] .native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:68px; }
+}
+@media(min-width:1101px) {
+ html[data-desktop-frame] .native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:88px; }
+}
