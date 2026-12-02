@@ -340,3 +340,9 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(min-width:1101px) {
  html[data-desktop-frame] .native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:88px; }
 }
+
+/* One phone toolbar position throughout the guide, with no extra top strip. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body:is(.home-page,.site-page) :is(.site-toolbar,.main-html-topbar) { top:env(safe-area-inset-top,0px)!important; }
+ html[data-fluid-frame] body.site-page .site-reading { padding-top:72px; }
+}
