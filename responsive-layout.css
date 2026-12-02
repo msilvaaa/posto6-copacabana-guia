@@ -468,3 +468,8 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .rio-football .football-club h3 { align-self:start; min-height:24px; display:flex; align-items:flex-start; justify-content:center; }
  html[data-desktop-frame] .rio-football .football-club .football-crest { width:24px; height:24px; object-fit:contain; transform:none; }
 }
+
+/* Slightly smaller bike-hours and gym-day-pass notes on phones only. */
+@media(max-width:640px) {
+ html[data-fluid-frame] .activities-chapter .native-card:has(.bike-links,.gym-links) p.native-description:not(.venue-address) { font-size:10px!important; line-height:1.35; }
+}
