@@ -260,11 +260,13 @@
    const column=Math.round(rect.left/scale);
    const entries=columns.get(column)||[];
    columns.set(column,entries);
-   entries.push({link,width,available});
+   entries.push({link,width,available,actions:actions.getBoundingClientRect().width/scale});
   }
   for (const columns of parents.values()) for (const entries of columns.values()) {
    const width=Math.max(...entries.map(entry=>entry.width));
+   const actionWidth=Math.max(...entries.map(entry=>entry.actions));
    for (const entry of entries) {
+    entry.link.style.setProperty('--geo-actions-width',`${actionWidth}px`);
     const value=`${Math.min(width,entry.available)}px`;
     if(entry.link.style.getPropertyValue('--geo-label-width')!==value) entry.link.style.setProperty('--geo-label-width',value);
    }

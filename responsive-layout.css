@@ -549,3 +549,15 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] body.home-page .cover-next { right:calc(20% - 35px); }
  html[data-desktop-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:142px; right:calc(40% + 16px); }
 }
+
+/* Center complete map rows on phones; keep labels left-aligned within the group. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body .geo-map-link:not(.phone-activity-map) {
+  grid-template-columns:minmax(0,var(--geo-label-width,max-content)) var(--geo-actions-width,max-content);
+  justify-content:center;
+ }
+ html[data-fluid-frame] body .place-locations .geo-map-link {
+  grid-template-columns:max-content;
+  justify-content:start;
+ }
+}
