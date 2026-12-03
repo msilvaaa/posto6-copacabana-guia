@@ -118,7 +118,10 @@
 @media(min-width:641px) { .illustrated-card .native-heading-text { grid-column: 2; } }
 
 .airport-transfer { margin: 8px 0 12px; }
-.airport-transfer output { display: block; color: #173f45; font: 600 15px/1.4 Arial,Helvetica,sans-serif; }
+.airport-transfer .airport-route-line { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:0 6px; }
+.airport-transfer output { display:inline; color:#173f45; font:400 12px/1.4 Arial,Helvetica,sans-serif; white-space:nowrap; }
+.airport-transfer .transfer-query { display:block; margin:0; color:#666; font:400 9px/1.3 Arial,Helvetica,sans-serif; text-align:center; }
+.airport-transfer .transfer-query[hidden] { display:none; }
 .airport-transfer output:empty { display: none; }
 .airport-route { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 4px; color: #173f45; font: 400 13px/1.4 Arial,Helvetica,sans-serif; text-underline-offset: 3px; }
 .airport-transfers .transfer-status { font-size: 12px; color: #666; }

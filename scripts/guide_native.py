@@ -212,7 +212,7 @@ def airport_transfers(lang):
     rows = []
     for airport_id, name, origin, place in airports:
         route = 'https://www.google.com/maps/dir/?' + urlencode({'api': '1', 'origin': origin, 'destination': 'Rua Raul Pompéia, 131, Copacabana, Rio de Janeiro, RJ, Brasil', 'travelmode': 'driving'})
-        rows.append(f'<div class="airport-transfer"><a class="native-link" href="{place}" target="_blank" rel="noopener noreferrer">{icon("pin")}<span>{e(name)}</span></a><output data-transfer-time="{airport_id}"></output><a class="airport-route" href="{e(route)}" target="_blank" rel="noopener noreferrer">{e(action)}</a></div>')
+        rows.append(f'<div class="airport-transfer"><a class="native-link" href="{place}" target="_blank" rel="noopener noreferrer">{icon("pin")}<span>{e(name)}</span></a><div class="airport-route-line"><a class="airport-route" href="{e(route)}" target="_blank" rel="noopener noreferrer">{e(action)}</a><output data-transfer-time="{airport_id}" aria-live="polite"></output></div><small class="transfer-query" data-transfer-checked="{airport_id}" hidden></small></div>')
     return f'<div class="airport-transfers" data-airport-transfers>{"".join(rows)}<p class="transfer-status" data-transfer-status>{e(fallback)}</p><p class="transfer-status" data-transfer-note></p></div>'
 
 
@@ -425,7 +425,7 @@ def build_native(page, content, upgrades, photos):
         if page['image']['src'].endswith('-04.jpg'):
             chapter_content = f'<div class="location-content">{chapter_content}</div>'
         chapters.append(f'<section class="native-chapter{ " activities-chapter" if page["image"]["src"].endswith("-09.jpg") else "" }"><div class="native-visual"><div class="native-photo">{photograph(page, chapter, upgrades, photos)}</div></div><div class="native-panel">{top}{subtitle}{chapter_content}{navigation}</div></section>')
-    clocks_script = '\n  <script src="/world-clocks.js?v=20261117-1" defer></script>\n  <script src="/airport-transfers.js?v=20261119-entry-refresh" defer></script>' if page['image']['src'].endswith('-04.jpg') else ''
+    clocks_script = '\n  <script src="/world-clocks.js?v=20261117-1" defer></script>\n  <script src="/airport-transfers.js?v=20261203-route-time-caption" defer></script>' if page['image']['src'].endswith('-04.jpg') else ''
     wifi_script = '\n  <script src="/wifi-copy.js?v=20261127-1" defer></script>' if page['image']['src'].endswith('-05.jpg') else ''
     exchange_script = '\n  <script src="/exchange-rates.js?v=20261119-entry-refresh-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-10.jpg') else ''
     sun_script = '\n  <script src="/sun-times.js?v=20261123-1-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-09.jpg') else ''
@@ -454,7 +454,7 @@ def build_native(page, content, upgrades, photos):
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
   <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-desktop"/>
-  <link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-desktop"/>
+  <link rel="stylesheet" href="/native-guide.css?v=20261203-route-time-caption"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-desktop"/>
   <script src="/site.js?v=20261203-phone-centered-map-groups" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261203-tablet-desktop"/>
