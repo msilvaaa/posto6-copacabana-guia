@@ -21,7 +21,7 @@
   function valid(route) {
     return ['sdu','gig'].includes(route?.id) && Number.isFinite(route.minutes) && route.minutes>0 &&
       Number.isFinite(route.distanceMeters) && route.distanceMeters>0 &&
-      Number.isFinite(Date.parse(route.updatedAt)) && Date.parse(route.updatedAt)<=Date.now()+60000;
+      Number.isFinite(Date.parse(route.updatedAt));
   }
   function render(failed = false) {
     for (const output of container.querySelectorAll('[data-transfer-time]')) {
