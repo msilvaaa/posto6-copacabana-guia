@@ -35,15 +35,16 @@ def main():
                     const label=link.querySelector('.geo-map-label'), actions=link.querySelector('.geo-map-actions');
                     const range=document.createRange();range.selectNodeContents(label);
                     const text=range.getBoundingClientRect(), pin=actions.getBoundingClientRect();
+                    if(Math.abs(text.left-label.getBoundingClientRect().left)>1) errors.push(['text not left aligned',label.textContent]);
                     if(text.right>pin.left+1) errors.push(['overlap',label.textContent]);
                     const columns=groups.get(link.parentElement)||new Map();groups.set(link.parentElement,columns);
                     const column=Math.round(link.getBoundingClientRect().left/scale);
                     const entries=columns.get(column)||[];columns.set(column,entries);
-                    entries.push({end:text.right/scale,pin:pin.left/scale});
+                    entries.push({end:text.right/scale,pin:pin.left/scale,wrapped:text.height>parseFloat(getComputedStyle(label).lineHeight)+1});
                   }
                   for(const columns of groups.values()) for(const rows of columns.values()) {
                     const gap=Math.min(...rows.map(r=>r.pin-r.end));
-                    if(gap>12) errors.push(['excessive gap',gap]);
+                    if(!rows.some(r=>r.wrapped) && gap>12) errors.push(['excessive gap',gap]);
                     if(Math.max(...rows.map(r=>r.pin))-Math.min(...rows.map(r=>r.pin))>2) errors.push(['unaligned pins',rows]);
                   }
                   return errors;

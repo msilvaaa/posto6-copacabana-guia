@@ -496,7 +496,7 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 
 /* Site-wide map action pattern: name on the left, pin and walking badge on the right. */
 :root body .geo-map-link:not(.phone-activity-map) { display:grid; grid-template-columns:minmax(0,var(--geo-label-width,max-content)) max-content; justify-content:start; align-items:center; column-gap:8px; }
-:root body .geo-map-link>.geo-map-label { grid-column:1; grid-row:1; min-width:0; text-align:right; }
+:root body .geo-map-link>.geo-map-label { grid-column:1; grid-row:1; min-width:0; text-align:left; }
 :root body .geo-map-link>.geo-map-actions { grid-column:2; grid-row:1; }
 :root body .geo-map-actions { display:inline-flex; align-items:center; justify-content:flex-start; gap:4px; white-space:nowrap; flex-shrink:0; }
 :root body .geo-map-actions>.guide-icon-3d { width:17px; height:20px; flex:0 0 17px; }
