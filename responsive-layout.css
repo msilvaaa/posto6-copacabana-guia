@@ -580,7 +580,7 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .section-visual>.section-photo-link,
  html[data-fluid-frame] .section-visual>.section-photo { height:clamp(360px,58vw,600px); min-height:0; }
  html[data-fluid-frame] .native-photo>img,
- html[data-fluid-frame] .section-photo-link>.section-photo { object-fit:contain; background:var(--guide-panel,#f3f1ed); }
+ html[data-fluid-frame] .section-photo-link>.section-photo { object-fit:cover; background:var(--guide-panel,#f3f1ed); }
  html[data-fluid-frame] .native-card h2,
  html[data-fluid-frame] .section-panel h2 { font-size:18px; }
  html[data-fluid-frame] .native-card .native-card-copy>p.native-body-copy { font-size:16px; }
