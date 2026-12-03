@@ -425,7 +425,7 @@ def build_native(page, content, upgrades, photos):
         if page['image']['src'].endswith('-04.jpg'):
             chapter_content = f'<div class="location-content">{chapter_content}</div>'
         chapters.append(f'<section class="native-chapter{ " activities-chapter" if page["image"]["src"].endswith("-09.jpg") else "" }"><div class="native-visual"><div class="native-photo">{photograph(page, chapter, upgrades, photos)}</div></div><div class="native-panel">{top}{subtitle}{chapter_content}{navigation}</div></section>')
-    clocks_script = '\n  <script src="/world-clocks.js?v=20261117-1" defer></script>\n  <script src="/airport-transfers.js?v=20261203-route-duration-hhmm" defer></script>' if page['image']['src'].endswith('-04.jpg') else ''
+    clocks_script = '\n  <script src="/world-clocks.js?v=20261117-1" defer></script>\n  <script src="/airport-transfers.js?v=20261203-short-time-button" defer></script>' if page['image']['src'].endswith('-04.jpg') else ''
     wifi_script = '\n  <script src="/wifi-copy.js?v=20261127-1" defer></script>' if page['image']['src'].endswith('-05.jpg') else ''
     exchange_script = '\n  <script src="/exchange-rates.js?v=20261119-entry-refresh-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-10.jpg') else ''
     sun_script = '\n  <script src="/sun-times.js?v=20261123-1-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-09.jpg') else ''
