@@ -1684,27 +1684,27 @@
           },
           {
             "title": {
-              "pt": "Lojas Americanas",
-              "en": "Lojas Americanas",
-              "es": "Lojas Americanas"
+              "pt": "Americanas Express",
+              "en": "Americanas Express",
+              "es": "Americanas Express"
             },
             "icon": "bag",
             "items": [
               {
                 "text": {
-                  "pt": "Lojas Americanas",
-                  "en": "Lojas Americanas",
-                  "es": "Lojas Americanas"
+                  "pt": "Americanas Express",
+                  "en": "Americanas Express",
+                  "es": "Americanas Express"
                 },
                 "href": "https://www.americanas.com.br"
               },
               {
                 "text": {
-                  "pt": "Lojas Americanas",
-                  "en": "Lojas Americanas",
-                  "es": "Lojas Americanas"
+                  "pt": "Americanas Express",
+                  "en": "Americanas Express",
+                  "es": "Americanas Express"
                 },
-                "href": "https://maps.app.goo.gl/4oSdAEbpj1TTyMG76"
+                "href": "https://maps.app.goo.gl/LbApArJCxWKSpMzn6"
               }
             ]
           },
