@@ -95,6 +95,6 @@ def render(source,page,index=0):
  if suffix=='-11.jpg':
   head.add(Node('link',{'rel':'stylesheet','href':'/rio-football.css?v=20261202-centered-schedule-heading'}))
   head.add(Node('script',{'src':'/rio-football.js?v=20261201-date-separator','defer':None}))
- head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261203-tablet-desktop'}))
+ head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261203-tablet-portrait-flow'}))
  head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
  return doc.html()

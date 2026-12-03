@@ -79,7 +79,7 @@ def render(source,lang,index=0,preview=False):
  agencies=[('City Rio Turismo','https://www.instagram.com/cityrioturismo/'),('La Reina Asesoria','https://www.instagram.com/lareina.asesoria?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==')]
  links=''.join(f'<a class="native-link" href="{escape(href,quote=True)}" target="_blank" rel="noopener noreferrer">{app_icon()}<span>{escape(name)}</span></a>' for name,href in agencies)
  panels[0].add(fragment(f'<section class="native-card illustrated-card activities-tour-agencies"><div class="native-card-heading"><span class="native-icon original-illustration case">{icon_3d("case")}</span><h2>{agencies_title}</h2></div><div class="native-card-copy"><div class="activities-agency-links">{links}</div></div></section>'))
- head=doc.all(lambda n:n.tag=='head')[0];head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261203-tablet-desktop'}));head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
+ head=doc.all(lambda n:n.tag=='head')[0];head.add(Node('link',{'rel':'stylesheet','href':'/activities-tabs.css?v=20261203-tablet-portrait-flow'}));head.add(Node('script',{'src':'/activities-tabs.js?v=20261201-delivery-shared-position','defer':None}))
  activity_title=doc.all(lambda n:n.has('native-title-text'))[0].children[0]
  body.attrs['data-activities-title']=page_title(lang,activity_title)
  doc.all(lambda n:n.tag=='title')[0].children=[body.attrs['data-activities-title']+' - '+labels['topics'][index]]

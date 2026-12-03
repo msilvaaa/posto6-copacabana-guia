@@ -129,7 +129,7 @@ def photograph(page, chapter, upgrades, photos):
             return (f'<svg class="native-cropped-photo" viewBox="{viewport}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{e(label)}">'
                     f'<image href="{e(upgrade["src"])}" width="{upgrade["width"]}" height="{upgrade["height"]}"/></svg>')
         variants = upgrade.get('variants', [])
-        srcset = ' srcset="' + e(', '.join(f'{v["src"]} {v["width"]}w' for v in variants)) + '" sizes="(max-width:640px) 100vw, 50vw"' if variants else ''
+        srcset = ' srcset="' + e(', '.join(f'{v["src"]} {v["width"]}w' for v in variants)) + '" sizes="(max-width:640px) 100vw, (max-width:1100px) and (orientation:portrait) 100vw, 50vw"' if variants else ''
         position=e(upgrade.get('position','50% 50%'))
         preserve_ratio=' data-preserve-ratio' if upgrade.get('preserve_ratio') else ''
         return f'<img src="{e(upgrade["src"])}" width="{upgrade["width"]}" height="{upgrade["height"]}" alt="{e(label)}" style="object-position:{position}"{srcset}{preserve_ratio}/>'
@@ -450,19 +450,19 @@ def build_native(page, content, upgrades, photos):
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-  <script src="/desktop-fit.js?v=20261203-tablet-desktop"></script>
+  <script src="/desktop-fit.js?v=20261203-tablet-portrait-flow"></script>
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
-  <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-desktop"/>
-  <link rel="stylesheet" href="/native-guide.css?v=20261203-emphasize-travel-duration"/>
-  <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-desktop"/>
-  <script src="/site.js?v=20261203-phone-centered-map-groups" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
-<link rel="stylesheet" href="/theme.css?v=20261203-tablet-desktop"/>
+  <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-portrait-flow"/>
+  <link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-portrait-flow"/>
+  <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
+  <script src="/site.js?v=20261203-tablet-portrait-flow" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+<link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
-<link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-desktop"/>
+<link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261203-desktop-location-left"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261203-tablet-portrait-flow"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>

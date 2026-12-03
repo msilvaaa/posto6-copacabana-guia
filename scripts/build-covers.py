@@ -58,7 +58,7 @@ def photo_attrs(index,sizes,photo=None):
 def photo_card(lang,index):
  label=e(page_content[lang]['photo_label'].format(number=index+1));photo=photos[index]
  loading=' loading="lazy"' if index>1 else ''
- return f'<figure><a href="{e(photo.get("full_src",photo["src"]))}" data-photo-open><img {photo_attrs(index,"(max-width:640px) 48vw, 32vw")} alt="{label}"{loading}/></a><figcaption>{label}</figcaption></figure>'
+ return f'<figure><a href="{e(photo.get("full_src",photo["src"]))}" data-photo-open><img {photo_attrs(index,"(max-width:640px) 48vw, (max-width:1100px) and (orientation:portrait) 48vw, 32vw")} alt="{label}"{loading}/></a><figcaption>{label}</figcaption></figure>'
 
 
 def amenity_cards(lang):
@@ -91,7 +91,7 @@ for lang,values in content.items():
   else:
    photo_index=2 if section==2 else 0
    section_photo=amenities_photo if section==2 else photos[photo_index]
-   visual=f'<a class="section-photo-link" href="{e(section_photo.get("full_src",section_photo["src"]))}" data-photo-open><img class="section-photo" {photo_attrs(photo_index,"(max-width:640px) 100vw, 50vw",section_photo)} alt="{e(labels["photo_label"].format(number=photo_index+1))}"/></a>'
+   visual=f'<a class="section-photo-link" href="{e(section_photo.get("full_src",section_photo["src"]))}" data-photo-open><img class="section-photo" {photo_attrs(photo_index,"(max-width:640px) 100vw, (max-width:1100px) and (orientation:portrait) 100vw, 50vw",section_photo)} alt="{e(labels["photo_label"].format(number=photo_index+1))}"/></a>'
    if section==2:copy=amenity_cards(lang)
    else:copy=(f'<h2>{e(labels["intro"])}</h2><p>{e(labels["description"])}</p><p class="listing-rating" data-airbnb-rating data-rating-prefix="★ ">★ {rating_label(lang)}</p><p>{e(labels["amenities_intro"])}</p><div class="content-links"><a href="{values["nav"][2]["href"]}">{e(values["nav"][2]["label"])}</a><a href="{values["nav"][4]["href"]}">{e(labels["view_gallery"])}</a></div>')
   if section!=2:copy+=f'<div class="content-links"><a href="{e(rating["source_url"])}" target="_blank" rel="noopener noreferrer">{app_icon(spaced=True)}{e(labels["view_listing"])}</a></div>'
