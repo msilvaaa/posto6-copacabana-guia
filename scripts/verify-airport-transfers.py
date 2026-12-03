@@ -71,6 +71,42 @@ with sync_playwright() as p:
                 assert page.locator('body').evaluate('(e)=>e.scrollWidth<=innerWidth')
                 page.close()
                 checks += 1
+    # Real previous values survive refresh failure, reload, and a partial update.
+    page = browser.new_page(viewport={'width':390,'height':900})
+    page.clock.install(time=instant)
+    page.clock.pause_at(instant)
+    page.route('**/*', lambda route: route.continue_() if route.request.url.startswith(origin) else route.abort())
+    state = {'mode':'initial'}
+    def retained_response(route):
+        if state['mode']=='failure':
+            route.fulfill(status=503,body='Unavailable')
+            return
+        updated = instant if state['mode']=='initial' else instant+timedelta(minutes=31)
+        values = (20,50) if state['mode']=='initial' else (22,50)
+        data = {'available':True,'updatedAt':updated.isoformat(),'expiresAt':(updated+timedelta(minutes=30)).isoformat(),
+                'routes':[{'id':'sdu','available':True,'minutes':values[0],'distanceMeters':8300},
+                          {'id':'gig','available':state['mode']!='partial','minutes':values[1],'distanceMeters':20000}]}
+        route.fulfill(body=json.dumps(data),content_type='application/json')
+    page.route('**/api/airport-transfers*',retained_response)
+    page.goto(origin+'/pt/localizacao/')
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    original = page.locator('[data-transfer-checked]').all_text_contents()
+    state['mode']='failure'
+    with page.expect_response('**/api/airport-transfers*'):
+        page.clock.fast_forward(31*60*1000)
+    assert page.locator('[data-transfer-time]').all_text_contents()==['≈ 20 min','≈ 50 min']
+    assert page.locator('[data-transfer-checked]').all_text_contents()==original
+    page.reload()
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    assert page.locator('[data-transfer-checked]').all_text_contents()==original
+    state['mode']='partial'
+    page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('22 min')")
+    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 50 min'
+    assert page.locator('[data-transfer-checked=gig]').text_content()==original[1]
+    assert '09:31' in page.locator('[data-transfer-checked=sdu]').text_content()
+    page.close()
+    print('Persistence, failed refresh, partial update and original timestamps passed.')
     browser.close()
 server.shutdown()
-print(f'{checks} browser scenarios passed: adjacent route times, 9px dated captions, no stale/fabricated times, 30-minute refresh.')
+print(f'{checks} browser scenarios passed: adjacent route times, 9px dated captions, dated real estimates, 30-minute refresh.')
