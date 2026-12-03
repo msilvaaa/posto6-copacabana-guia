@@ -8,7 +8,7 @@ Para ativar, habilite a Routes API em um projeto Google Maps com faturamento con
 
 A função `/api/airport-transfers` consulta as duas rotas com `TRAFFIC_AWARE` e saída no momento da consulta. Os resultados válidos ficam em cache por 30 minutos por ponto de presença do Cloudflare; o navegador consulta a cada 30 minutos enquanto a página está aberta e volta a consultar ao retornar a uma aba com dados vencidos. Sem visitantes, não há consultas agendadas. Todos os parâmetros de rota são fixos; parâmetros da URL não geram chaves de cache adicionais. Não são enviadas a localização ou informações do visitante.
 
-A tela mostra o instante da consulta no fuso de Brasília. Dados vencidos ou indisponíveis não são exibidos como tempos atuais; os links para o Maps continuam disponíveis. A frequência de consulta não garante que a duração mude a cada atualização.
+A tela mostra os minutos ao lado de “Ver trajeto até o prédio”, com uma legenda de 9 px abaixo de cada rota indicando o dia e a hora da consulta no fuso de Brasília. Dados vencidos ou indisponíveis não são exibidos como tempos atuais; os links para o Maps continuam disponíveis. A frequência de consulta não garante que a duração mude a cada atualização.
 
 ## Passo a passo de ativação
 
