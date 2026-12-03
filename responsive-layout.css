@@ -561,3 +561,9 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
   justify-content:start;
  }
 }
+
+/* Location follows Transport's left reading axis on desktop. */
+@media(min-width:1101px) {
+ html[data-desktop-frame] .location-content .airport-route-line { justify-content:flex-start; }
+ html[data-desktop-frame] .location-content .transfer-query { text-align:left; }
+}

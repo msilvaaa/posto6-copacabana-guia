@@ -50,9 +50,12 @@ with sync_playwright() as p:
                         link, time = line.locator('a').bounding_box(), line.locator('output').bounding_box()
                         assert abs(link['y']+link['height']/2-time['y']-time['height']/2)<2
                         assert 0<=time['x']-link['x']-link['width']<=8
+                        if width == 1440:
+                            assert abs(link['x']-line.bounding_box()['x'])<1
                     for caption in captions.all():
                         assert caption.is_visible() and '09:00' in caption.text_content()
                         assert caption.evaluate('(e)=>getComputedStyle(e).fontSize') == '9px'
+                        assert caption.evaluate('(e)=>getComputedStyle(e).textAlign') == ('left' if width == 1440 else 'center')
                     with page.expect_response('**/api/airport-transfers*'):
                         page.clock.fast_forward(30 * 60 * 1000 + 1000)
                     assert len(requests) == 2, requests
