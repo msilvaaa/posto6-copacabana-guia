@@ -5,13 +5,21 @@
   const lang = document.documentElement.lang;
   const locale = {pt:'pt-BR',en:'en-US',es:'es-ES'}[lang] || 'pt-BR';
   const words = {
-    pt:{consult:'Consulte o tempo atual no Google Maps.',car:'de carro',updated:'Última consulta:',refresh:'Tempo da última consulta, com data e hora indicadas. Atualizado automaticamente a cada 30 minutos; pode variar com o trânsito.',failed:'Não foi possível atualizar agora. Mantida a última consulta.'},
-    en:{consult:'Check the current travel time on Google Maps.',car:'by car',updated:'Last checked:',refresh:'Time from the last check, with its date and time shown. Updated automatically every 30 minutes; it may vary with traffic.',failed:'Unable to update now. The last check is still shown.'},
-    es:{consult:'Consulta el tiempo actual en Google Maps.',car:'en coche',updated:'Última consulta:',refresh:'Tiempo de la última consulta, con fecha y hora indicadas. Se actualiza automáticamente cada 30 minutos; puede variar con el tráfico.',failed:'No se pudo actualizar ahora. Se mantiene la última consulta.'}
+    pt:{consult:'Consulte o tempo atual no Google Maps.',car:'de carro',updated:'Última consulta:',refresh:'Tempo da última consulta, com data e hora indicadas. Atualizado ao retornar do trajeto e automaticamente a cada 30 minutos; pode variar com o trânsito.',failed:'Não foi possível atualizar agora. Mantida a última consulta.'},
+    en:{consult:'Check the current travel time on Google Maps.',car:'by car',updated:'Last checked:',refresh:'Time from the last check, with its date and time shown. Updated when returning from directions and automatically every 30 minutes; it may vary with traffic.',failed:'Unable to update now. The last check is still shown.'},
+    es:{consult:'Consulta el tiempo actual en Google Maps.',car:'en coche',updated:'Última consulta:',refresh:'Tiempo de la última consulta, con fecha y hora indicadas. Se actualiza al volver del trayecto y automáticamente cada 30 minutos; puede variar con el tráfico.',failed:'No se pudo actualizar ahora. Se mantiene la última consulta.'}
   }[lang] || {};
   const status = container.querySelector('[data-transfer-status]');
   const note = container.querySelector('[data-transfer-note]');
   const storageKey = 'posto6-airport-estimates-v1';
+  const returnKey = 'posto6-airport-route-return';
+  let refreshOnReturn = false;
+  try {refreshOnReturn = sessionStorage.getItem(returnKey)==='1';} catch {}
+  container.addEventListener('click',event=>{
+    if (!event.target.closest('a.airport-route')) return;
+    refreshOnReturn = true;
+    try {sessionStorage.setItem(returnKey,'1');} catch {}
+  },true);
   const estimates = new Map();
   let expiresAt = 0, pending = false;
   function valid(route) {
@@ -41,8 +49,11 @@
   async function refresh() {
     if (pending) return;
     pending = true;
+    const force = refreshOnReturn;
+    refreshOnReturn = false;
+    if (force) {try {sessionStorage.removeItem(returnKey);} catch {}}
     try {
-      const response = await fetch('/api/airport-transfers',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+      const response = await fetch('/api/airport-transfers'+(force?'?refresh=1':''),{cache:'no-store',signal:AbortSignal.timeout(15000)});
       if (!response.ok) throw new Error('Unavailable');
       const data = await response.json();
       const expiry = Date.parse(data.expiresAt);
@@ -62,10 +73,14 @@
     } catch {
       // Retain the real last result and its original consultation timestamp.
       render(true);
-    } finally {pending=false;}
+    } finally {
+      pending=false;
+      if (refreshOnReturn && !document.hidden) refresh();
+    }
   }
   refresh();
   window.addEventListener('pageshow',event=>{if(event.persisted)refresh();});
+  window.addEventListener('focus',()=>{if(refreshOnReturn && !document.hidden)refresh();});
   setInterval(()=>{if(!document.hidden)refresh();},30*60*1000);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden && expiresAt<=Date.now())refresh();});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden && (refreshOnReturn || expiresAt<=Date.now()))refresh();});
 })();
