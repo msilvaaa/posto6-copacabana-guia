@@ -397,4 +397,4 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
 .airport-refresh:disabled { opacity:.6; cursor:wait; }
 @media(min-width:1101px) { .location-content .airport-refresh { margin-inline:0; } }
 
-.airport-transfers p[data-transfer-note] { font:400 9px/1.3 Arial,Helvetica,sans-serif; margin:4px 0 8px; }
+:root .airport-transfers p[data-transfer-note] { font:400 9px/1.3 Arial,Helvetica,sans-serif; margin:4px 0 8px; }

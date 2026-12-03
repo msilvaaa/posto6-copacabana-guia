@@ -40,7 +40,7 @@ def build_detail(page,photos):
 <html lang="{lang}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <script src="/desktop-fit.js?v=20261203-tablet-desktop"></script>
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
-<link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-desktop"/><link rel="stylesheet" href="/native-guide.css?v=20261203-compact-travel-caption"/>
+<link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-desktop"/><link rel="stylesheet" href="/native-guide.css?v=20261203-route-duration-hhmm"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-desktop"/>
 <script src="/site.js?v=20261203-phone-centered-map-groups" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-desktop"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>

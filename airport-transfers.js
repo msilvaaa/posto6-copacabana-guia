@@ -35,7 +35,9 @@
   function render(failed = false) {
     for (const output of container.querySelectorAll('[data-transfer-time]')) {
       const route = estimates.get(output.dataset.transferTime);
-      output.textContent = route ? `≈ ${route.minutes} min` : '';
+      const minutes = route ? Math.ceil(route.minutes) : 0;
+      const duration = `${String(Math.floor(minutes/60)).padStart(2,'0')}:${String(minutes%60).padStart(2,'0')}`;
+      output.textContent = route ? `≈ ${duration}` : '';
       output.title = route ? `${words.car} · ${new Intl.NumberFormat(locale,{maximumFractionDigits:1}).format(route.distanceMeters/1000)} km` : '';
       const caption = container.querySelector(`[data-transfer-checked="${output.dataset.transferTime}"]`);
       if (caption) {

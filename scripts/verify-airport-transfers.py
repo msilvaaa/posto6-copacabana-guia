@@ -34,7 +34,7 @@ with sync_playwright() as p:
                     data = {'available': False, 'reason': 'not_configured'} if scenario == 'missing' else {
                         'available': True, 'updatedAt': instant.isoformat(), 'expiresAt': (instant + age).isoformat(),
                         'routes': [{'id': 'sdu', 'available': True, 'minutes': 20, 'distanceMeters': 8300},
-                                   {'id': 'gig', 'available': True, 'minutes': 50, 'distanceMeters': 20000}]
+                                   {'id': 'gig', 'available': True, 'minutes': 80, 'distanceMeters': 20000}]
                     }
                     route.fulfill(body=json.dumps(data), content_type='application/json')
                 page.route('**/api/airport-transfers*', respond)
@@ -45,7 +45,7 @@ with sync_playwright() as p:
                 outputs = page.locator('[data-transfer-time]').all_text_contents()
                 captions = page.locator('[data-transfer-checked]')
                 if scenario == 'valid':
-                    assert outputs == ['≈ 20 min', '≈ 50 min']
+                    assert outputs == ['≈ 00:20', '≈ 01:20']
                     for line in page.locator('.airport-route-line').all():
                         link, time = line.locator('a').bounding_box(), line.locator('output').bounding_box()
                         assert abs(link['y']+link['height']/2-time['y']-time['height']/2)<2
@@ -89,20 +89,20 @@ with sync_playwright() as p:
         route.fulfill(body=json.dumps(data),content_type='application/json')
     page.route('**/api/airport-transfers*',retained_response)
     page.goto(origin+'/pt/localizacao/')
-    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('00:20')")
     original = page.locator('[data-transfer-checked]').all_text_contents()
     state['mode']='failure'
     with page.expect_response('**/api/airport-transfers*'):
         page.clock.fast_forward(31*60*1000)
-    assert page.locator('[data-transfer-time]').all_text_contents()==['≈ 20 min','≈ 50 min']
+    assert page.locator('[data-transfer-time]').all_text_contents()==['≈ 00:20','≈ 00:50']
     assert page.locator('[data-transfer-checked]').all_text_contents()==original
     page.reload()
-    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('00:20')")
     assert page.locator('[data-transfer-checked]').all_text_contents()==original
     state['mode']='partial'
     page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
-    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('22 min')")
-    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 50 min'
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('00:22')")
+    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 00:50'
     assert page.locator('[data-transfer-checked=gig]').text_content()==original[1]
     assert '09:31' in page.locator('[data-transfer-checked=sdu]').text_content()
     page.close()
@@ -123,14 +123,14 @@ with sync_playwright() as p:
     page.route('**/api/airport-transfers*',after_directions)
     page.route('https://www.google.com/maps/dir/**',lambda route:route.fulfill(body='<h1>Directions</h1>',content_type='text/html'))
     page.goto(origin+'/pt/localizacao/')
-    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('00:20')")
     page.locator('.airport-route').first.click()
     page.wait_for_url('https://www.google.com/maps/dir/**')
     page.go_back()
-    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('25 min')")
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('00:25')")
     assert any('refresh=1' in url for url in route_requests),route_requests
     assert '09:00' in page.locator('[data-transfer-checked=sdu]').text_content()
-    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 55 min'
+    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 00:55'
     count=len(route_requests)
     page.clock.fast_forward(60000)
     with page.expect_response('**/api/airport-transfers*'):
