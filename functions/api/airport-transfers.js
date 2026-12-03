@@ -34,7 +34,11 @@ export async function onRequestGet(context) {
         }),
         signal: AbortSignal.timeout(10000)
       });
-      if (!response.ok) return {id: airport.id, available: false};
+      if (!response.ok) {
+        const error = await response.json().catch(() => ({}));
+        const reason = error.error?.details?.find(detail => typeof detail.reason === 'string')?.reason;
+        return {id: airport.id, available: false, reason: /^[A-Z_]{1,80}$/.test(reason || '') ? reason : `provider_http_${response.status}`};
+      }
       const route = (await response.json()).routes?.[0];
       const seconds = Number(String(route?.duration || '').replace(/s$/, ''));
       if (!Number.isFinite(seconds) || seconds <= 0 || !Number.isFinite(route?.distanceMeters) || route.distanceMeters <= 0) {
@@ -42,7 +46,7 @@ export async function onRequestGet(context) {
       }
       return {id: airport.id, available: true, minutes: Math.ceil(seconds / 60), distanceMeters: route.distanceMeters};
     } catch {
-      return {id: airport.id, available: false};
+      return {id: airport.id, available: false, reason: 'provider_unavailable'};
     }
   }));
   const available = routes.some(route => route.available);
