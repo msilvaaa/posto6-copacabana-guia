@@ -15,7 +15,7 @@ html[data-theme="dark"] .activities-sun-column .cover-sun-times { color:#fff; }
 html[data-theme="dark"] .activities-topic-tabs { background:#222; border-color:#555; }
 html[data-theme="dark"] .activities-topic-tabs>a { color:#ddd; }
 html[data-theme="dark"] .activities-topic-tabs>a[aria-selected="true"] { background:#fff; color:#111; }
-@media(max-width:760px) { .activities-topic-tabs { font-size:13px; } }
+@media(max-width:640px) { .activities-topic-tabs { font-size:13px; } }
 
 .activities-agency-links { display:grid; grid-template-columns:repeat(2,minmax(0,max-content)); gap:0 12px; }
 
@@ -37,6 +37,6 @@ html[data-theme="dark"] .activities-topic-tabs>a[aria-selected="true"] { backgro
 }
 
 /* Keep the same raised restaurant delivery notice on desktop. */
-@media (min-width:1101px) {
+@media (min-width:641px) {
  .restaurant-delivery-notice { margin-top:36px!important; }
 }
