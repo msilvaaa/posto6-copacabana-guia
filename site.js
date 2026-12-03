@@ -7,15 +7,15 @@
   en:{external:'Opens in a new tab',unavailable:'Forecast currently unavailable',rain:'Chance of rain',updated:'Forecast data updated on',refresh:'Automatically checked every 3 hours. Also checked when opening the page. The time above changes when the forecast changes.',region:'Regional forecast for Copacabana, Rio de Janeiro.',stale:'This is the last available forecast; the data may be outdated.'},
   es:{external:'Abre en otra pestaña',unavailable:'Pronóstico no disponible por el momento',rain:'Probabilidad de lluvia',updated:'Datos del pronóstico actualizados el',refresh:'Consulta automática cada 3 horas. También se consulta al abrir la página. La hora anterior cambia cuando cambia el pronóstico.',region:'Pronóstico regional para Copacabana, Río de Janeiro.',stale:'Este es el último pronóstico disponible; los datos pueden estar desactualizados.'}
  }[lang] || {};
- // Keep external destinations in this browsing context so Back returns to the guide.
+ // Keep the guide open while external destinations open in another tab.
  function configureExternalLink(anchor) {
   const url = new URL(anchor.href, location.href);
   if (!/^https?:$/.test(url.protocol) || url.origin === location.origin) return;
   // Use the direct reservation destination on every device, skipping the short link.
   if (anchor.dataset.reservationUrl) anchor.href = anchor.dataset.reservationUrl;
-  anchor.target = '_self';
+  anchor.target = '_blank';
   anchor.rel = 'noopener noreferrer';
-  const label = {pt:'Abre nesta aba',en:'Opens in this tab',es:'Abre en esta pestaña'}[lang] || 'Opens in this tab';
+  const label = strings.external || 'Opens in a new tab';
   const originalTitle = anchor.dataset.externalOriginalTitle ?? anchor.title;
   anchor.dataset.externalOriginalTitle = originalTitle;
   const baseTitle = originalTitle.replace(/(?:\s*-\s*)?(?:Abre em outra aba|Opens in a new tab|Abre en otra pestaña|Abre nesta aba|Opens in this tab|Abre en esta pestaña)$/, '').trim();

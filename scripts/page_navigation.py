@@ -33,8 +33,9 @@ def with_toolbar_navigation(source, path=None):
             url = urlparse(link.attrs['href'])
             if url.hostname in ('www.airbnb.com','airbnb.com','www.airbnb.com.br','airbnb.com.br') and url.path.rstrip('/') == '/h/posto6copa':
                 link.attrs['href'] = 'https://www.airbnb.com.br/rooms/' + str(listing) + ('?' + url.query if url.query else '')
-            link.attrs['target'] = '_self'
-            for old, new in [('Abre em outra aba','Abre nesta aba'),('Opens in a new tab','Opens in this tab'),('Abre en otra pestaña','Abre en esta pestaña')]:
+            link.attrs['target'] = '_self' if url.hostname in ('posto6copacabana.com.br','www.posto6copacabana.com.br') else '_blank'
+            if link.attrs['target']=='_blank':link.attrs['rel']='noopener noreferrer'
+            for old, new in [('Abre nesta aba','Abre em outra aba'),('Opens in this tab','Opens in a new tab'),('Abre en esta pestaña','Abre en otra pestaña')]:
                 if 'title' in link.attrs:
                     link.attrs['title'] = link.attrs['title'].replace(old, new)
     result = re.sub(r'(?m)^[ \t]+$', '', doc.html())
