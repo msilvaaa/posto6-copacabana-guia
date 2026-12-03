@@ -71,7 +71,7 @@ a:focus-visible,button:focus-visible { outline: 3px solid #0078ff; outline-offse
  .weather-days { gap: 6px; }
  .weather-day { padding: 12px 4px; font-size: 12px; }
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .site-reading { padding-top: 56px; }
  .site-controls { top: -56px; }
  .guide-information .site-controls .site-toolbar { top: 8px; right: 12px; }
@@ -96,7 +96,7 @@ a:focus-visible,button:focus-visible { outline: 3px solid #0078ff; outline-offse
 .guide-description-navigation { width: 30.6%; margin-left: auto; padding: 8px; }
 .guide-detail .guide-description-navigation { width: 100%; }
 .section-panel .site-pagination { width: 100%; max-width: 100%; gap: 12px; margin-top: 24px; }
-@media(max-width:640px) { .guide-description-navigation { width: 100%; } }
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) { .guide-description-navigation { width: 100%; } }
 
 @media(min-width:701px) and (max-width:640px) { .home-page .home-cover-hero>.site-utilities { top: 108px; right: 6%; } }
 
@@ -107,7 +107,7 @@ a:focus-visible,button:focus-visible { outline: 3px solid #0078ff; outline-offse
 .section-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 24px; }
 .section-panel .section-actions .site-pagination { width: auto; max-width: none; margin: 0; gap: 12px; }
 .section-actions .site-contact-corner { width: auto; padding: 0; margin: 0; }
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .site-round { width: 58px; height: 58px; flex-shrink: 0; }
  .site-controls .site-toolbar { top: clamp(12px,1.7vh,20px); right: 0; width: 27.65%; min-width: 274px; height: 68px; justify-content: space-evenly; gap: 0; }
  .guide-information .site-controls .site-toolbar { right: 34%; }
@@ -119,14 +119,14 @@ a:focus-visible,button:focus-visible { outline: 3px solid #0078ff; outline-offse
  .guide-detail .guide-description-navigation { top: 92px; bottom: auto; right: 30px; width: auto; }
  .guide-detail .guide-page-content>.site-contact-corner { top: 154px; bottom: auto; right: 30px; }
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .site-toolbar { gap: 14px; }
  .guide-description-navigation { padding-right: 82px; min-height: 68px; display: flex; align-items: center; justify-content: center; }
 }
 
 .site-round.guide-home { border: 1px solid #ffffff2e; }
 .site-round:active { transform: translateY(-1px) scale(.985); }
-@media(min-width:641px) { .site-round svg { width: 26px; height: 26px; } }
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) { .site-round svg { width: 26px; height: 26px; } }
 
 .weather-dialog .dialog-bar { flex-wrap: nowrap; gap: 8px; }
 .weather-dialog .dialog-bar h2 { min-width: 0; }
@@ -156,7 +156,7 @@ body.site-page .site-contact-corner,body.home-page .site-contact-corner,.home-pa
  position: fixed; inset: auto 18px 18px auto; width: 56px; height: 56px; padding: 0; margin: 0; z-index: 100; background: transparent;
 }
 body.site-page .site-contact-corner .site-whatsapp,body.home-page .site-contact-corner .site-whatsapp { width: 56px; height: 56px; flex-basis: 56px; }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  body.content-page .site-controls .site-toolbar { width: 100%; right: 0; }
  body.site-page .site-toolbar .site-round { width: 52px; height: 52px; flex-basis: 52px; }
  body.site-page .site-contact-corner,body.home-page .site-contact-corner,.home-page .page-stage>.site-contact-corner { right: max(16px,env(safe-area-inset-right)); bottom: max(16px,env(safe-area-inset-bottom)); }
@@ -203,10 +203,10 @@ body.home-page .main-html-topbar {
  display:flex; align-items:flex-start; justify-content:center; gap:16px;
  width:30%; height:58px; z-index:90;
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  body.home-page .main-html-topbar { width:100%; }
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  body.native-guide .native-toolbar .site-toolbar,
  body.content-page .site-controls .site-toolbar { width:100%; }
  body.native-guide .native-toolbar { min-height:0; height:0; margin:0; }
@@ -222,14 +222,14 @@ body:is(.site-page,.home-page) .cover-pagination>.cover-next { position:static; 
 body:is(.site-page,.home-page) .cover-pagination>.cover-next:hover { transform:translateY(-3px); }
 body:is(.site-page,.home-page) .cover-pagination>.cover-next:active { transform:translateY(-1px) scale(.985); }
 body.home-page .cover-pagination { pointer-events:auto; }
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  body.home-page .home-cover-copy .cover-pagination { float:right; margin:2px 0 0 12px; }
 }
 @media print { body:is(.site-page,.home-page) .site-pagination { display:none; } }
 
 /* Cover and Amenities use the same responsive circle diameter. */
 :root { --guide-menu-button-size:clamp(66px,5vw,84px); }
-@media(max-width:640px) { :root { --guide-menu-button-size:clamp(60px,12vw,84px); } }
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) { :root { --guide-menu-button-size:clamp(60px,12vw,84px); } }
 
 /* Keep cached-forecast notices within the compact cover weather area. */
 :root body.home-page .home-cover-hero>.site-utilities .site-weather>span:last-child { min-width:0; max-width:100%; }
@@ -253,12 +253,12 @@ body.home-page .main-html-topbar { align-items:center; gap:6px; }
 }
 
 /* Approved WhatsApp position applies only to desktop, preserving mobile and iPad. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  :root body[data-whatsapp-title] .site-contact-corner { top:var(--whatsapp-title-top,90px); right:2cm; bottom:auto; animation:none; }
 }
 
 /* Keep the cover clock and its WhatsApp button below the flags on shorter desktops. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  body.home-page[data-whatsapp-title] .home-menu-rule { top:max(14.1%,126px); }
  body.home-page[data-whatsapp-title] .cover-html-button[data-row="1"] { top:max(23%,184px); }
  body.home-page[data-whatsapp-title] .cover-html-button[data-row="2"] { top:max(36%,280px); }

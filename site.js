@@ -166,7 +166,7 @@
 (() => {
  'use strict';
  if (location.pathname.startsWith('/preview-')) return;
- const desktop=matchMedia('(min-width:641px)');
+ const desktop=matchMedia('(min-width:1101px), (min-width:641px) and (orientation:landscape)');
  const sync=()=>{document.documentElement.setAttribute('data-guide-layout','');document.documentElement.toggleAttribute('data-desktop-frame',desktop.matches);document.documentElement.toggleAttribute('data-fluid-frame',!desktop.matches);};
  desktop.addEventListener('change',sync);
  window.addEventListener('resize',sync);
@@ -180,7 +180,7 @@
  const heading=document.querySelector('h1');
  const contact=document.querySelector('.site-contact-corner');
  if (!heading || !contact) return;
- const desktop=matchMedia('(min-width:641px)');
+ const desktop=matchMedia('(min-width:1101px), (min-width:641px) and (orientation:landscape)');
  const originalMaxWidth=heading.style.maxWidth;
  const container=heading.parentElement;
  const cover=document.body.classList.contains('home-page');

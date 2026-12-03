@@ -58,7 +58,7 @@ html, body { margin: 0; padding: 0; background: #f3f1ed; color: #111; font-famil
 .cover-next { position: absolute; right: calc(4.4% + 74px); bottom: 3.3%; }
 a:focus-visible { outline: 2px solid #0078ff; outline-offset: 5px; }
 /* Keep the approved desktop composition; let the same content flow on smaller screens. */
-@media (max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
   .page-stage { min-height: 0; aspect-ratio: auto; }
   .page-stage::after, .home-menu-rule { display: none; }
   .home-cover-hero { position: relative; padding: 156px 6% 30px; }
@@ -95,7 +95,7 @@ a:focus-visible { outline: 2px solid #0078ff; outline-offset: 5px; }
 .image-credits a { color: #555; text-underline-offset: 3px; }
 
 html[lang="en"] .home-cover-copy h1 { font-size: clamp(24px,3.5vw,56px); }
-@media(max-width:640px) { html[lang="en"] .home-cover-copy h1 { font-size: clamp(19px,4.8vw,44px); } }
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) { html[lang="en"] .home-cover-copy h1 { font-size: clamp(19px,4.8vw,44px); } }
 
 body.home-page { background: #f8f6f2; }
 .home-page .page-stage>.site-contact-corner { position: absolute; right: 16px; bottom: 16px; width: auto; margin: 0; padding: 0; z-index: 3; }
@@ -107,7 +107,7 @@ body.home-page { background: #f8f6f2; }
 .cover-button-art.art-door-lock img { position: absolute; width: 545.45%; height: 818.56%; max-width: none; left: -93.18%; top: -409.09%; }
 
 /* Use 70% photo and 30% menu on the cover only. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .page-stage::after { left: 70%; }
  .home-cover-photo { width: 70%; }
  .home-cover-brand,.home-cover-cta { left: 3.2%; }
@@ -133,15 +133,15 @@ body.home-page { background: #f8f6f2; }
 .cover-button-art.art-symbol img[src^="/assets/icons-3d/"] { object-fit:contain; padding:2px; }
 
 /* Bring the cover index slightly closer to the photograph, keeping the 70/30 split. */
-@media(min-width:641px) { .cover-menu { transform:none; } }
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) { .cover-menu { transform:none; } }
 
 /* Keep the text index beside the brand; align the appearance control to the title below. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .home-cover-heading-row { position:absolute; left:3.2%; top:2%; width:63.6%; display:grid; grid-template-columns:max-content minmax(0,1fr); column-gap:20px; align-items:start; }
  .home-cover-heading-row .home-cover-brand { position:relative; left:auto; top:auto; margin:0; }
  .home-cover-heading-row .home-cover-nav { position:relative; left:auto; top:54px; width:auto; justify-content:flex-start; gap:24px; }
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .home-cover-hero { padding-top:86px; }
  .home-cover-heading-row { position:relative; display:flex; flex-direction:column; gap:16px; width:100%; margin-bottom:20px; }
  .home-cover-heading-row .home-cover-brand { position:relative; margin:0; }
@@ -149,19 +149,19 @@ body.home-page { background: #f8f6f2; }
 }
 
 /* Align the last text-index entry with the title's final letter. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .home-cover-heading-row .home-cover-nav { width:var(--cover-index-width,auto); justify-content:space-between; gap:8px; }
 }
 .home-cover-hero>.theme-toggle { position:absolute; top:var(--cover-theme-top,120px); right:var(--cover-theme-right,calc(30% + 2cm)); pointer-events:auto; z-index:10; }
 .cover-place-name { white-space:nowrap; }
 html[data-theme="dark"] .home-cover-hero>.theme-toggle { background:#242424; border-color:#666; }
 html[data-theme="dark"] .home-cover-hero>.theme-toggle:hover { background:#333; }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .home-cover-hero>.theme-toggle { right:var(--cover-theme-right,2cm); }
  .home-cover-copy h1 { max-width:calc(100% - 110px); white-space:normal; }
 }
 
-@media(min-width:641px) { .home-cover-heading-row .home-cover-nav a { font-size:var(--cover-index-font-size,14px); } }
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) { .home-cover-heading-row .home-cover-nav a { font-size:var(--cover-index-font-size,14px); } }
 
 /* Compact local sunrise/sunset times; keep the approved cover composition. */
 .cover-sun-times { display:flex; flex-wrap:wrap; gap:6px 18px; width:fit-content; max-width:100%; margin-top:10px; padding:5px 8px; border-radius:6px; background:transparent; color:#000; font:400 12px/1.4 Arial,Helvetica,sans-serif; }
@@ -176,13 +176,13 @@ html[data-theme="dark"] .home-cover-hero>.theme-toggle:hover { background:#333; 
 /* Keep the sun times immediately below the cover forecast. */
 .home-page .home-cover-hero>.site-utilities { flex-direction:column; align-items:flex-end; gap:0; }
 .home-cover-hero>.site-utilities .cover-sun-times { margin-top:0; padding-top:2px; padding-bottom:0; gap:8px; }
-@media(max-width:640px) { .home-page .page-stage .home-cover-hero>.site-utilities { top:80px; } }
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) { .home-page .page-stage .home-cover-hero>.site-utilities { top:80px; } }
 
 /* Align solar times with the Emergency entry while leaving the forecast in place. */
 .home-cover-hero>.site-utilities .cover-sun-times { position:relative; top:var(--cover-sun-shift,0px); }
 
 /* Keep the cover menu comfortably spaced in a more compact group. */
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .cover-html-button[data-column="1"] { left:76.3%; }
  .cover-html-button[data-column="2"] { left:85%; }
  .cover-html-button[data-column="3"] { left:93.7%; }
@@ -199,8 +199,8 @@ html[data-theme="dark"] .home-cover-hero>.theme-toggle:hover { background:#333; 
 .cover-local-clock { position:absolute; bottom:8px; left:0; display:flex; align-items:center; justify-content:center; gap:7px; width:100%; color:#111; white-space:nowrap; }
 .cover-local-clock time { font-weight:700; font-variant-numeric:tabular-nums; }
 html[data-theme="dark"] .cover-local-clock { color:#fff; }
-@media(min-width:641px) { .home-menu-rule { top:max(14.1%,108px); } }
-@media(max-width:640px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) { .home-menu-rule { top:max(14.1%,108px); } }
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .cover-html-button::after,.cover-local-clock { font-size:clamp(9px,2.4vw,12px); }
  body.home-page .home-menu-rule { display:block; position:fixed; top:70px; left:0; width:100%; height:0; background:transparent; z-index:90; }
  .cover-local-clock { position:static; width:max-content; margin:0 auto; }
@@ -208,46 +208,46 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 
 /* Keep sunrise/sunset directly below the forecast, above the cover index. */
 .home-page .home-cover-hero>.site-utilities .site-weather { padding-top:0; padding-bottom:0; }
-@media(min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  .home-page .page-stage .home-cover-hero>.site-utilities { top:0; }
  .home-cover-hero>.site-utilities .cover-sun-times { padding-top:0; }
 }
 
 /* Keep the phone cover photo vivid; retain the lower shade behind white text. */
-@media (max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .home-cover-photo { background-image:linear-gradient(90deg,#ffffff26,transparent 65%),linear-gradient(0deg,#0009,transparent 60%),url('/assets/copacabana-drummond-mobile.webp'); }
 }
 
 /* Regular labels on phone home buttons; keep the existing desktop typography. */
-@media (max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  .cover-html-button::after,.home-cover-cta { font-weight:400; }
 }
 
 /* Slightly smaller phone menu labels; preserve icons, spacing and other text. */
-@media (max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
 }
 
 /* Match the slightly smaller home menu captions on desktop. */
-@media (min-width:641px) {
+@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  html[data-desktop-frame] body.home-page a.cover-html-button::after { font-size:13px!important; }
 }
 
 /* Phone-only cover: remove index controls and raise the headline to the shoulders. */
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page .home-cover-heading-row .home-cover-nav { visibility:hidden; pointer-events:none; }
  html[data-fluid-frame] body.home-page .home-cover-copy { transform:translateY(-90px); }
 }
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page .main-html-topbar { top:env(safe-area-inset-top,0px)!important; }
  html[data-fluid-frame] body.home-page .home-menu-rule { top:54px!important; }
  html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:54px!important; }
 }
 
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page .home-cover-logo-text small { visibility:hidden; }
 }
 
-@media(max-width:640px) {
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page .home-cover-subtitle { visibility:hidden; }
 }
