@@ -1,5 +1,9 @@
 """Place C3 previous/next links at the two ends of the Home/language toolbar."""
 import re
+from urllib.parse import urlparse
+from pathlib import Path
+import json
+from activities_topics import parse
 from content_layout import with_centered_content
 
 
@@ -22,6 +26,18 @@ def with_toolbar_navigation(source, path=None):
     controls = (previous[0] if previous else placeholder) + source[toolbar.end():end] + (following[0] if following else placeholder)
     source = source[:toolbar.end()] + controls + source[end:]
     result = with_centered_content(re.sub(r'(?m)^[ \t]+$', '', source))
+    doc = parse(result)
+    listing = json.loads((Path(__file__).resolve().parents[1] / 'data/airbnb-rating.json').read_text())['listing_id']
+    for link in doc.all(lambda n:n.tag == 'a'):
+        if urlparse(link.attrs.get('href', '')).scheme in ('http', 'https'):
+            url = urlparse(link.attrs['href'])
+            if url.hostname in ('www.airbnb.com','airbnb.com','www.airbnb.com.br','airbnb.com.br') and url.path.rstrip('/') == '/h/posto6copa':
+                link.attrs['href'] = 'https://www.airbnb.com.br/rooms/' + str(listing) + ('?' + url.query if url.query else '')
+            link.attrs['target'] = '_self'
+            for old, new in [('Abre em outra aba','Abre nesta aba'),('Opens in a new tab','Opens in this tab'),('Abre en otra pestaña','Abre en esta pestaña')]:
+                if 'title' in link.attrs:
+                    link.attrs['title'] = link.attrs['title'].replace(old, new)
+    result = re.sub(r'(?m)^[ \t]+$', '', doc.html())
     if path is not None:
         from social_preview import with_social_preview
         result = with_social_preview(result, path)

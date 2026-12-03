@@ -42,7 +42,7 @@ def build_detail(page,photos):
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
 <link rel="stylesheet" href="/site-shell.css?v=20261201-links-14px"/><link rel="stylesheet" href="/native-guide.css?v=20261126-desktop-reference"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261202-consistent-headings"/>
-<script src="/site.js?v=20261203-direct-reservation-history" defer></script><link rel="stylesheet" href="/theme.css?v=20261119-dashboard-toggle"/>
+<script src="/site.js?v=20261203-sitewide-external-back" defer></script><link rel="stylesheet" href="/theme.css?v=20261119-dashboard-toggle"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261201-c4-static-plane"/>
