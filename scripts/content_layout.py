@@ -136,7 +136,7 @@ def with_centered_content(source):
             content.add(child)
         panel.add(content)
     head = doc.all(lambda node: node.tag == 'head')[0]
-    version = '20261201-cafe-single-line'
+    version = '20261203-tablet-portrait-flow'
     head.add(Node('link', {'rel': 'stylesheet', 'href': '/reading-layout.css?v=' + version}))
     if doc.all(lambda node: node.has('venue-name')):
         labels_version = '20261130-breakfast-columns' if 'uniform-venue-labels' in source else '20261127-walking-symbols'
