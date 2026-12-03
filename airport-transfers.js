@@ -47,8 +47,8 @@
       pending = false;
     }
   }
-  refresh(true);
-  window.addEventListener('pageshow', event => {if (event.persisted) refresh(true);});
+  refresh();
+  window.addEventListener('pageshow', event => {if (event.persisted) refresh();});
   setInterval(() => { if (!document.hidden) refresh(); }, 30 * 60 * 1000);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && expiresAt <= Date.now()) refresh();
