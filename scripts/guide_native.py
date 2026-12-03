@@ -456,7 +456,7 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-portrait-flow"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-portrait-flow"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
-  <script src="/site.js?v=20261203-tablet-portrait-flow" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=20261203-external-new-tabs" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
