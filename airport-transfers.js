@@ -15,14 +15,13 @@
   refreshButton.type='button';refreshButton.className='airport-refresh';
   refreshButton.textContent={pt:'Tempo percurso',en:'Travel time',es:'Tiempo de viaje'}[lang] || 'Travel time';
   note.after(refreshButton);
-  refreshButton.addEventListener('click',refresh);
-  const storageKey = 'posto6-airport-estimates-v1';
+  refreshButton.addEventListener('click',()=>refresh(true));
   const estimates = new Map();
   let pending = false;
   function valid(route) {
     return ['sdu','gig'].includes(route?.id) && Number.isFinite(route.minutes) && route.minutes>0 &&
       Number.isFinite(route.distanceMeters) && route.distanceMeters>0 &&
-      Number.isFinite(Date.parse(route.updatedAt)) && Date.parse(route.updatedAt)<=Date.now()+60000;
+      Number.isFinite(Date.parse(route.updatedAt));
   }
   function render(failed = false) {
     for (const output of container.querySelectorAll('[data-transfer-time]')) {
@@ -41,38 +40,40 @@
     note.textContent = '';
     note.hidden = true;
   }
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey));
-    for (const route of saved?.routes || []) if (valid(route)) estimates.set(route.id,route);
-  } catch { /* Storage can be unavailable in private browsing. */ }
   render();
-  async function refresh() {
+  async function refresh(manual=false) {
     if (pending) return;
     pending = true;
     refreshButton.disabled=true;
     try {
-      const response = await fetch('/api/airport-transfers?refresh=1&requestedAt='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+      const response = await fetch('/api/airport-transfers'+(manual?'?refresh=1&requestedAt='+Date.now():''),{cache:'no-store',signal:AbortSignal.timeout(15000)});
       if (!response.ok) throw new Error('Unavailable');
       const data = await response.json();
-      const expiry = Date.parse(data.expiresAt);
-      if (!data.available || !Number.isFinite(expiry) || expiry<=Date.now()) throw new Error('Unavailable');
+      if (!data.available) {
+        if (!manual && Array.isArray(data.routes) && !data.routes.length) {render();return;}
+        throw new Error('Unavailable');
+      }
       let updated = 0;
       for (const route of data.routes || []) {
-        const candidate = {...route,updatedAt:data.updatedAt};
+        const candidate = {...route,updatedAt:route.updatedAt || data.updatedAt};
         if (!route.available || !valid(candidate)) continue;
         const previous = estimates.get(route.id);
         if (!previous || Date.parse(candidate.updatedAt)>=Date.parse(previous.updatedAt)) estimates.set(route.id,candidate);
         updated++;
       }
       if (!updated) throw new Error('Unavailable');
-      try {localStorage.setItem(storageKey,JSON.stringify({routes:[...estimates.values()]}));} catch { /* Keep in-memory values when storage is unavailable. */ }
       render(updated<2);
     } catch {
       // Retain the real last result and its original consultation timestamp.
-      render(true);
+      render(manual);
     } finally {
       pending=false;
       refreshButton.disabled=false;
     }
   }
+  // Read the shared record without querying Google. Only the button refreshes it.
+  refresh();
+  setInterval(()=>{if(!document.hidden)refresh();},15000);
+  window.addEventListener('pageshow',event=>{if(event.persisted)refresh();});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
 })();

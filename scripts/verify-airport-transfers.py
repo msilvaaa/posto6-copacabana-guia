@@ -1,4 +1,4 @@
-"""Only an explicit button click may request an airport travel estimate."""
+"""Two isolated browser contexts must share one server consultation."""
 import functools,json,threading
 from datetime import datetime,timedelta,timezone
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
@@ -8,50 +8,50 @@ ROOT=Path(__file__).resolve().parents[1]
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
 server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(ROOT)))
-threading.Thread(target=server.serve_forever,daemon=True).start()
-origin=f'http://127.0.0.1:{server.server_port}'
+threading.Thread(target=server.serve_forever,daemon=True).start();origin=f'http://127.0.0.1:{server.server_port}'
 instant=datetime(2026,12,3,12,tzinfo=timezone.utc)
-checks=0
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
- for width in (390,1440):
-  for lang,path in [('pt','localizacao'),('en','location'),('es','ubicacion')]:
+ for lang,path in [('pt','localizacao'),('en','location'),('es','ubicacion')]:
+  state={'record':{'available':False,'routes':[]},'provider_calls':0,'failed':False}
+  def respond(r):
+   if 'refresh=1' in r.request.url:
+    if state['failed']:r.fulfill(status=503,body='Unavailable');return
+    state['provider_calls']+=1;n=state['provider_calls'];stamp=(instant+timedelta(minutes=n-1)).isoformat()
+    state['record']={'available':True,'updatedAt':stamp,'routes':[{'id':id,'available':True,'minutes':mins,'distanceMeters':9000,'updatedAt':stamp} for id,mins in [('sdu',25 if n==1 else 30),('gig',67 if n==1 else 70)]]}
+   r.fulfill(body=json.dumps(state['record']),content_type='application/json')
+  pages=[]
+  for width in [390,1440]:
    page=browser.new_page(viewport={'width':width,'height':900})
    page.clock.install(time=instant);page.clock.pause_at(instant)
    page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
-   requests=[];state={'failed':False}
-   def respond(r):
-    requests.append(r.request.url)
-    if state['failed']:r.fulfill(status=503,body='Unavailable');return
-    now=instant+timedelta(minutes=31)
-    data={'available':True,'updatedAt':now.isoformat(),'expiresAt':(now+timedelta(minutes=30)).isoformat(),
-          'routes':[{'id':id,'available':True,'minutes':minutes,'distanceMeters':9000} for id,minutes in [('sdu',25),('gig',67)]]}
-    r.fulfill(body=json.dumps(data),content_type='application/json')
    page.route('**/api/airport-transfers*',respond)
-   page.route('https://www.google.com/maps/dir/**',lambda r:r.fulfill(body='<h1>Directions</h1>',content_type='text/html'))
    page.goto(f'{origin}/{lang}/{path}/');page.locator('.airport-refresh').wait_for()
-   page.evaluate("sessionStorage.setItem('posto6-airport-route-return','1');dispatchEvent(new Event('focus'));document.dispatchEvent(new Event('visibilitychange'))")
-   page.clock.fast_forward(31*60*1000)
-   assert requests==[],requests
-   page.locator('.airport-refresh').click()
-   page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent==='≈ 00:25'")
-   assert len(requests)==1 and 'refresh=1' in requests[0],requests
-   assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 01:07'
-   saved=page.locator('[data-transfer-checked]').all_text_contents()
-   assert all('09:31' in x for x in saved)
-   page.reload();page.locator('.airport-refresh').wait_for()
-   assert len(requests)==1,requests
-   assert page.locator('[data-transfer-checked]').all_text_contents()==saved
-   page.locator('.airport-route').first.click();page.wait_for_url('https://www.google.com/maps/dir/**');page.go_back()
-   page.locator('.airport-refresh').wait_for()
-   assert len(requests)==1,requests
-   assert page.locator('[data-transfer-checked]').all_text_contents()==saved
-   state['failed']=True
-   with page.expect_response('**/api/airport-transfers*'):page.locator('.airport-refresh').click()
-   page.wait_for_function("document.querySelector('.airport-refresh').disabled===false")
-   assert len(requests)==2 and page.locator('[data-transfer-checked]').all_text_contents()==saved
-   assert page.locator('[data-transfer-time=sdu]').text_content()=='≈ 00:25'
-   page.close();checks+=1
+   pages.append(page)
+  phone,desktop=pages
+  assert state['provider_calls']==0
+  phone.locator('.airport-refresh').click()
+  phone.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent==='≈ 00:25'")
+  desktop.clock.fast_forward(15000)
+  desktop.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent==='≈ 00:25'")
+  assert state['provider_calls']==1
+  assert phone.locator('[data-transfer-checked]').all_text_contents()==desktop.locator('[data-transfer-checked]').all_text_contents()
+  desktop.locator('.airport-refresh').click()
+  desktop.wait_for_function("document.querySelector('[data-transfer-time=gig]').textContent==='≈ 01:10'")
+  phone.clock.fast_forward(15000)
+  phone.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent==='≈ 00:30'")
+  dates=phone.locator('[data-transfer-checked]').all_text_contents()
+  assert all('09:01' in date for date in dates)
+  assert dates==desktop.locator('[data-transfer-checked]').all_text_contents()
+  assert state['provider_calls']==2
+  phone.reload();phone.locator('.airport-refresh').wait_for()
+  phone.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent==='≈ 00:30'")
+  assert state['provider_calls']==2
+  state['failed']=True
+  with desktop.expect_response('**/api/airport-transfers*'):desktop.locator('.airport-refresh').click()
+  desktop.wait_for_function("document.querySelector('.airport-refresh').disabled===false")
+  assert desktop.locator('[data-transfer-checked]').all_text_contents()==dates
+  for page in pages:page.close()
+  print(lang,'independent phone/desktop synchronized; reads never consult Google; failed update retains shared result.')
  browser.close()
 server.shutdown()
-print(f'{checks} manual-only browser flows passed: zero queries on entry/reload/return/focus/elapsed time; one per click; persistence and failure handling preserved.')
