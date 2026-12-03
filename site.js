@@ -14,9 +14,11 @@
   if (!/^https?:$/.test(url.protocol) || url.origin === location.origin) return;
   const mobile = matchMedia('(max-width:640px)').matches || /iPhone|iPod|Android.+Mobile/i.test(navigator.userAgent);
   const contact = anchor.classList.contains('site-whatsapp') || /^(?:wa\.me|(?:api|web)\.whatsapp\.com|www\.whatsapp\.com)$/.test(url.hostname);
-  // Keep the guide open when Airbnb hands reservations to its app/browser.
-  const reservation = anchor.classList.contains('home-cover-cta');
-  const sameTab = mobile && !contact && !reservation;
+  // Skip Airbnb's short-link redirect on phones and retain the guide in history.
+  if (mobile && anchor.classList.contains('home-cover-cta') && anchor.dataset.reservationUrl) {
+   anchor.href = anchor.dataset.reservationUrl;
+  }
+  const sameTab = mobile && !contact;
   anchor.target = sameTab ? '_self' : '_blank';
   anchor.rel = 'noopener noreferrer';
   const label = sameTab ? {pt:'Abre nesta aba',en:'Opens in this tab',es:'Abre en esta pestaña'}[lang] || 'Opens in this tab' : strings.external;
