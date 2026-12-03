@@ -37,7 +37,7 @@
       hero.style.setProperty('--cover-theme-top', `${word.y + word.height / 2 - area.y - button.height / 2}px`);
       hero.style.setProperty('--cover-theme-right', `${area.right - safeCenter - button.width / 2}px`);
     }
-    if (window.matchMedia('(min-width:1101px)').matches) {
+    if (window.matchMedia('(min-width:641px)').matches) {
       const start = box(index).left;
       const available = Math.max(0, image.right - start - 20);
       hero.style.setProperty('--cover-index-font-size', '14px');

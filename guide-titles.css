@@ -1,7 +1,6 @@
 /* One shared lettering height; scale every title together to fit the longest original word. */
 :root { --guide-title-height:min(34px,calc((45vw - 83px) / 10.4)); }
-@media(min-width:761px) and (max-width:1100px) { :root { --guide-title-height:min(34px,calc((45vw - 72px) / 10.4)); } }
-@media(max-width:760px) { :root { --guide-title-height:min(34px,calc((90vw - 82px) / 10.4)); } }
+@media(max-width:640px) { :root { --guide-title-height:min(34px,calc((90vw - 82px) / 10.4)); } }
 /* One compact frame and consistent visible lettering height, based on Welcome / Check-in. */
 .native-title.original-heading,
 .section-title.original-title,

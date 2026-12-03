@@ -2,7 +2,7 @@
  'use strict';
  if (location.pathname.startsWith('/preview-')) return;
  const root=document.documentElement;
- const desktop=matchMedia('(min-width:1101px)');
+ const desktop=matchMedia('(min-width:641px)');
  function fit() {
   root.setAttribute('data-guide-layout','');
   root.toggleAttribute('data-desktop-frame',desktop.matches);

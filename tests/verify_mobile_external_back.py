@@ -18,9 +18,9 @@ def main():
     origin = f'http://127.0.0.1:{server.server_port}'
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
-        for width in (390, 1440):
+        for width in (390, 768, 1024, 1440):
             for lang in ('pt', 'es', 'en'):
-                context = browser.new_context(viewport={'width':width, 'height':900}, is_mobile=width==390, reduced_motion='reduce')
+                context = browser.new_context(viewport={'width':width, 'height':900}, is_mobile=width<=1024, reduced_motion='reduce')
                 context.route('**/*', lambda route: route.continue_() if route.request.url.startswith(origin) else route.fulfill(status=200, content_type='text/html', body='<h1>External destination</h1>'))
                 page = context.new_page()
                 guide = f'{origin}/{lang}/?source=sharing#guide'
