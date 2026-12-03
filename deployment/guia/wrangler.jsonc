@@ -5,8 +5,33 @@
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
-    {"pattern": "posto6copacabana.com.br/*", "zone_name": "posto6copacabana.com.br"},
-    {"pattern": "*.posto6copacabana.com.br/*", "zone_name": "posto6copacabana.com.br"},
-    {"pattern": "posto6copacabana.com.br/guia*", "zone_name": "posto6copacabana.com.br"}
+    {
+      "pattern": "posto6copacabana.com.br/*",
+      "zone_name": "posto6copacabana.com.br"
+    },
+    {
+      "pattern": "*.posto6copacabana.com.br/*",
+      "zone_name": "posto6copacabana.com.br"
+    },
+    {
+      "pattern": "posto6copacabana.com.br/guia*",
+      "zone_name": "posto6copacabana.com.br"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "AIRPORT_CONSULTATION_STORE",
+        "class_name": "AirportConsultationStore"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "airport-shared-v1",
+      "new_sqlite_classes": [
+        "AirportConsultationStore"
+      ]
+    }
   ]
 }

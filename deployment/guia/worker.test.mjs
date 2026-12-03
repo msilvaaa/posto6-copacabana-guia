@@ -59,3 +59,20 @@ test('retired temporary paths and Worker addresses never reach the origin', asyn
     }
   }
 });
+
+import {AirportConsultationStore,sharedAirportConsultation} from './worker.mjs';
+test('independent devices read the same persistent consultation; reads never call Google',async()=>{
+ const saved=new Map();const storage={get:async key=>saved.get(key),put:async(key,value)=>saved.set(key,value),transaction:async fn=>fn(storage)};
+ const object=new AirportConsultationStore({storage});
+ const env={AIRPORT_CONSULTATION_STORE:{idFromName:x=>x,get:()=>({fetch:(url,init)=>object.fetch(new Request(url,init))})}};
+ let calls=0;
+ const provider=async()=>{calls++;return Response.json({available:true,updatedAt:'2026-12-03T13:00:00Z',routes:[{id:'sdu',available:true,minutes:25,distanceMeters:9000},{id:'gig',available:true,minutes:67,distanceMeters:23000}]});};
+ const read=()=>sharedAirportConsultation(new Request(CANONICAL+'/api/airport-transfers'),env,provider);
+ assert.equal((await (await read()).json()).available,false);assert.equal(calls,0);
+ const updated=await (await sharedAirportConsultation(new Request(CANONICAL+'/api/airport-transfers?refresh=1'),env,provider)).json();
+ assert.equal(calls,1);
+ assert.deepEqual(await (await read()).json(),updated);assert.deepEqual(await (await read()).json(),updated);assert.equal(calls,1);
+ const restarted=new AirportConsultationStore({storage});assert.deepEqual(await (await restarted.fetch(new Request('https://store/latest'))).json(),updated);
+ await object.fetch(new Request('https://store/latest',{method:'POST',body:JSON.stringify({updatedAt:'2026-12-03T12:00:00Z',routes:[{id:'sdu',available:true,minutes:99,distanceMeters:9000}]})}));
+ assert.deepEqual(await (await read()).json(),updated);
+});

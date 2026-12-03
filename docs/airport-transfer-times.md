@@ -1,12 +1,12 @@
-# Tempos dos aeroportos até o prédio
+# Consulta compartilhada dos aeroportos
 
-Destino: Rua Raul Pompéia, 131, Copacabana, Rio de Janeiro. Origens: Santos Dumont (SDU) e Galeão (GIG, Terminal 2). Estimativas de carro com trânsito, exibidas em HH:MM.
+O Worker posto6-guia-router armazena a última consulta em um Durable Object SQLite, vinculado como AIRPORT_CONSULTATION_STORE. Um único objeto de nome airport-consultation atende todos os aparelhos e idiomas, com armazenamento persistente e leitura consistente. Cada aeroporto mantém a data real da sua consulta.
 
-Somente o botão “Tempo percurso” dispara a consulta. Entrar, recarregar, retornar do Maps, focar a aba e o tempo decorrido não geram requisições. Cada clique solicita uma atualização das duas rotas pela Google Routes API, sem reaproveitar uma estimativa anterior como nova consulta.
+Somente o botão Tempo percurso aciona a Routes API. Abrir, recarregar ou retornar à página apenas lê o registro compartilhado; a tela sincroniza a cada 15 segundos enquanto estiver visível. Essas leituras não consultam o Google. Não há armazenamento de estimativas em localStorage. Uma nova visita em outro aparelho recebe o mesmo resultado central, mesmo após 30 minutos.
 
-A última consulta válida de cada aeroporto é mantida no navegador, com a data e a hora originais no fuso de Brasília, inclusive após reabrir a página no mesmo navegador. Só uma resposta válida atualiza seu tempo e carimbo. Falhas preservam o resultado anterior. Em um navegador sem histórico, os valores aparecem após a primeira consulta pelo botão.
+O botão consulta o servidor Pages, que mantém a chave privada do Google. O Worker salva apenas os resultados válidos; uma falha parcial preserva a consulta anterior da rota que falhou, e respostas antigas não sobrescrevem resultados mais novos. As datas aparecem no fuso de Brasília, e as durações em HH:MM.
 
-A credencial GOOGLE_MAPS_ROUTES_API_KEY fica no servidor, como segredo da produção do Cloudflare Pages. Nenhuma localização ou credencial do visitante é enviada. Os links externos continuam funcionando independentemente da consulta da API. O resultado da API pode diferir da rota selecionada no aplicativo Maps.
+A configuração do Durable Object e a migração estão em deployment/guia/wrangler.jsonc. Alterações no Worker exigem implantação separada; o frontend continua sendo publicado pelo Pages/GitHub.
 
 ## Passo a passo de ativação
 

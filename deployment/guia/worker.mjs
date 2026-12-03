@@ -83,5 +83,47 @@ export async function handle(request, fetcher = fetch, options = {}) {
   return response;
 }
 export default {fetch(request, env, ctx) {
+  const url = new URL(request.url);
+  if (url.origin === CANONICAL && url.pathname === '/api/airport-transfers') return sharedAirportConsultation(request,env);
   return handle(request, fetch, {cache:typeof caches !== 'undefined' ? caches.default : null, waitUntil:ctx ? promise=>ctx.waitUntil(promise) : null});
 }};
+
+const airportJson = (data,status=200) => Response.json(data,{status,headers:{'cache-control':'no-store'}});
+export class AirportConsultationStore {
+ constructor(state) {this.storage=state.storage;}
+ async fetch(request) {
+  if (request.method==='POST') {
+   const incoming=await request.json();
+   await this.storage.transaction(async storage=>{
+    const previous=await storage.get('latest') || {routes:[]};
+    const routes=new Map(previous.routes.map(route=>[route.id,route]));
+    for(const route of incoming.routes || []) {
+     const stamp=route.updatedAt || incoming.updatedAt;
+     if(!['sdu','gig'].includes(route.id) || !route.available || !Number.isFinite(route.minutes) || route.minutes<=0 || !Number.isFinite(route.distanceMeters) || route.distanceMeters<=0 || !Number.isFinite(Date.parse(stamp))) continue;
+     const saved=routes.get(route.id);
+     if(!saved || Date.parse(stamp)>=Date.parse(saved.updatedAt)) routes.set(route.id,{id:route.id,available:true,minutes:route.minutes,distanceMeters:route.distanceMeters,updatedAt:stamp});
+    }
+    if(routes.size) {
+     const all=[...routes.values()];
+     await storage.put('latest',{available:true,routes:all,updatedAt:all.map(route=>route.updatedAt).sort().at(-1)});
+    }
+   });
+  }
+  const record=await this.storage.get('latest') || {available:false,routes:[]};
+  if(record.available) record.expiresAt=new Date(Date.parse(record.updatedAt)+30*60*1000).toISOString();
+  return airportJson(record);
+ }
+}
+export async function sharedAirportConsultation(request,env,fetcher=fetch) {
+ if(request.method!=='GET') return airportJson({available:false,reason:'method_not_allowed'},405);
+ if(!env.AIRPORT_CONSULTATION_STORE) return airportJson({available:false,reason:'shared_store_unavailable'},503);
+ const store=env.AIRPORT_CONSULTATION_STORE.get(env.AIRPORT_CONSULTATION_STORE.idFromName('airport-consultation'));
+ try {
+  if(new URL(request.url).searchParams.get('refresh')!=='1') return await store.fetch('https://airport-store/latest');
+  const upstream=await fetcher(new Request(UPSTREAM+'/api/airport-transfers?refresh=1',{headers:{accept:'application/json'},cache:'no-store'}));
+  if(!upstream.ok) return airportJson({available:false,reason:'provider_unavailable'},502);
+  const data=await upstream.json();
+  if(!data.available) return airportJson(data);
+  return await store.fetch('https://airport-store/latest',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
+ } catch {return airportJson({available:false,reason:'shared_store_unavailable'},503);}
+}
