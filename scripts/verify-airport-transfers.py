@@ -107,6 +107,32 @@ with sync_playwright() as p:
     assert '09:31' in page.locator('[data-transfer-checked=sdu]').text_content()
     page.close()
     print('Persistence, failed refresh, partial update and original timestamps passed.')
+    page = browser.new_page(viewport={'width':390,'height':900})
+    page.clock.install(time=instant)
+    page.clock.pause_at(instant)
+    page.route('**/*', lambda route: route.continue_() if route.request.url.startswith(origin) else route.abort())
+    route_requests = []
+    def after_directions(route):
+        route_requests.append(route.request.url)
+        fresh = 'refresh=1' in route.request.url
+        updated = instant if fresh else instant-timedelta(minutes=10)
+        data = {'available':True,'updatedAt':updated.isoformat(),'expiresAt':(instant+timedelta(minutes=30)).isoformat(),
+                'routes':[{'id':'sdu','available':True,'minutes':25 if fresh else 20,'distanceMeters':8300},
+                          {'id':'gig','available':True,'minutes':55 if fresh else 50,'distanceMeters':20000}]}
+        route.fulfill(body=json.dumps(data),content_type='application/json')
+    page.route('**/api/airport-transfers*',after_directions)
+    page.route('https://www.google.com/maps/dir/**',lambda route:route.fulfill(body='<h1>Directions</h1>',content_type='text/html'))
+    page.goto(origin+'/pt/localizacao/')
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('20 min')")
+    page.locator('.airport-route').first.click()
+    page.wait_for_url('https://www.google.com/maps/dir/**')
+    page.go_back()
+    page.wait_for_function("document.querySelector('[data-transfer-time=sdu]').textContent.includes('25 min')")
+    assert any('refresh=1' in url for url in route_requests),route_requests
+    assert '09:00' in page.locator('[data-transfer-checked=sdu]').text_content()
+    assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 55 min'
+    page.close()
+    print('Returning from Google Maps bypasses fresh cache and updates time/date.')
     browser.close()
 server.shutdown()
 print(f'{checks} browser scenarios passed: adjacent route times, 9px dated captions, dated real estimates, 30-minute refresh.')

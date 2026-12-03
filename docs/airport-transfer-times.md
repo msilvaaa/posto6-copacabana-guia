@@ -20,3 +20,5 @@ A tela mostra os minutos ao lado de “Ver trajeto até o prédio”, com uma le
 6. Salve e faça uma nova publicação para aplicar o segredo. O endpoint passa a consultar os tempos automaticamente, sem alterar as páginas ou expor a chave.
 
 Não envie a chave em conversas nem a inclua no código.
+
+Ao abrir “Ver trajeto” e retornar ao guia, o navegador solicita uma nova consulta de trânsito, mesmo dentro dos 30 minutos. O resultado é obtido pela Routes API e pode diferir da rota escolhida no aplicativo Google Maps; o site não lê dados da navegação externa. As aberturas comuns continuam aproveitando o cache.
