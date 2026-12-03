@@ -644,6 +644,16 @@
       ],
       "walking_m": 190,
       "status": "walking"
+    },
+    "https://maps.app.goo.gl/JsyH4pF57Z2rbwr57": {
+      "label": "Padero",
+      "status": "walking",
+      "coordinates": [
+        -43.1908699,
+        -22.9844383
+      ],
+      "straight_line_m": 111,
+      "walking_m": 236
     }
   }
 }
