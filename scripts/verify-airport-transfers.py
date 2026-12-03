@@ -131,6 +131,13 @@ with sync_playwright() as p:
     assert any('refresh=1' in url for url in route_requests),route_requests
     assert '09:00' in page.locator('[data-transfer-checked=sdu]').text_content()
     assert page.locator('[data-transfer-time=gig]').text_content()=='≈ 55 min'
+    count=len(route_requests)
+    page.clock.fast_forward(60000)
+    with page.expect_response('**/api/airport-transfers*'):
+        page.locator('.airport-refresh').click()
+    assert len(route_requests)==count+1,route_requests
+    assert 'refresh=1' in route_requests[-1] and 'requestedAt=' in route_requests[-1]
+    assert route_requests[-1]!=route_requests[-2]
     page.close()
     print('Returning from Google Maps bypasses fresh cache and updates time/date.')
     browser.close()
