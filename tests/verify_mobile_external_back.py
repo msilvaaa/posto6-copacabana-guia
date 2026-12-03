@@ -16,7 +16,7 @@ def main():
    context=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 WhatsApp/2.24')
    context.route('**/*',lambda route: route.continue_() if route.request.url.startswith(origin) else route.fulfill(status=200,content_type='text/html',body='<h1>External destination</h1>'))
    page=context.new_page();url=f'{origin}/{lang}/?source=whatsapp'
-   page.goto(url);page.wait_for_function("document.querySelector('.home-cover-cta').target === '_blank'")
+   page.goto(url);page.wait_for_function("document.querySelector('.home-cover-cta').target === '_self'")
    page.evaluate("document.body.insertAdjacentHTML('beforeend','<a id=ordinary href=https://external.test/ordinary>External website</a>')")
    link=page.locator('#ordinary')
    before=page.url;link.click();page.wait_for_url('https://external.test/ordinary')
@@ -26,9 +26,10 @@ def main():
    page.evaluate("document.body.insertAdjacentHTML('beforeend','<a id=dynamic href=https://external.test/ target=_blank><span>Map</span></a>')")
    page.locator('#dynamic span').click();page.wait_for_url('https://external.test/')
    assert len(context.pages)==1;page.go_back();assert page.url==before
-   with page.expect_popup() as reservation:page.locator('.home-cover-cta').click()
-   assert page.url==before and len(context.pages)==2
-   reservation.value.close();assert page.url==before
+   assert page.locator('.home-cover-cta').get_attribute('href')=='https://www.airbnb.com.br/rooms/48382177'
+   page.locator('.home-cover-cta').click();page.wait_for_url('https://www.airbnb.com.br/rooms/48382177')
+   assert len(context.pages)==1
+   page.go_back();assert page.url==before
    assert page.locator('.site-whatsapp').first.get_attribute('target')=='_blank'
    print(lang,'mobile external and dynamic links return to exact guide URL; contact preserved')
    context.close()

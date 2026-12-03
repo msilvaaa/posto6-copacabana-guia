@@ -456,7 +456,7 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261201-links-14px"/>
   <link rel="stylesheet" href="/native-guide.css?v={native_style}"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261202-consistent-headings"/>
-  <script src="/site.js?v=20261202-preserve-reservation-guide" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=20261203-direct-reservation-history" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261119-dashboard-toggle"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
