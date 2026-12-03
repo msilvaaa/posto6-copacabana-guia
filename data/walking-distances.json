@@ -372,16 +372,6 @@
       "straight_line_m": 455,
       "walking_m": 659
     },
-    "https://maps.app.goo.gl/jprnGXMRgvfriahh6": {
-      "label": "Starbucks",
-      "status": "walking",
-      "coordinates": [
-        -43.1908383,
-        -22.9783099
-      ],
-      "straight_line_m": 659,
-      "walking_m": 964
-    },
     "https://maps.app.goo.gl/pQ1YUo9494iZn4rHA": {
       "label": "Alva Padaria Artesanal",
       "status": "walking",
