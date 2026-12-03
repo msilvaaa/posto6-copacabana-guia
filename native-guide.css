@@ -389,3 +389,7 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
 
 /* Match supporting data captions to football update notes. */
 .native-panel :is(.exchange-rates>p,.exchange-rate small,.exchange-rate time,.sea-conditions .sea-status,.sea-conditions .sea-note,.local-clocks>p) { font:400 9px/1.3 Arial,Helvetica,sans-serif; }
+
+.airport-refresh { display:block; margin:4px auto; min-height:32px; padding:4px 8px; border:0; background:transparent; color:#173f45; font:400 12px/1.3 Arial,Helvetica,sans-serif; text-decoration:underline; cursor:pointer; }
+.airport-refresh:disabled { opacity:.6; cursor:wait; }
+@media(min-width:1101px) { .location-content .airport-refresh { margin-inline:0; } }

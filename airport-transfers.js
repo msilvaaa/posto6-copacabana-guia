@@ -11,12 +11,17 @@
   }[lang] || {};
   const status = container.querySelector('[data-transfer-status]');
   const note = container.querySelector('[data-transfer-note]');
+  const refreshButton=document.createElement('button');
+  refreshButton.type='button';refreshButton.className='airport-refresh';
+  refreshButton.textContent={pt:'Atualizar consulta',en:'Update estimate',es:'Actualizar consulta'}[lang] || 'Update estimate';
+  note.after(refreshButton);
+  refreshButton.addEventListener('click',()=>{refreshOnReturn=true;refresh();});
   const storageKey = 'posto6-airport-estimates-v1';
   const returnKey = 'posto6-airport-route-return';
-  let refreshOnReturn = false;
-  try {refreshOnReturn = sessionStorage.getItem(returnKey)==='1';} catch {}
+  let refreshOnReturn = performance.getEntriesByType('navigation')[0]?.type==='reload';
+  try {refreshOnReturn = refreshOnReturn || sessionStorage.getItem(returnKey)==='1';} catch {}
   container.addEventListener('click',event=>{
-    if (!event.target.closest('a.airport-route')) return;
+    if (!event.target.closest('.airport-transfer a')) return;
     refreshOnReturn = true;
     try {sessionStorage.setItem(returnKey,'1');} catch {}
   },true);
@@ -49,11 +54,12 @@
   async function refresh() {
     if (pending) return;
     pending = true;
+    refreshButton.disabled=true;
     const force = refreshOnReturn;
     refreshOnReturn = false;
     if (force) {try {sessionStorage.removeItem(returnKey);} catch {}}
     try {
-      const response = await fetch('/api/airport-transfers'+(force?'?refresh=1':''),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+      const response = await fetch('/api/airport-transfers'+(force?'?refresh=1&requestedAt='+Date.now():''),{cache:'no-store',signal:AbortSignal.timeout(15000)});
       if (!response.ok) throw new Error('Unavailable');
       const data = await response.json();
       const expiry = Date.parse(data.expiresAt);
@@ -75,6 +81,7 @@
       render(true);
     } finally {
       pending=false;
+      refreshButton.disabled=false;
       if (refreshOnReturn && !document.hidden) refresh();
     }
   }
