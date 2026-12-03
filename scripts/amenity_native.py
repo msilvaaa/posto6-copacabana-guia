@@ -42,12 +42,12 @@ def build_detail(page,photos):
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
 <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-desktop"/><link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-desktop"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-desktop"/>
-<script src="/site.js?v=20261203-tablet-desktop" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-desktop"/>
+<script src="/site.js?v=20261203-compact-aligned-maps" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-desktop"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-desktop"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261203-tablet-desktop"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261203-compact-aligned-maps"/>
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
 <section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" style="object-position:50% 50%"/></div></div>

@@ -229,3 +229,52 @@
  // Align before the first animation frame, including on busy tablet browsers.
  align();
 })();
+
+/* Keep standalone map pins beside their labels, aligned within each list column.
+   Website/map pairs retain their approved compact columns. */
+(() => {
+ 'use strict';
+ const links=[...document.querySelectorAll('.geo-map-link:not(.phone-activity-map)')]
+  .filter(link=>!link.closest('.place-locations'));
+ if (!links.length) return;
+ let frame;
+ function align() {
+  const scale=Number(document.documentElement.dataset.guideScale)||1;
+  const parents=new Map();
+  for (const link of links) link.style.removeProperty('--geo-label-width');
+  for (const link of links) {
+   const rect=link.getBoundingClientRect();
+   if (!rect.width || !rect.height) continue;
+   const label=link.querySelector(':scope>.geo-map-label');
+   const actions=link.querySelector(':scope>.geo-map-actions');
+   if (!label || !actions) continue;
+   const row=getComputedStyle(link);
+   const previous=label.style.whiteSpace;
+   label.style.whiteSpace='nowrap';
+   const range=document.createRange();range.selectNodeContents(label);
+   const width=Math.ceil(range.getBoundingClientRect().width/scale)+1;
+   label.style.whiteSpace=previous;
+   const available=Math.max(0,link.clientWidth-parseFloat(row.paddingLeft)-parseFloat(row.paddingRight)-actions.getBoundingClientRect().width/scale-8);
+   const columns=parents.get(link.parentElement)||new Map();
+   parents.set(link.parentElement,columns);
+   const column=Math.round(rect.left/scale);
+   const entries=columns.get(column)||[];
+   columns.set(column,entries);
+   entries.push({link,width,available});
+  }
+  for (const columns of parents.values()) for (const entries of columns.values()) {
+   const width=Math.max(...entries.map(entry=>entry.width));
+   for (const entry of entries) {
+    const value=`${Math.min(width,entry.available)}px`;
+    if(entry.link.style.getPropertyValue('--geo-label-width')!==value) entry.link.style.setProperty('--geo-label-width',value);
+   }
+  }
+ }
+ function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(align);}
+ const observer=new ResizeObserver(schedule);
+ for (const parent of new Set(links.map(link=>link.parentElement))) observer.observe(parent);
+ window.addEventListener('resize',schedule);
+ window.addEventListener('pageshow',schedule);
+ document.fonts?.ready.then(schedule);
+ align();
+})();
