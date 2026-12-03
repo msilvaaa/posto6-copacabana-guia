@@ -36,6 +36,10 @@ def main():
                     const range=document.createRange();range.selectNodeContents(label);
                     const text=range.getBoundingClientRect(), pin=actions.getBoundingClientRect();
                     if(Math.abs(text.left-label.getBoundingClientRect().left)>1) errors.push(['text not left aligned',label.textContent]);
+                    if(document.documentElement.hasAttribute('data-fluid-frame')) {
+                      const labelBox=label.getBoundingClientRect(), row=link.getBoundingClientRect();
+                      if(Math.abs((labelBox.left+pin.right-row.left-row.right)/2)>1.5) errors.push(['map group not centered',label.textContent]);
+                    }
                     if(text.right>pin.left+1) errors.push(['overlap',label.textContent]);
                     const columns=groups.get(link.parentElement)||new Map();groups.set(link.parentElement,columns);
                     const column=Math.round(link.getBoundingClientRect().left/scale);
