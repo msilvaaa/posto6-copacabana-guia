@@ -5,9 +5,9 @@
   const lang = document.documentElement.lang;
   const locale = {pt:'pt-BR',en:'en-US',es:'es-ES'}[lang] || 'pt-BR';
   const words = {
-    pt:{consult:'Consulte o tempo atual no Google Maps.',car:'de carro',updated:'Última consulta:',refresh:'Tempo da última consulta, com data e hora indicadas. Atualizado ao retornar do trajeto e automaticamente a cada 30 minutos; pode variar com o trânsito.',failed:'Não foi possível atualizar agora. Mantida a última consulta.'},
-    en:{consult:'Check the current travel time on Google Maps.',car:'by car',updated:'Last checked:',refresh:'Time from the last check, with its date and time shown. Updated when returning from directions and automatically every 30 minutes; it may vary with traffic.',failed:'Unable to update now. The last check is still shown.'},
-    es:{consult:'Consulta el tiempo actual en Google Maps.',car:'en coche',updated:'Última consulta:',refresh:'Tiempo de la última consulta, con fecha y hora indicadas. Se actualiza al volver del trayecto y automáticamente cada 30 minutos; puede variar con el tráfico.',failed:'No se pudo actualizar ahora. Se mantiene la última consulta.'}
+    pt:{consult:'Consulte o tempo atual no Google Maps.',car:'de carro',updated:'Última consulta:',refresh:'Última consulta com data e hora. Atualiza a cada 30 min ou ao voltar do trajeto. Sujeito ao trânsito.',failed:'Não foi possível atualizar agora. Mantida a última consulta.'},
+    en:{consult:'Check the current travel time on Google Maps.',car:'by car',updated:'Last checked:',refresh:'Last check with date and time. Updates every 30 min or on return from directions. Traffic may vary.',failed:'Unable to update now. The last check is still shown.'},
+    es:{consult:'Consulta el tiempo actual en Google Maps.',car:'en coche',updated:'Última consulta:',refresh:'Última consulta con fecha y hora. Se actualiza cada 30 min o al volver del trayecto. Sujeto al tráfico.',failed:'No se pudo actualizar ahora. Se mantiene la última consulta.'}
   }[lang] || {};
   const status = container.querySelector('[data-transfer-status]');
   const note = container.querySelector('[data-transfer-note]');
