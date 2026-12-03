@@ -53,7 +53,7 @@ export async function onRequestGet(context) {
   const data = {available, routes, updatedAt: updatedAt.toISOString(), expiresAt: new Date(updatedAt.getTime() + REFRESH_MS).toISOString()};
   if (!available) return json(data);
   const response = json(data, 'public, max-age=1800');
-  if (cache) {
+  if (cache && routes.every(route => route.available)) {
     try { context.waitUntil(cache.put(cacheKey, response.clone())); }
     catch { console.warn('Response cache unavailable'); }
   }
