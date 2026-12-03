@@ -390,6 +390,9 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
 /* Match supporting data captions to football update notes. */
 .native-panel :is(.exchange-rates>p,.exchange-rate small,.exchange-rate time,.sea-conditions .sea-status,.sea-conditions .sea-note,.local-clocks>p) { font:400 9px/1.3 Arial,Helvetica,sans-serif; }
 
-.airport-refresh { display:block; margin:4px auto; min-height:32px; padding:4px 8px; border:0; background:transparent; color:#173f45; font:400 12px/1.3 Arial,Helvetica,sans-serif; text-decoration:underline; cursor:pointer; }
+.airport-refresh { display:flex; align-items:center; justify-content:center; gap:8px; width:fit-content; max-width:100%; margin:12px auto; min-height:44px; padding:10px 18px; border:1px solid #0c3b34; border-radius:999px; background:#0c3b34; color:#fff; font:400 13px/1.3 Arial,Helvetica,sans-serif; text-decoration:none; box-shadow:0 3px 9px #0c3b3426; cursor:pointer; }
+.airport-refresh::before { content:"↻"; font:400 21px/1 Arial,sans-serif; flex-shrink:0; }
+.airport-refresh:hover:not(:disabled) { background:#15564b; }
+.airport-refresh:focus-visible { outline:3px solid #419885; outline-offset:3px; }
 .airport-refresh:disabled { opacity:.6; cursor:wait; }
 @media(min-width:1101px) { .location-content .airport-refresh { margin-inline:0; } }

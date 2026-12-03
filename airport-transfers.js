@@ -13,7 +13,7 @@
   const note = container.querySelector('[data-transfer-note]');
   const refreshButton=document.createElement('button');
   refreshButton.type='button';refreshButton.className='airport-refresh';
-  refreshButton.textContent={pt:'Atualizar consulta',en:'Update estimate',es:'Actualizar consulta'}[lang] || 'Update estimate';
+  refreshButton.textContent={pt:'Consultar tempo do percurso',en:'Check travel time',es:'Consultar tiempo del trayecto'}[lang] || 'Check travel time';
   note.after(refreshButton);
   refreshButton.addEventListener('click',()=>{refreshOnReturn=true;refresh();});
   const storageKey = 'posto6-airport-estimates-v1';
