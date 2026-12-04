@@ -791,6 +791,16 @@
       ],
       "walking_m": 556,
       "straight_line_m": 473
+    },
+    "https://www.google.com/maps/search/?api=1&query=Na%20Brasa%20Columbia%2C%20Avenida%20Atl%C3%A2ntica%2C%203092%2C%20Copacabana%2C%20Rio%20de%20Janeiro": {
+      "label": "Brasa Columbia - Avenida Atlântica, 3092, Copacabana",
+      "status": "walking",
+      "coordinates": [
+        -43.1882153,
+        -22.976122
+      ],
+      "walking_m": 1097,
+      "straight_line_m": 970
     }
   }
 }
