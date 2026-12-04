@@ -831,6 +831,16 @@
       ],
       "walking_m": 1132,
       "straight_line_m": 889
+    },
+    "https://www.google.com/maps/search/?api=1&query=Bayam%20Sushi%20Bar%2C%20Rua%20Farme%20de%20Amoedo%2C%2039%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Bayam Sushi Bar - Rua Farme de Amoedo, 39",
+      "status": "walking",
+      "coordinates": [
+        -43.2009463,
+        -22.9853593
+      ],
+      "walking_m": 1215,
+      "straight_line_m": 935
     }
   }
 }
