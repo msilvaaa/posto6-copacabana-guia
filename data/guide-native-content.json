@@ -1335,6 +1335,33 @@
           },
           {
             "title": {
+              "pt": "Marius",
+              "en": "Marius",
+              "es": "Marius"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://marius.com.br/home"
+              },
+              {
+                "text": {
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Serviço de entrega",
               "en": "Delivery services",
               "es": "Servicio de entrega"
@@ -1907,33 +1934,6 @@
                   "es": "Boteco Princesa"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Boteco%20Princesa%2C%20Rua%20Jo%C3%A3o%20Lira%2C%20148%2C%20Leblon%2C%20Rio%20de%20Janeiro"
-              }
-            ]
-          },
-          {
-            "title": {
-              "pt": "Marius",
-              "en": "Marius",
-              "es": "Marius"
-            },
-            "icon": "food",
-            "country_flag": "🇧🇷",
-            "items": [
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://marius.com.br/home"
-              },
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
           },
