@@ -1163,6 +1163,61 @@
           },
           {
             "title": {
+              "pt": "Eclipse Gastronomia",
+              "en": "Eclipse Gastronomia",
+              "es": "Eclipse Gastronomia"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://www.bareclipse.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Eclipse Gastronomia",
+                  "en": "Eclipse Gastronomia",
+                  "es": "Eclipse Gastronomia"
+                },
+                "href": "https://maps.app.goo.gl/RFiiMS2gLS6aAy4C8"
+              }
+            ],
+            "country_flag": "🇧🇷",
+            "inline_hours24": true
+          },
+          {
+            "title": {
+              "pt": "Famiglia Marinho",
+              "en": "Famiglia Marinho",
+              "es": "Famiglia Marinho"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://www.famigliamarinho.com/"
+              },
+              {
+                "text": {
+                  "pt": "Famiglia Marinho",
+                  "en": "Famiglia Marinho",
+                  "es": "Famiglia Marinho"
+                },
+                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
+              }
+            ],
+            "country_flag": "🇮🇹"
+          },
+          {
+            "title": {
               "pt": "Garota de Ipanema",
               "en": "Garota de Ipanema",
               "es": "Garota de Ipanema"
@@ -1295,33 +1350,6 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Il+Piccolo+Cucina+Bar%2C+Av.+Vieira+Souto%2C+234+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
-          },
-          {
-            "title": {
-              "pt": "Famiglia Marinho",
-              "en": "Famiglia Marinho",
-              "es": "Famiglia Marinho"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://www.famigliamarinho.com/"
-              },
-              {
-                "text": {
-                  "pt": "Famiglia Marinho",
-                  "en": "Famiglia Marinho",
-                  "es": "Famiglia Marinho"
-                },
-                "href": "https://maps.app.goo.gl/rEdZu1CFr3dMucoeA"
-              }
-            ],
-            "country_flag": "🇮🇹"
           },
           {
             "title": {
@@ -1521,34 +1549,6 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Paperone%20Pizza%2C%20Avenida%20Rainha%20Elisabeth%2C%20122%2C%20Loja%20E%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
               }
             ]
-          },
-          {
-            "title": {
-              "pt": "Eclipse Gastronomia",
-              "en": "Eclipse Gastronomia",
-              "es": "Eclipse Gastronomia"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://www.bareclipse.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Eclipse Gastronomia",
-                  "en": "Eclipse Gastronomia",
-                  "es": "Eclipse Gastronomia"
-                },
-                "href": "https://maps.app.goo.gl/RFiiMS2gLS6aAy4C8"
-              }
-            ],
-            "country_flag": "🇧🇷",
-            "inline_hours24": true
           },
           {
             "title": {
