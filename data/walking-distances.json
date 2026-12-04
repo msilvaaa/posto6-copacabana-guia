@@ -654,6 +654,16 @@
       ],
       "straight_line_m": 111,
       "walking_m": 236
+    },
+    "https://www.google.com/maps/search/?api=1&query=Bibi%20Sucos%2C%20Rua%20Miguel%20Lemos%2C%2031%2C%20Copacabana%2C%20Rio%20de%20Janeiro": {
+      "label": "Bibi Sucos - Copacabana I, Rua Miguel Lemos, 31",
+      "status": "walking",
+      "coordinates": [
+        -43.1939842,
+        -22.9771052
+      ],
+      "straight_line_m": 812,
+      "walking_m": 920
     }
   }
 }
