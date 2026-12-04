@@ -1079,6 +1079,23 @@
                   "es": "La Parisiense"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=La+Parisiense%2C+R.+Francisco+S%C3%A1%2C+51+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-001"
+              },
+              {
+                "text": {
+                  "pt": "Sova Natural",
+                  "en": "Sova Natural",
+                  "es": "Sova Natural"
+                },
+                "href": "https://deliverydireto.com.br/sovanatural/sovanatural?dd=menu",
+                "country_flag": "🇧🇷"
+              },
+              {
+                "text": {
+                  "pt": "Sova Natural",
+                  "en": "Sova Natural",
+                  "es": "Sova Natural"
+                },
+                "href": "https://maps.app.goo.gl/N5CDgwpojhE5YsWE8"
               }
             ]
           }
