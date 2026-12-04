@@ -324,7 +324,17 @@ def build_native(page, content, upgrades, photos):
                 continue
             if page['image']['src'].endswith('-11.jpg') and section['icon']=='bread' and len(nodes)>1:
                 bakery_items=[item for item in section['items'] if item.get('href')]
-                nodes=['<div class="bakery-links">'+''.join(f'<span class="phone-bakery-name">{e(item["text"][lang])}</span>'+node for item,node in zip(bakery_items,nodes))+'</div>']
+                bakery_nodes=[]
+                for item_index,(item,node) in enumerate(zip(bakery_items,nodes)):
+                    same_previous=item_index>0 and bakery_items[item_index-1]['text']==item['text']
+                    same_next=item_index+1<len(bakery_items) and bakery_items[item_index+1]['text']==item['text']
+                    if same_next:
+                        bakery_nodes.append(node.replace('<a ', '<a style="grid-column:1" ',1))
+                    elif same_previous:
+                        bakery_nodes.append(node)
+                    else:
+                        bakery_nodes.append(f'<span class="phone-bakery-name">{e(item["text"][lang])}</span>'+node)
+                nodes=['<div class="bakery-links">'+''.join(bakery_nodes)+'</div>']
             name=section['icon']
             if page['image']['src'].endswith('-04.jpg'):
                 name=['phone-map','plane-trail','plane'][section_index]
