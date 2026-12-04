@@ -1678,6 +1678,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Boteco Rios",
+              "en": "Boteco Rios",
+              "es": "Boteco Rios"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Boteco Rios",
+                  "en": "Boteco Rios",
+                  "es": "Boteco Rios"
+                },
+                "href": "https://linktr.ee/boteco.rios"
+              },
+              {
+                "text": {
+                  "pt": "Boteco Rios",
+                  "en": "Boteco Rios",
+                  "es": "Boteco Rios"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Boteco%20Rios%20Ipanema%2C%20Rua%20Prudente%20de%20Morais%2C%20416%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
           }
         ]
       }
