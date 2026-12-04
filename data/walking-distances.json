@@ -741,6 +741,16 @@
       "straight_line_m": 919,
       "walking_m": 1128,
       "status": "walking"
+    },
+    "https://www.google.com/maps/search/?api=1&query=Via%20Sete%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%20125%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Via Sete - Rua Garcia d’Ávila, 125, Ipanema",
+      "status": "outside-walking-radius",
+      "coordinates": [
+        -43.2092695,
+        -22.9831875
+      ],
+      "walking_m": 1914,
+      "straight_line_m": 1780
     }
   }
 }
