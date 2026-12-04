@@ -522,12 +522,13 @@
     },
     "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6": {
       "label": "Gurumê",
-      "status": "outside-radius",
+      "status": "outside-walking-radius",
       "coordinates": [
         -43.2110776,
         -22.982995
       ],
-      "straight_line_m": 1966
+      "straight_line_m": 1966,
+      "walking_m": 2082
     },
     "https://maps.app.goo.gl/NeD2CAwRcsbJ3yhg7": {
       "label": "Boucherie",
@@ -851,6 +852,16 @@
       ],
       "walking_m": 1119,
       "straight_line_m": 930
+    },
+    "https://www.google.com/maps/search/?api=1&query=Guacamole%20Taqueria%20Copacabana%2C%20Rua%20Bol%C3%ADvar%2C%2045%2C%20Copacabana%2C%20Rio%20de%20Janeiro": {
+      "label": "Restaurante Guacamole - Rua Bolívar, 45, Copacabana",
+      "status": "walking",
+      "coordinates": [
+        -43.1896341,
+        -22.9760203
+      ],
+      "walking_m": 1211,
+      "straight_line_m": 934
     }
   }
 }

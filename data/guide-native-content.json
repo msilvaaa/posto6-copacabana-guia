@@ -1308,6 +1308,33 @@
           },
           {
             "title": {
+              "pt": "Gurumê",
+              "en": "Gurumê",
+              "es": "Gurumê"
+            },
+            "icon": "food",
+            "country_flag": "🇯🇵",
+            "items": [
+              {
+                "text": {
+                  "pt": "Gurumê",
+                  "en": "Gurumê",
+                  "es": "Gurumê"
+                },
+                "href": "https://www.gurume.com.br/tabs/cardapio"
+              },
+              {
+                "text": {
+                  "pt": "Gurumê",
+                  "en": "Gurumê",
+                  "es": "Gurumê"
+                },
+                "href": "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Serviço de entrega",
               "en": "Delivery services",
               "es": "Servicio de entrega"
@@ -1497,33 +1524,6 @@
           },
           {
             "title": {
-              "pt": "Gurumê",
-              "en": "Gurumê",
-              "es": "Gurumê"
-            },
-            "icon": "food",
-            "country_flag": "🇯🇵",
-            "items": [
-              {
-                "text": {
-                  "pt": "Gurumê",
-                  "en": "Gurumê",
-                  "es": "Gurumê"
-                },
-                "href": "https://www.gurume.com.br/tabs/cardapio"
-              },
-              {
-                "text": {
-                  "pt": "Gurumê",
-                  "en": "Gurumê",
-                  "es": "Gurumê"
-                },
-                "href": "https://maps.app.goo.gl/cfAfnLKuV4ejYLTC6"
-              }
-            ]
-          },
-          {
-            "title": {
               "pt": "Botekim do Japa",
               "en": "Botekim do Japa",
               "es": "Botekim do Japa"
@@ -1629,6 +1629,33 @@
               }
             ],
             "country_flag": "🇪🇸"
+          },
+          {
+            "title": {
+              "pt": "Restaurante Guacamole",
+              "en": "Restaurante Guacamole",
+              "es": "Restaurante Guacamole"
+            },
+            "icon": "food",
+            "country_flag": "🇲🇽",
+            "items": [
+              {
+                "text": {
+                  "pt": "Restaurante Guacamole",
+                  "en": "Restaurante Guacamole",
+                  "es": "Restaurante Guacamole"
+                },
+                "href": "https://www.guacamole.com.br/gtco"
+              },
+              {
+                "text": {
+                  "pt": "Restaurante Guacamole",
+                  "en": "Restaurante Guacamole",
+                  "es": "Restaurante Guacamole"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Guacamole%20Taqueria%20Copacabana%2C%20Rua%20Bol%C3%ADvar%2C%2045%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              }
+            ]
           }
         ]
       },
