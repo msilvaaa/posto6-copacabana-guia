@@ -944,6 +944,22 @@
               },
               {
                 "text": {
+                  "pt": "Bar Popeye",
+                  "en": "Bar Popeye",
+                  "es": "Bar Popeye"
+                },
+                "href": "https://www.instagram.com/popeyebaripanema/"
+              },
+              {
+                "text": {
+                  "pt": "Bar Popeye",
+                  "en": "Bar Popeye",
+                  "es": "Bar Popeye"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Bar%20Popeye%2C%20Rua%20Visconde%20de%20Piraj%C3%A1%2C%20181%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              },
+              {
+                "text": {
                   "pt": "Boteco Belmonte Copacabana",
                   "en": "Boteco Belmonte Copacabana",
                   "es": "Boteco Belmonte Copacabana"
