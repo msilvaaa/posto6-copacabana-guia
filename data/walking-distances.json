@@ -596,14 +596,15 @@
     },
     "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ": {
       "label": "Marius",
-      "status": "outside-radius",
+      "status": "outside-walking-radius",
       "coordinates": [
         -43.1663261,
         -22.9620035
       ],
       "coordinate_source": "OpenStreetMap Nominatim POI",
       "verified_at": "2026-11-30",
-      "straight_line_m": 3595
+      "straight_line_m": 3595,
+      "walking_m": 3910
     },
     "https://www.google.com/maps/search/?api=1&query=Bacio+di+Latte%2C+R.+Francisco+Otaviano%2C+23+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-040": {
       "label": "Bacio di Latte",
@@ -704,6 +705,26 @@
       ],
       "straight_line_m": 115,
       "walking_m": 159
+    },
+    "https://www.google.com/maps/search/?api=1&query=Boteco%20Rios%20Ipanema%2C%20Rua%20Prudente%20de%20Morais%2C%20416%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Boteco Rios",
+      "coordinates": [
+        -43.2006607,
+        -22.985371
+      ],
+      "straight_line_m": 906,
+      "walking_m": 1215,
+      "status": "walking"
+    },
+    "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010": {
+      "label": "Momo Gelato",
+      "coordinates": [
+        -43.2093432,
+        -22.9842254
+      ],
+      "straight_line_m": 1785,
+      "walking_m": 1958,
+      "status": "outside-walking-radius"
     }
   }
 }

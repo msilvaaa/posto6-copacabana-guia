@@ -1481,6 +1481,33 @@
         "sections": [
           {
             "title": {
+              "pt": "Paperone Pizza",
+              "en": "Paperone Pizza",
+              "es": "Paperone Pizza"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Paperone Pizza",
+                  "en": "Paperone Pizza",
+                  "es": "Paperone Pizza"
+                },
+                "href": "https://deliverydireto.com.br/paperonepizza3/pizza"
+              },
+              {
+                "text": {
+                  "pt": "Paperone Pizza",
+                  "en": "Paperone Pizza",
+                  "es": "Paperone Pizza"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Paperone%20Pizza%2C%20Avenida%20Rainha%20Elisabeth%2C%20122%2C%20Loja%20E%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Eclipse Gastronomia",
               "en": "Eclipse Gastronomia",
               "es": "Eclipse Gastronomia"
@@ -1506,6 +1533,33 @@
             ],
             "country_flag": "🇧🇷",
             "inline_hours24": true
+          },
+          {
+            "title": {
+              "pt": "Teva Deli",
+              "en": "Teva Deli",
+              "es": "Teva Deli"
+            },
+            "icon": "leaf",
+            "items": [
+              {
+                "text": {
+                  "pt": "Teva Deli",
+                  "en": "Teva Deli",
+                  "es": "Teva Deli"
+                },
+                "href": "https://www.instagram.com/tevadelivegetal/"
+              },
+              {
+                "text": {
+                  "pt": "Teva Deli",
+                  "en": "Teva Deli",
+                  "es": "Teva Deli"
+                },
+                "href": "https://maps.app.goo.gl/otSUhRxoZHZmQgWf6"
+              }
+            ],
+            "venue_symbol": "🌱"
           },
           {
             "title": {
@@ -1563,60 +1617,6 @@
           },
           {
             "title": {
-              "pt": "Marius",
-              "en": "Marius",
-              "es": "Marius"
-            },
-            "icon": "food",
-            "country_flag": "🇧🇷",
-            "items": [
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://marius.com.br/home"
-              },
-              {
-                "text": {
-                  "pt": "Marius",
-                  "en": "Marius",
-                  "es": "Marius"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
-              }
-            ]
-          },
-          {
-            "title": {
-              "pt": "Teva Deli",
-              "en": "Teva Deli",
-              "es": "Teva Deli"
-            },
-            "icon": "leaf",
-            "items": [
-              {
-                "text": {
-                  "pt": "Teva Deli",
-                  "en": "Teva Deli",
-                  "es": "Teva Deli"
-                },
-                "href": "https://www.instagram.com/tevadelivegetal/"
-              },
-              {
-                "text": {
-                  "pt": "Teva Deli",
-                  "en": "Teva Deli",
-                  "es": "Teva Deli"
-                },
-                "href": "https://maps.app.goo.gl/otSUhRxoZHZmQgWf6"
-              }
-            ],
-            "venue_symbol": "🌱"
-          },
-          {
-            "title": {
               "pt": "Boteco Rios",
               "en": "Boteco Rios",
               "es": "Boteco Rios"
@@ -1644,28 +1644,28 @@
           },
           {
             "title": {
-              "pt": "Paperone Pizza",
-              "en": "Paperone Pizza",
-              "es": "Paperone Pizza"
+              "pt": "Marius",
+              "en": "Marius",
+              "es": "Marius"
             },
             "icon": "food",
             "country_flag": "🇧🇷",
             "items": [
               {
                 "text": {
-                  "pt": "Paperone Pizza",
-                  "en": "Paperone Pizza",
-                  "es": "Paperone Pizza"
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
                 },
-                "href": "https://deliverydireto.com.br/paperonepizza3/pizza"
+                "href": "https://marius.com.br/home"
               },
               {
                 "text": {
-                  "pt": "Paperone Pizza",
-                  "en": "Paperone Pizza",
-                  "es": "Paperone Pizza"
+                  "pt": "Marius",
+                  "en": "Marius",
+                  "es": "Marius"
                 },
-                "href": "https://www.google.com/maps/search/?api=1&query=Paperone%20Pizza%2C%20Avenida%20Rainha%20Elisabeth%2C%20122%2C%20Loja%20E%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+                "href": "https://www.google.com/maps/search/?api=1&query=Marius%2C+Av.+Atl%C3%A2ntica%2C+290+-+Copacabana%2C+Rio+de+Janeiro+-+RJ"
               }
             ]
           },
@@ -1708,33 +1708,6 @@
           },
           {
             "title": {
-              "pt": "Momo Gelato",
-              "en": "Momo Gelato",
-              "es": "Momo Gelato"
-            },
-            "icon": "icecream",
-            "country_flag": "🇮🇹",
-            "items": [
-              {
-                "text": {
-                  "pt": "Momo Gelato",
-                  "en": "Momo Gelato",
-                  "es": "Momo Gelato"
-                },
-                "href": "https://momogelato.com.br"
-              },
-              {
-                "text": {
-                  "pt": "Momo Gelato",
-                  "en": "Momo Gelato",
-                  "es": "Momo Gelato"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
-              }
-            ]
-          },
-          {
-            "title": {
               "pt": "Calebito Sorveteria",
               "en": "Calebito Sorveteria",
               "es": "Calebito Sorveteria"
@@ -1757,6 +1730,33 @@
                   "es": "Calebito Sorveteria"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Calebito%20Sorveteria%2C%20Rua%20Vin%C3%ADcius%20de%20Moraes%2C%20124%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
+              "pt": "Momo Gelato",
+              "en": "Momo Gelato",
+              "es": "Momo Gelato"
+            },
+            "icon": "icecream",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Momo Gelato",
+                  "en": "Momo Gelato",
+                  "es": "Momo Gelato"
+                },
+                "href": "https://momogelato.com.br"
+              },
+              {
+                "text": {
+                  "pt": "Momo Gelato",
+                  "en": "Momo Gelato",
+                  "es": "Momo Gelato"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
               }
             ]
           }
