@@ -1492,6 +1492,33 @@
           },
           {
             "title": {
+              "pt": "Bibi Sucos",
+              "en": "Bibi Sucos",
+              "es": "Bibi Sucos"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Bibi Sucos",
+                  "en": "Bibi Sucos",
+                  "es": "Bibi Sucos"
+                },
+                "href": "https://bibisucos.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Bibi Sucos",
+                  "en": "Bibi Sucos",
+                  "es": "Bibi Sucos"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Bibi%20Sucos%2C%20Rua%20Miguel%20Lemos%2C%2031%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Marius",
               "en": "Marius",
               "es": "Marius"
