@@ -811,6 +811,16 @@
       ],
       "walking_m": 2111,
       "straight_line_m": 1764
+    },
+    "https://www.google.com/maps/search/?api=1&query=Emp%C3%B3rio%20Jardim%2C%20Rua%20Maria%20Quit%C3%A9ria%2C%2062%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Empório Jardim - Rua Maria Quitéria, 62, Ipanema",
+      "status": "outside-walking-radius",
+      "coordinates": [
+        -43.207008,
+        -22.9845069
+      ],
+      "walking_m": 1757,
+      "straight_line_m": 1546
     }
   }
 }

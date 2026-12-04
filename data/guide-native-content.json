@@ -1084,6 +1084,22 @@
                   "es": "Baked Padaria & Forneria"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Baked+Padaria+%26+Forneria%2C+Rua+Visconde+de+Piraj%C3%A1%2C+183+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
+              },
+              {
+                "text": {
+                  "pt": "Empório Jardim",
+                  "en": "Empório Jardim",
+                  "es": "Empório Jardim"
+                },
+                "href": "https://emporiojardimrio.com.br/unidades/ipanema/"
+              },
+              {
+                "text": {
+                  "pt": "Empório Jardim",
+                  "en": "Empório Jardim",
+                  "es": "Empório Jardim"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Emp%C3%B3rio%20Jardim%2C%20Rua%20Maria%20Quit%C3%A9ria%2C%2062%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
               }
             ],
             "hide_heading": true
