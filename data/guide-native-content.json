@@ -944,17 +944,17 @@
               },
               {
                 "text": {
-                  "pt": "Pura Brasa Ipanema",
-                  "en": "Pura Brasa Ipanema",
-                  "es": "Pura Brasa Ipanema"
+                  "pt": "Pura Brasa",
+                  "en": "Pura Brasa",
+                  "es": "Pura Brasa"
                 },
                 "href": "https://www.instagram.com/purabrasa.rio/"
               },
               {
                 "text": {
-                  "pt": "Pura Brasa Ipanema",
-                  "en": "Pura Brasa Ipanema",
-                  "es": "Pura Brasa Ipanema"
+                  "pt": "Pura Brasa",
+                  "en": "Pura Brasa",
+                  "es": "Pura Brasa"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Pura%20Brasa%20Ipanema%2C%20Rua%20Bar%C3%A3o%20da%20Torre%2C%20248%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
               },
@@ -1682,6 +1682,33 @@
                   "es": "Via Sete"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Via%20Sete%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%20125%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
+              "pt": "Boteco Princesa",
+              "en": "Boteco Princesa",
+              "es": "Boteco Princesa"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Boteco Princesa",
+                  "en": "Boteco Princesa",
+                  "es": "Boteco Princesa"
+                },
+                "href": "https://www.instagram.com/boteco_princesa/"
+              },
+              {
+                "text": {
+                  "pt": "Boteco Princesa",
+                  "en": "Boteco Princesa",
+                  "es": "Boteco Princesa"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Boteco%20Princesa%2C%20Rua%20Jo%C3%A3o%20Lira%2C%20148%2C%20Leblon%2C%20Rio%20de%20Janeiro"
               }
             ]
           },
