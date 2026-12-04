@@ -664,6 +664,16 @@
       ],
       "straight_line_m": 812,
       "walking_m": 920
+    },
+    "https://maps.app.goo.gl/N5CDgwpojhE5YsWE8": {
+      "label": "Sova Natural",
+      "status": "walking",
+      "coordinates": [
+        -43.1897913,
+        -22.9768962
+      ],
+      "straight_line_m": 836,
+      "walking_m": 1067
     }
   }
 }
