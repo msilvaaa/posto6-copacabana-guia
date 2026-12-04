@@ -944,6 +944,23 @@
               },
               {
                 "text": {
+                  "pt": "Bar Popeye",
+                  "en": "Bar Popeye",
+                  "es": "Bar Popeye"
+                },
+                "href": "https://www.instagram.com/barpopeyeoficial/",
+                "country_flag": "🏳️‍🌈"
+              },
+              {
+                "text": {
+                  "pt": "Bar Popeye",
+                  "en": "Bar Popeye",
+                  "es": "Bar Popeye"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Bar%20Popeye%2C%20Rua%20Visconde%20de%20Piraj%C3%A1%2C%20181%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              },
+              {
+                "text": {
                   "pt": "Boteco Belmonte Copacabana",
                   "en": "Boteco Belmonte Copacabana",
                   "es": "Boteco Belmonte Copacabana"
@@ -1810,33 +1827,6 @@
                   "es": "Bibi Sucos"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Bibi%20Sucos%2C%20Rua%20Miguel%20Lemos%2C%2031%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
-              }
-            ]
-          },
-          {
-            "title": {
-              "pt": "Bar Popeye",
-              "en": "Bar Popeye",
-              "es": "Bar Popeye"
-            },
-            "icon": "food",
-            "country_flag": "🏳️‍🌈",
-            "items": [
-              {
-                "text": {
-                  "pt": "Bar Popeye",
-                  "en": "Bar Popeye",
-                  "es": "Bar Popeye"
-                },
-                "href": "https://www.instagram.com/barpopeyeoficial/"
-              },
-              {
-                "text": {
-                  "pt": "Bar Popeye",
-                  "en": "Bar Popeye",
-                  "es": "Bar Popeye"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Bar%20Popeye%2C%20Rua%20Visconde%20de%20Piraj%C3%A1%2C%20181%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
               }
             ]
           },
