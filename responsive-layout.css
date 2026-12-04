@@ -613,3 +613,12 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card,
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:min(100%,420px); margin-inline:auto; }
 }
+
+/* Keep the portrait tablet controls clear of the browser edge. */
+@media(min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html[data-fluid-frame] body:is(.home-page,.site-page) :is(.site-toolbar,.main-html-topbar) { top:calc(env(safe-area-inset-top,0px) + 12px)!important; }
+ html[data-fluid-frame] body.site-page .site-reading { padding-top:92px; }
+ html[data-fluid-frame] body.home-page .home-menu-rule { top:88px!important; }
+ html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:96px!important; }
+ html[data-fluid-frame] body.home-page .home-cover-hero { padding-top:192px; }
+}
