@@ -1380,6 +1380,33 @@
           },
           {
             "title": {
+              "pt": "La Veronese",
+              "en": "La Veronese",
+              "es": "La Veronese"
+            },
+            "icon": "food",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "La Veronese",
+                  "en": "La Veronese",
+                  "es": "La Veronese"
+                },
+                "href": "https://laveronese.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "La Veronese",
+                  "en": "La Veronese",
+                  "es": "La Veronese"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=La%20Veronese%2C%20Rua%20Visconde%20de%20Piraj%C3%A1%2C%2029A%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Restaurante Faraj",
               "en": "Restaurante Faraj",
               "es": "Restaurante Faraj"
