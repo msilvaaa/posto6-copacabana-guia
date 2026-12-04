@@ -4,28 +4,28 @@
   "longitude": -43.1918,
   "provider": "wttr.in",
   "source": "https://wttr.in/-22.9842,-43.1918?format=j1",
-  "updated_at": "2026-12-03T02:43:10.570253+00:00",
+  "updated_at": "2026-12-04T04:35:33.033022+00:00",
   "days": [
     {
-      "date": "2026-12-02",
-      "min": 23,
-      "max": 34,
-      "rain_probability": 68,
-      "code": "122"
-    },
-    {
-      "date": "2026-12-03",
-      "min": 22,
-      "max": 26,
-      "rain_probability": 87,
-      "code": "356"
-    },
-    {
       "date": "2026-12-04",
-      "min": 21,
+      "min": 20,
       "max": 23,
-      "rain_probability": 41,
-      "code": "266"
+      "rain_probability": 51,
+      "code": "176"
+    },
+    {
+      "date": "2026-12-05",
+      "min": 19,
+      "max": 21,
+      "rain_probability": 87,
+      "code": "302"
+    },
+    {
+      "date": "2026-12-06",
+      "min": 19,
+      "max": 20,
+      "rain_probability": 88,
+      "code": "296"
     }
   ]
 }
