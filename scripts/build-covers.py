@@ -106,3 +106,7 @@ for lang,values in content.items():
   destination=ROOT/values['nav'][section]['href'].lstrip('/')/'index.html';destination.parent.mkdir(parents=True,exist_ok=True);destination.write_text(with_toolbar_navigation(output, path=destination.relative_to(ROOT)))
   if lang=='en' and section==2:
    alias=ROOT/'en/comodidades/index.html';alias.parent.mkdir(parents=True,exist_ok=True);alias.write_text(with_toolbar_navigation(output, path=alias.relative_to(ROOT)))
+
+# Keep offline downloads in sync with generated guide content.
+import runpy
+runpy.run_path(str(ROOT/"scripts/build-offline.py"),run_name="__main__")

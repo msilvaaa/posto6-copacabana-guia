@@ -39,3 +39,7 @@ def build():
   destination.write_text(with_toolbar_navigation(output, path=destination.relative_to(ROOT)));count+=1
  print(f'Generated {count} native guide routes.')
 if __name__=='__main__':build()
+
+# Keep offline downloads in sync with generated guide content.
+import runpy
+runpy.run_path(str(ROOT/"scripts/build-offline.py"),run_name="__main__")
