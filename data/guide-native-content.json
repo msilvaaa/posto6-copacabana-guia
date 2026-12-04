@@ -1441,6 +1441,33 @@
               }
             ],
             "country_flag": "🇪🇸"
+          },
+          {
+            "title": {
+              "pt": "Botekim do Japa",
+              "en": "Botekim do Japa",
+              "es": "Botekim do Japa"
+            },
+            "icon": "food",
+            "country_flag": "🇯🇵",
+            "items": [
+              {
+                "text": {
+                  "pt": "Botekim do Japa",
+                  "en": "Botekim do Japa",
+                  "es": "Botekim do Japa"
+                },
+                "href": "https://botekimdojapa.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Botekim do Japa",
+                  "en": "Botekim do Japa",
+                  "es": "Botekim do Japa"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Botekim%20do%20Japa%2C%20Rua%20Xavier%20da%20Silveira%2C%2015%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              }
+            ]
           }
         ]
       },
