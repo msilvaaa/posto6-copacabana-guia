@@ -1705,6 +1705,33 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Momo+Gelato+Ipanema%2C+Rua+Garcia+d%27Avila%2C+83+-+Ipanema%2C+Rio+de+Janeiro+-+RJ%2C+22421-010"
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "Calebito Sorveteria",
+              "en": "Calebito Sorveteria",
+              "es": "Calebito Sorveteria"
+            },
+            "icon": "icecream",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Calebito Sorveteria",
+                  "en": "Calebito Sorveteria",
+                  "es": "Calebito Sorveteria"
+                },
+                "href": "https://www.calebito.com/"
+              },
+              {
+                "text": {
+                  "pt": "Calebito Sorveteria",
+                  "en": "Calebito Sorveteria",
+                  "es": "Calebito Sorveteria"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Calebito%20Sorveteria%2C%20Rua%20Vin%C3%ADcius%20de%20Moraes%2C%20124%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
           }
         ]
       }
