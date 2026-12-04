@@ -781,6 +781,16 @@
       ],
       "walking_m": 366,
       "straight_line_m": 285
+    },
+    "https://www.google.com/maps/search/?api=1&query=La%20Veronese%2C%20Rua%20Visconde%20de%20Piraj%C3%A1%2C%2029A%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "La Veronese - Rua Visconde de Pirajá, 29A",
+      "status": "walking",
+      "coordinates": [
+        -43.1964771,
+        -22.9848182
+      ],
+      "walking_m": 556,
+      "straight_line_m": 473
     }
   }
 }
