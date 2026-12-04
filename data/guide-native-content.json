@@ -1579,6 +1579,33 @@
           },
           {
             "title": {
+              "pt": "Virtuoso Vinho",
+              "en": "Virtuoso Vinho",
+              "es": "Virtuoso Vinho"
+            },
+            "icon": "food",
+            "venue_symbol": "🍷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Virtuoso Vinho",
+                  "en": "Virtuoso Vinho",
+                  "es": "Virtuoso Vinho"
+                },
+                "href": "https://virtuosovinho.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Virtuoso Vinho",
+                  "en": "Virtuoso Vinho",
+                  "es": "Virtuoso Vinho"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Virtuoso%20Vinho%2C%20Rua%20Gomes%20Carneiro%2C%20130%2C%20Loja%20B%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "TT Burger",
               "en": "TT Burger",
               "es": "TT Burger"
