@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T23:12:13.604852+00:00",
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-06",
+  "updated_at": "2026-12-04T07:05:22.796452+00:00",
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-10",
   "timezone": "America/Sao_Paulo",
   "source": "ESPN",
   "source_url": "https://www.espn.com.br/futebol/calendario",
@@ -9,70 +9,22 @@
     {
       "id": "819",
       "name": "Flamengo",
-      "games": [
-        {
-          "id": "401841341",
-          "date": "2026-12-03T00:30:00+00:00",
-          "time_confirmed": true,
-          "home": "Flamengo",
-          "away": "Chapecoense",
-          "competition": "Brazilian Serie A",
-          "league": "bra.1",
-          "venue": "Estadio do Maracana",
-          "url": "https://www.espn.com.br/futebol/partida/_/jogoId/401841341"
-        }
-      ]
+      "games": []
     },
     {
       "id": "3445",
       "name": "Fluminense",
-      "games": [
-        {
-          "id": "401841344",
-          "date": "2026-12-03T00:30:00+00:00",
-          "time_confirmed": true,
-          "home": "Red Bull Bragantino",
-          "away": "Fluminense",
-          "competition": "Brazilian Serie A",
-          "league": "bra.1",
-          "venue": "Estádio Municipal Cicero de Souza Marques",
-          "url": "https://www.espn.com.br/futebol/partida/_/jogoId/401841344"
-        }
-      ]
+      "games": []
     },
     {
       "id": "3454",
       "name": "Vasco da Gama",
-      "games": [
-        {
-          "id": "401841342",
-          "date": "2026-12-03T00:30:00+00:00",
-          "time_confirmed": true,
-          "home": "Vasco da Gama",
-          "away": "Vitória",
-          "competition": "Brazilian Serie A",
-          "league": "bra.1",
-          "venue": "Estádio São Januário",
-          "url": "https://www.espn.com.br/futebol/partida/_/jogoId/401841342"
-        }
-      ]
+      "games": []
     },
     {
       "id": "6086",
       "name": "Botafogo",
-      "games": [
-        {
-          "id": "401841346",
-          "date": "2026-12-03T00:30:00+00:00",
-          "time_confirmed": true,
-          "home": "Santos",
-          "away": "Botafogo",
-          "competition": "Brazilian Serie A",
-          "league": "bra.1",
-          "venue": "Estádio Vila Belmiro (Urbano Caldeira)",
-          "url": "https://www.espn.com.br/futebol/partida/_/jogoId/401841346"
-        }
-      ]
+      "games": []
     }
   ]
 }
