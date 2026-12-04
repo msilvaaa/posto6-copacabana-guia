@@ -751,6 +751,16 @@
       ],
       "walking_m": 1914,
       "straight_line_m": 1780
+    },
+    "https://www.google.com/maps/search/?api=1&query=Pura%20Brasa%20Ipanema%2C%20Rua%20Bar%C3%A3o%20da%20Torre%2C%20248%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Pura Brasa Ipanema - Rua Barão da Torre, 248",
+      "status": "walking",
+      "coordinates": [
+        -43.2029161,
+        -22.9831151
+      ],
+      "walking_m": 1230,
+      "straight_line_m": 1133
     }
   }
 }
