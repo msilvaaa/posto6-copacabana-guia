@@ -1644,6 +1644,33 @@
           },
           {
             "title": {
+              "pt": "Via Sete",
+              "en": "Via Sete",
+              "es": "Via Sete"
+            },
+            "icon": "leaf",
+            "venue_symbol": "🌱",
+            "items": [
+              {
+                "text": {
+                  "pt": "Via Sete",
+                  "en": "Via Sete",
+                  "es": "Via Sete"
+                },
+                "href": "https://viasete.com.br/ipanema/"
+              },
+              {
+                "text": {
+                  "pt": "Via Sete",
+                  "en": "Via Sete",
+                  "es": "Via Sete"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Via%20Sete%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%20125%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Marius",
               "en": "Marius",
               "es": "Marius"
