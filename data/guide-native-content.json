@@ -1390,6 +1390,33 @@
           },
           {
             "title": {
+              "pt": "Botekim do Japa",
+              "en": "Botekim do Japa",
+              "es": "Botekim do Japa"
+            },
+            "icon": "food",
+            "country_flag": "🇯🇵",
+            "items": [
+              {
+                "text": {
+                  "pt": "Botekim do Japa",
+                  "en": "Botekim do Japa",
+                  "es": "Botekim do Japa"
+                },
+                "href": "https://botekimdojapa.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Botekim do Japa",
+                  "en": "Botekim do Japa",
+                  "es": "Botekim do Japa"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Botekim%20do%20Japa%2C%20Rua%20Xavier%20da%20Silveira%2C%2015%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Boucherie",
               "en": "Boucherie",
               "es": "Boucherie"
@@ -1441,33 +1468,6 @@
               }
             ],
             "country_flag": "🇪🇸"
-          },
-          {
-            "title": {
-              "pt": "Botekim do Japa",
-              "en": "Botekim do Japa",
-              "es": "Botekim do Japa"
-            },
-            "icon": "food",
-            "country_flag": "🇯🇵",
-            "items": [
-              {
-                "text": {
-                  "pt": "Botekim do Japa",
-                  "en": "Botekim do Japa",
-                  "es": "Botekim do Japa"
-                },
-                "href": "https://botekimdojapa.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Botekim do Japa",
-                  "en": "Botekim do Japa",
-                  "es": "Botekim do Japa"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Botekim%20do%20Japa%2C%20Rua%20Xavier%20da%20Silveira%2C%2015%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
-              }
-            ]
           }
         ]
       },
@@ -1639,6 +1639,33 @@
                   "es": "Boteco Rios"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Boteco%20Rios%20Ipanema%2C%20Rua%20Prudente%20de%20Morais%2C%20416%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
+              "pt": "Paperone Pizza",
+              "en": "Paperone Pizza",
+              "es": "Paperone Pizza"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Paperone Pizza",
+                  "en": "Paperone Pizza",
+                  "es": "Paperone Pizza"
+                },
+                "href": "https://deliverydireto.com.br/paperonepizza3/pizza"
+              },
+              {
+                "text": {
+                  "pt": "Paperone Pizza",
+                  "en": "Paperone Pizza",
+                  "es": "Paperone Pizza"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Paperone%20Pizza%2C%20Avenida%20Rainha%20Elisabeth%2C%20122%2C%20Loja%20E%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
               }
             ]
           },
