@@ -841,6 +841,16 @@
       ],
       "walking_m": 1215,
       "straight_line_m": 935
+    },
+    "https://www.google.com/maps/search/?api=1&query=Padaria%20Santa%20Marta%2C%20Rua%20Nascimento%20Silva%2C%2062%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Santa Marta - Rua Nascimento Silva, 62, Ipanema",
+      "status": "walking",
+      "coordinates": [
+        -43.2007391,
+        -22.9821786
+      ],
+      "walking_m": 1119,
+      "straight_line_m": 930
     }
   }
 }
