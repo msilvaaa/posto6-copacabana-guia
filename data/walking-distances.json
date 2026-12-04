@@ -761,6 +761,16 @@
       ],
       "walking_m": 1230,
       "straight_line_m": 1133
+    },
+    "https://www.google.com/maps/search/?api=1&query=Boteco%20Princesa%2C%20Rua%20Jo%C3%A3o%20Lira%2C%20148%2C%20Leblon%2C%20Rio%20de%20Janeiro": {
+      "label": "Boteco Princesa - Rua João Lira, 148, Leblon",
+      "status": "outside-walking-radius",
+      "coordinates": [
+        -43.2225928,
+        -22.9823055
+      ],
+      "walking_m": 3366,
+      "straight_line_m": 3148
     }
   }
 }
