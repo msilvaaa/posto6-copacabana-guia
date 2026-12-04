@@ -801,6 +801,16 @@
       ],
       "walking_m": 1097,
       "straight_line_m": 970
+    },
+    "https://www.google.com/maps/search/?api=1&query=Del%C3%ADrio%20Tropical%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%2048%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Delírio Tropical - Rua Garcia d’Ávila, 48, Ipanema",
+      "status": "outside-walking-radius",
+      "coordinates": [
+        -43.209122,
+        -22.984989
+      ],
+      "walking_m": 2111,
+      "straight_line_m": 1764
     }
   }
 }

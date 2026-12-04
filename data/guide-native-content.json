@@ -1757,6 +1757,33 @@
           },
           {
             "title": {
+              "pt": "Delírio Tropical",
+              "en": "Delírio Tropical",
+              "es": "Delírio Tropical"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Delírio Tropical",
+                  "en": "Delírio Tropical",
+                  "es": "Delírio Tropical"
+                },
+                "href": "https://delirio.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Delírio Tropical",
+                  "en": "Delírio Tropical",
+                  "es": "Delírio Tropical"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Del%C3%ADrio%20Tropical%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%2048%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Boteco Princesa",
               "en": "Boteco Princesa",
               "es": "Boteco Princesa"
