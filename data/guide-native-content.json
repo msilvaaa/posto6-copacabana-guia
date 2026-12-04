@@ -1536,6 +1536,33 @@
           },
           {
             "title": {
+              "pt": "Bayam Sushi Bar",
+              "en": "Bayam Sushi Bar",
+              "es": "Bayam Sushi Bar"
+            },
+            "icon": "food",
+            "country_flag": "🇯🇵",
+            "items": [
+              {
+                "text": {
+                  "pt": "Bayam Sushi Bar",
+                  "en": "Bayam Sushi Bar",
+                  "es": "Bayam Sushi Bar"
+                },
+                "href": "https://www.bayamsushi.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Bayam Sushi Bar",
+                  "en": "Bayam Sushi Bar",
+                  "es": "Bayam Sushi Bar"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Bayam%20Sushi%20Bar%2C%20Rua%20Farme%20de%20Amoedo%2C%2039%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
               "pt": "Boucherie",
               "en": "Boucherie",
               "es": "Boucherie"
