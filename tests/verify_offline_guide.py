@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 import sys
 base=sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8766'
 with sync_playwright() as p:
- browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--ignore-certificate-errors'])
  for lang,route in [('pt','restaurantes/outras-opcoes'),('en','transportation'),('es','verja/cafes')]:
   context=browser.new_context(viewport={'width':390,'height':844},ignore_https_errors=True)
   page=context.new_page();page.goto(base+'/'+lang+'/',wait_until='domcontentloaded')
