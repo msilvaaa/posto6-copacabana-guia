@@ -684,6 +684,16 @@
       ],
       "straight_line_m": 831,
       "walking_m": 1222
+    },
+    "https://www.google.com/maps/search/?api=1&query=Calebito%20Sorveteria%2C%20Rua%20Vin%C3%ADcius%20de%20Moraes%2C%20124%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Calebito Sorveteria - Ipanema, Rua Vinícius de Moraes, 124",
+      "status": "walking",
+      "coordinates": [
+        -43.2026824,
+        -22.9836432
+      ],
+      "straight_line_m": 1104,
+      "walking_m": 1251
     }
   }
 }
