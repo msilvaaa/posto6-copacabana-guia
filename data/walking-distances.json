@@ -771,6 +771,16 @@
       ],
       "walking_m": 3366,
       "straight_line_m": 3148
+    },
+    "https://www.google.com/maps/search/?api=1&query=Virtuoso%20Vinho%2C%20Rua%20Gomes%20Carneiro%2C%20130%2C%20Loja%20B%2C%20Ipanema%2C%20Rio%20de%20Janeiro": {
+      "label": "Virtuoso Vinho - Rua Gomes Carneiro, 130, Loja B",
+      "status": "walking",
+      "coordinates": [
+        -43.1946673,
+        -22.9844968
+      ],
+      "walking_m": 366,
+      "straight_line_m": 285
     }
   }
 }
