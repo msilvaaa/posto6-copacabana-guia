@@ -694,6 +694,16 @@
       ],
       "straight_line_m": 1104,
       "walking_m": 1251
+    },
+    "https://www.google.com/maps/search/?api=1&query=Paperone%20Pizza%2C%20Avenida%20Rainha%20Elisabeth%2C%20122%2C%20Loja%20E%2C%20Copacabana%2C%20Rio%20de%20Janeiro": {
+      "label": "Paperone Pizza - Av. Rainha Elisabeth, 122, Loja E",
+      "status": "walking",
+      "coordinates": [
+        -43.1910964,
+        -22.9848698
+      ],
+      "straight_line_m": 115,
+      "walking_m": 159
     }
   }
 }
