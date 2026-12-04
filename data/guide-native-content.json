@@ -912,6 +912,22 @@
               },
               {
                 "text": {
+                  "pt": "Brasa Columbia",
+                  "en": "Brasa Columbia",
+                  "es": "Brasa Columbia"
+                },
+                "href": "https://nabrasacolumbia.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Brasa Columbia",
+                  "en": "Brasa Columbia",
+                  "es": "Brasa Columbia"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Na%20Brasa%20Columbia%2C%20Avenida%20Atl%C3%A2ntica%2C%203092%2C%20Copacabana%2C%20Rio%20de%20Janeiro"
+              },
+              {
+                "text": {
                   "pt": "Boteco Belmonte Ipanema",
                   "en": "Boteco Belmonte Ipanema",
                   "es": "Boteco Belmonte Ipanema"
@@ -1736,6 +1752,33 @@
                   "es": "Via Sete"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Via%20Sete%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%20125%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
+              }
+            ]
+          },
+          {
+            "title": {
+              "pt": "Delírio Tropical",
+              "en": "Delírio Tropical",
+              "es": "Delírio Tropical"
+            },
+            "icon": "food",
+            "country_flag": "🇧🇷",
+            "items": [
+              {
+                "text": {
+                  "pt": "Delírio Tropical",
+                  "en": "Delírio Tropical",
+                  "es": "Delírio Tropical"
+                },
+                "href": "https://delirio.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Delírio Tropical",
+                  "en": "Delírio Tropical",
+                  "es": "Delírio Tropical"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Del%C3%ADrio%20Tropical%2C%20Rua%20Garcia%20d%27%C3%81vila%2C%2048%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
               }
             ]
           },
