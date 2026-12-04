@@ -864,6 +864,54 @@
             "items": [
               {
                 "text": {
+                  "pt": "Sindicato do Chopp",
+                  "en": "Sindicato do Chopp",
+                  "es": "Sindicato do Chopp"
+                },
+                "href": "https://www.sindicatodochopp.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "Sindicato do Chopp",
+                  "en": "Sindicato do Chopp",
+                  "es": "Sindicato do Chopp"
+                },
+                "href": "https://maps.app.goo.gl/s3nx6sdf98USQ3oe7"
+              },
+              {
+                "text": {
+                  "pt": "Braseiro Colarinho",
+                  "en": "Braseiro Colarinho",
+                  "es": "Braseiro Colarinho"
+                },
+                "href": "https://www.instagram.com/braseirocolarinho/"
+              },
+              {
+                "text": {
+                  "pt": "Braseiro Colarinho",
+                  "en": "Braseiro Colarinho",
+                  "es": "Braseiro Colarinho"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Braseiro+Colarinho+Arpoador%2C+Rua+Francisco+Otaviano%2C+30%2C+Rio+de+Janeiro+-+RJ"
+              },
+              {
+                "text": {
+                  "pt": "Boteco Boa Praça",
+                  "en": "Boteco Boa Praça",
+                  "es": "Boteco Boa Praça"
+                },
+                "href": "https://www.instagram.com/botecoboapraca?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              },
+              {
+                "text": {
+                  "pt": "Boteco Boa Praça",
+                  "en": "Boteco Boa Praça",
+                  "es": "Boteco Boa Praça"
+                },
+                "href": "https://maps.app.goo.gl/nLWZqoGuUGa5NCgU9"
+              },
+              {
+                "text": {
                   "pt": "Boteco Belmonte Ipanema",
                   "en": "Boteco Belmonte Ipanema",
                   "es": "Boteco Belmonte Ipanema"
@@ -896,38 +944,6 @@
               },
               {
                 "text": {
-                  "pt": "Boteco Boa Praça",
-                  "en": "Boteco Boa Praça",
-                  "es": "Boteco Boa Praça"
-                },
-                "href": "https://www.instagram.com/botecoboapraca?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
-              },
-              {
-                "text": {
-                  "pt": "Boteco Boa Praça",
-                  "en": "Boteco Boa Praça",
-                  "es": "Boteco Boa Praça"
-                },
-                "href": "https://maps.app.goo.gl/nLWZqoGuUGa5NCgU9"
-              },
-              {
-                "text": {
-                  "pt": "Sindicato do Chopp",
-                  "en": "Sindicato do Chopp",
-                  "es": "Sindicato do Chopp"
-                },
-                "href": "https://www.sindicatodochopp.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "Sindicato do Chopp",
-                  "en": "Sindicato do Chopp",
-                  "es": "Sindicato do Chopp"
-                },
-                "href": "https://maps.app.goo.gl/s3nx6sdf98USQ3oe7"
-              },
-              {
-                "text": {
                   "pt": "Rio Scenarium",
                   "en": "Rio Scenarium",
                   "es": "Rio Scenarium"
@@ -941,22 +957,6 @@
                   "es": "Rio Scenarium"
                 },
                 "href": "https://maps.google.com/?q=Rio+Scenarium%2C+Rua+do+Lavradio%2C+20%2C+Centro%2C+Rio+de+Janeiro%2C+RJ"
-              },
-              {
-                "text": {
-                  "pt": "Braseiro Colarinho",
-                  "en": "Braseiro Colarinho",
-                  "es": "Braseiro Colarinho"
-                },
-                "href": "https://www.instagram.com/braseirocolarinho/"
-              },
-              {
-                "text": {
-                  "pt": "Braseiro Colarinho",
-                  "en": "Braseiro Colarinho",
-                  "es": "Braseiro Colarinho"
-                },
-                "href": "https://www.google.com/maps/search/?api=1&query=Braseiro+Colarinho+Arpoador%2C+Rua+Francisco+Otaviano%2C+30%2C+Rio+de+Janeiro+-+RJ"
               }
             ],
             "hide_heading": true
@@ -987,6 +987,38 @@
               },
               {
                 "text": {
+                  "pt": "Alva Padaria Artesanal",
+                  "en": "Alva Padaria Artesanal",
+                  "es": "Alva Padaria Artesanal"
+                },
+                "href": "https://alvapadariaartesanal.com.br"
+              },
+              {
+                "text": {
+                  "pt": "Alva Padaria Artesanal",
+                  "en": "Alva Padaria Artesanal",
+                  "es": "Alva Padaria Artesanal"
+                },
+                "href": "https://maps.app.goo.gl/pQ1YUo9494iZn4rHA"
+              },
+              {
+                "text": {
+                  "pt": "ARP Bar",
+                  "en": "ARP Bar",
+                  "es": "ARP Bar"
+                },
+                "href": "https://www.instagram.com/arpbar/"
+              },
+              {
+                "text": {
+                  "pt": "ARP Bar",
+                  "en": "ARP Bar",
+                  "es": "ARP Bar"
+                },
+                "href": "https://maps.app.goo.gl/mN4KDF3foXA2Vzui7"
+              },
+              {
+                "text": {
                   "pt": "Confeitaria Colombo",
                   "en": "Confeitaria Colombo",
                   "es": "Confeitaria Colombo"
@@ -1007,22 +1039,6 @@
               },
               {
                 "text": {
-                  "pt": "Alva Padaria Artesanal",
-                  "en": "Alva Padaria Artesanal",
-                  "es": "Alva Padaria Artesanal"
-                },
-                "href": "https://alvapadariaartesanal.com.br"
-              },
-              {
-                "text": {
-                  "pt": "Alva Padaria Artesanal",
-                  "en": "Alva Padaria Artesanal",
-                  "es": "Alva Padaria Artesanal"
-                },
-                "href": "https://maps.app.goo.gl/pQ1YUo9494iZn4rHA"
-              },
-              {
-                "text": {
                   "pt": "Baked Padaria & Forneria",
                   "en": "Baked Padaria & Forneria",
                   "es": "Baked Padaria & Forneria"
@@ -1036,22 +1052,6 @@
                   "es": "Baked Padaria & Forneria"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=Baked+Padaria+%26+Forneria%2C+Rua+Visconde+de+Piraj%C3%A1%2C+183+-+Ipanema%2C+Rio+de+Janeiro+-+RJ"
-              },
-              {
-                "text": {
-                  "pt": "ARP Bar",
-                  "en": "ARP Bar",
-                  "es": "ARP Bar"
-                },
-                "href": "https://www.instagram.com/arpbar/"
-              },
-              {
-                "text": {
-                  "pt": "ARP Bar",
-                  "en": "ARP Bar",
-                  "es": "ARP Bar"
-                },
-                "href": "https://maps.app.goo.gl/mN4KDF3foXA2Vzui7"
               }
             ],
             "hide_heading": true
@@ -1066,19 +1066,19 @@
             "items": [
               {
                 "text": {
-                  "pt": "Padero",
-                  "en": "Padero",
-                  "es": "Padero"
-                },
-                "href": "https://maps.app.goo.gl/JsyH4pF57Z2rbwr57"
-              },
-              {
-                "text": {
                   "pt": "La Parisiense",
                   "en": "La Parisiense",
                   "es": "La Parisiense"
                 },
                 "href": "https://www.google.com/maps/search/?api=1&query=La+Parisiense%2C+R.+Francisco+S%C3%A1%2C+51+-+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22080-001"
+              },
+              {
+                "text": {
+                  "pt": "Padero",
+                  "en": "Padero",
+                  "es": "Padero"
+                },
+                "href": "https://maps.app.goo.gl/JsyH4pF57Z2rbwr57"
               },
               {
                 "text": {

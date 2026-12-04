@@ -328,7 +328,13 @@
     },
     "https://maps.google.com/?q=Rio+Scenarium%2C+Rua+do+Lavradio%2C+20%2C+Centro%2C+Rio+de+Janeiro%2C+RJ": {
       "label": "Rio Scenarium",
-      "status": "unresolved"
+      "coordinates": [
+        -43.1841069,
+        -22.9082987
+      ],
+      "straight_line_m": 8472,
+      "walking_m": 10432,
+      "status": "outside-walking-radius"
     },
     "https://www.google.com/maps/search/?api=1&query=Braseiro+Colarinho+Arpoador%2C+Rua+Francisco+Otaviano%2C+30%2C+Rio+de+Janeiro+-+RJ": {
       "label": "Braseiro Colarinho",
@@ -725,6 +731,16 @@
       "straight_line_m": 1785,
       "walking_m": 1958,
       "status": "outside-walking-radius"
+    },
+    "https://www.google.com/maps/search/?api=1&query=Baked+Padaria+%26+Forneria%2C+Rua+Visconde+de+Piraj%C3%A1%2C+183+-+Ipanema%2C+Rio+de+Janeiro+-+RJ": {
+      "label": "Baked Padaria & Forneria",
+      "coordinates": [
+        -43.200878,
+        -22.984545
+      ],
+      "straight_line_m": 919,
+      "walking_m": 1128,
+      "status": "walking"
     }
   }
 }
