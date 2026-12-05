@@ -270,3 +270,9 @@ body.home-page .main-html-topbar { align-items:center; gap:6px; }
 /* Identify the host contact without changing the circular button. */
 html body:is(.site-page,.home-page) .site-contact-corner:has(.whatsapp-host-caption), html[data-fluid-frame] body:is(.site-page,.home-page) .site-contact-corner:has(.whatsapp-host-caption) { bottom:calc(36px + env(safe-area-inset-bottom,0px))!important; }
 .site-contact-corner .whatsapp-host-caption { position:absolute; top:calc(100% + 4px); left:50%; transform:translateX(-50%); white-space:nowrap; font:400 10px/1.2 Arial,sans-serif; color:#0c3b34; background:#fff; border-radius:4px; padding:2px 5px; pointer-events:none; }
+
+/* Source attribution in normal flow; apartment signatures do not alter photos. */
+.guide-source-signature { text-align:center; font:400 9px/1.4 Arial,sans-serif; color:var(--guide-ink,#304541); padding:5px 12px; }
+.guide-authorship { font:400 12px/1.5 Arial,sans-serif; }
+.photo-grid a[data-photo-open], .section-photo-link:has(img[src*="/assets/apartment/"]) { position:relative; }
+.photo-grid a[data-photo-open]::after, .section-photo-link:has(img[src*="/assets/apartment/"])::after { content:"posto6copacabana.com.br"; position:absolute; bottom:8px; right:8px; padding:3px 5px; border-radius:3px; background:#0008; color:white; font:400 9px/1.2 Arial,sans-serif; pointer-events:none; }
