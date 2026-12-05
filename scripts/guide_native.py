@@ -409,7 +409,7 @@ def build_native(page, content, upgrades, photos):
         if page['image']['src'].endswith('-10.jpg'):
             parts = [*parts[:2], '<div class="information-services">' + parts[3] + parts[2] + '</div>', *parts[4:]]
         if page['image']['src'].endswith('-14.jpg'):
-            parts = ['<div class="emergency-services">' + parts[1] + parts[4] + '</div>', *parts[2:4], parts[0], sea_conditions(lang)]
+            parts = ['<div class="emergency-services">' + parts[1] + parts[4] + '</div>', parts[0], *parts[2:4], sea_conditions(lang)]
         if page['image']['src'].endswith('-04.jpg'):
             parts.append(local_clocks(lang))
         if page['image']['src'].endswith('-06.jpg'):
@@ -463,7 +463,7 @@ def build_native(page, content, upgrades, photos):
   <script src="/desktop-fit.js?v=20261203-tablet-portrait-flow"></script>
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
-  <link rel="stylesheet" href="/site-shell.css?v=20261203-tablet-portrait-flow"/>
+  <link rel="stylesheet" href="/site-shell.css?v=20261205-host-caption"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-portrait-flow"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261203-external-new-tabs" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}

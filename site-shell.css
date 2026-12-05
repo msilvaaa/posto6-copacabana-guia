@@ -266,3 +266,7 @@ body.home-page .main-html-topbar { align-items:center; gap:6px; }
  body.home-page[data-whatsapp-title] .cover-html-button[data-row="4"] { top:max(62%,472px); }
  body.home-page[data-whatsapp-title] .cover-html-button[data-row="5"] { top:max(75%,568px); }
 }
+
+/* Identify the host contact without changing the circular button. */
+body:is(.site-page,.home-page) .site-contact-corner { bottom:calc(34px + env(safe-area-inset-bottom,0px)); }
+.site-contact-corner .whatsapp-host-caption { position:absolute; top:calc(100% + 4px); left:50%; transform:translateX(-50%); white-space:nowrap; font:400 10px/1.2 Arial,sans-serif; color:#0c3b34; background:#fff; border-radius:4px; padding:2px 5px; pointer-events:none; }
