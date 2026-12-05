@@ -168,7 +168,7 @@ def wifi_access(lang, source):
 
 
 def native_rules(lang, section):
-    symbols = ['moon', 'dog', 'people', 'smoke', 'shield']
+    symbols = ['moon', 'dog', 'people', 'smoke', 'shield', 'sofa']
     intro = {'pt':'Agradeço sua adesão às regras da casa, por favor', 'en':'Thank you for following the house rules', 'es':'Gracias por respetar las normas de la casa'}[lang]
     cards = ''.join(f'<li><span class="rule-number">{i+1:02d}</span><span class="rule-symbol">{sharp_symbol(symbols[i], PATHS)}</span><p>{e(item["text"][lang])}</p></li>' for i,item in enumerate(section['items'][1:]))
     return f'<section class="native-card native-house-rules"><h2>{intro}</h2><ol class="house-rules-grid">{cards}</ol></section>'
@@ -440,17 +440,17 @@ def build_native(page, content, upgrades, photos):
     exchange_script = '\n  <script src="/exchange-rates.js?v=20261119-entry-refresh-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-10.jpg') else ''
     sun_script = '\n  <script src="/sun-times.js?v=20261123-1-short-dash-20261201" defer></script>' if page['image']['src'].endswith('-09.jpg') else ''
     sea_script = '\n  <script type="module" src="/sea-conditions.js?v=20261119-background-refresh-short-dash-20261201"></script>' if page['image']['src'].endswith(('-09.jpg','-14.jpg')) else ''
-    native_style = '20261124-activities-compact-links' if page['image']['src'].endswith('-09.jpg') else '20261123-information-reframe' if page['image']['src'].endswith(('-10.jpg','-14.jpg')) else '20261119-theme'
+    native_style = '20261205-furniture-rule' if page['image']['src'].endswith('-09.jpg') else '20261123-information-reframe' if page['image']['src'].endswith(('-10.jpg','-14.jpg')) else '20261119-theme'
     if page['image']['src'].endswith('-06.jpg'):
-        native_style = '20261127-rules-centered-single-line'
+        native_style = '20261205-furniture-rule'
     if page['image']['src'].endswith('-11.jpg'):
-        native_style = '20261127-alva-bakery'
+        native_style = '20261205-furniture-rule'
     if page['image']['src'].endswith('-04.jpg'):
-        native_style = '20261127-location-plane-animation'
+        native_style = '20261205-furniture-rule'
     if page['image']['src'].endswith('-14.jpg'):
-        native_style = '20261127-delivery-parcel-icon'
+        native_style = '20261205-furniture-rule'
     if page['image']['src'].endswith('-15.jpg'):
-        native_style = '20261125-checkout-thanks-spacing'
+        native_style = '20261205-furniture-rule'
     if page['image']['src'].endswith(('-10.jpg','-14.jpg','-09.jpg','-04.jpg')): native_style += '-captions-9px-20261130'
     native_style += '-desktop-reference-20261126'
     if page['image']['src'].endswith('-04.jpg'):
@@ -464,7 +464,7 @@ def build_native(page, content, upgrades, photos):
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
   <link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/>
-  <link rel="stylesheet" href="/native-guide.css?v=20261203-tablet-portrait-flow"/>
+  <link rel="stylesheet" href="/native-guide.css?v=20261205-furniture-rule"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261203-external-new-tabs" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
