@@ -404,6 +404,13 @@
                   "en": "Report any damage during your stay immediately.",
                   "es": "Comunica inmediatamente cualquier daño durante tu estancia."
                 }
+              },
+              {
+                "text": {
+                  "pt": "Proibido mudar a disposição dos móveis.",
+                  "en": "Do not rearrange the furniture.",
+                  "es": "Prohibido cambiar la disposición de los muebles."
+                }
               }
             ]
           },
