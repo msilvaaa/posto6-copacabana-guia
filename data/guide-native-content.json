@@ -373,7 +373,7 @@
               {
                 "text": {
                   "pt": "Respeite o silêncio entre 22h e 9h.",
-                  "en": "Observe quiet hours from 10 pm to 9 am.",
+                  "en": "Observe quiet hours from 22:00 to 09:00.",
                   "es": "Respeta el horario de silencio de 22:00 a 9:00."
                 }
               },
@@ -465,7 +465,7 @@
               {
                 "text": {
                   "pt": "Segunda a sábado: 5h à meia-noite. Domingos e feriados: 7h às 23h.",
-                  "en": "Monday–Saturday: 5 am to midnight. Sundays and holidays: 7 am–11 pm.",
+                  "en": "Monday–Saturday: 05:00 to 00:00. Sundays and holidays: 07:00–23:00.",
                   "es": "Lunes a sábado: de 5:00 a medianoche. Domingos y festivos: de 7:00 a 23:00."
                 }
               },
@@ -480,7 +480,7 @@
               {
                 "text": {
                   "pt": "Segunda a sábado: 5h à meia-noite. Domingos e feriados: 7h às 23h.",
-                  "en": "Monday–Saturday: 5 am to midnight. Sundays and holidays: 7 am–11 pm.",
+                  "en": "Monday–Saturday: 05:00 to 00:00. Sundays and holidays: 07:00–23:00.",
                   "es": "Lunes a sábado: de 5:00 a medianoche. Domingos y festivos: de 7:00 a 23:00."
                 }
               }
@@ -628,7 +628,7 @@
               {
                 "text": {
                   "pt": "Todos os dias, das 8h30 às 20h.",
-                  "en": "Daily, 8:30 am–8 pm.",
+                  "en": "Daily, 08:30–20:00.",
                   "es": "Todos los días, de 8:30 a 20:00."
                 }
               }
@@ -661,7 +661,7 @@
               {
                 "text": {
                   "pt": "Horário indicado: 8h às 22h.",
-                  "en": "Listed hours: 8 am–10 pm.",
+                  "en": "Listed hours: 08:00–22:00.",
                   "es": "Horario indicado: de 8:00 a 22:00."
                 }
               }
@@ -797,7 +797,7 @@
               {
                 "text": {
                   "pt": "Segunda a sábado: 9h–21h. Domingo: 14h–18h.",
-                  "en": "Monday–Saturday: 9 am–9 pm. Sunday: 2 pm–6 pm.",
+                  "en": "Monday–Saturday: 09:00–21:00. Sunday: 14:00–18:00.",
                   "es": "Lunes a sábado: 9:00–21:00. Domingo: 14:00–18:00."
                 }
               }
@@ -2155,7 +2155,7 @@
               {
                 "text": {
                   "pt": "Domingos: 8h–18h, exceto durante eventos importantes na cidade.",
-                  "en": "Sundays, 8 am–6 pm, except during major city events.",
+                  "en": "Sundays, 08:00–18:00, except during major city events.",
                   "es": "Domingos: 8:00–18:00, excepto durante grandes eventos en la ciudad."
                 }
               }
@@ -2295,7 +2295,7 @@
               {
                 "text": {
                   "pt": "Domingos: 8h–14h, exceto durante eventos importantes na cidade.",
-                  "en": "Sundays, 8 am–2 pm, except during major city events.",
+                  "en": "Sundays, 08:00–14:00, except during major city events.",
                   "es": "Domingos: 8:00–14:00, excepto durante grandes eventos en la ciudad."
                 }
               },
@@ -2310,7 +2310,7 @@
               {
                 "text": {
                   "pt": "Terças feiras: 8h–14h, exceto durante eventos importantes na cidade.",
-                  "en": "Tuesdays: 8 am–2 pm, except during major city events.",
+                  "en": "Tuesdays: 08:00–14:00, except during major city events.",
                   "es": "Martes: 8:00–14:00, excepto durante grandes eventos en la ciudad."
                 }
               }
