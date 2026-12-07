@@ -17,8 +17,8 @@
  function alignHeadings(){
   const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2');if(!reference)return;
   const range=document.createRange();range.selectNodeContents(reference);const x=range.getBoundingClientRect().left;
-  for(const heading of panel.querySelectorAll('.centered-stay-copy:has(.native-icon:empty) h2,.rio-holidays h2')){
-   const card=heading.closest('.native-card');heading.style.setProperty('--stay-heading-offset',Math.max(0,x-card.getBoundingClientRect().left)+'px');
+  for(const card of panel.querySelectorAll('.centered-stay-copy,.rio-holidays')){
+   card.style.setProperty('--stay-heading-offset',Math.max(0,x-card.getBoundingClientRect().left)+'px');
   }
  }
  const panel=node.closest('.native-panel');new ResizeObserver(alignHeadings).observe(panel);window.addEventListener('resize',alignHeadings);document.fonts.ready.then(alignHeadings);requestAnimationFrame(alignHeadings);
