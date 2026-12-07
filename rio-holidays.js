@@ -1,7 +1,7 @@
 (()=>{
  const node=document.querySelector('[data-rio-holidays]');if(!node)return;
  const data=JSON.parse(node.dataset.calendar),lang=document.documentElement.lang.slice(0,2),locale={pt:'pt-BR',en:'en-GB',es:'es-ES'}[lang];
- const labels={pt:{month:'Neste mês',week:'Nesta semana',empty:'',pending:'Calendário deste mês ainda não disponível.',national:'Nacional',state:'Estadual',municipal:'Municipal',federal:'Federal'},en:{month:'This month',week:'This week',empty:'',pending:'This month’s calendar is not available yet.',national:'National',state:'State',municipal:'Municipal',federal:'Federal'},es:{month:'Este mes',week:'Esta semana',empty:'',pending:'El calendario de este mes aún no está disponible.',national:'Nacional',state:'Estatal',municipal:'Municipal',federal:'Federal'}}[lang];
+ const labels={pt:{month:'Feriados em',week:'Nesta semana',empty:'',pending:'Calendário deste mês ainda não disponível.',national:'Nacional',state:'Estadual',municipal:'Municipal',federal:'Federal'},en:{month:'Public holidays in',week:'This week',empty:'',pending:'This month’s calendar is not available yet.',national:'National',state:'State',municipal:'Municipal',federal:'Federal'},es:{month:'Feriados en',week:'Esta semana',empty:'',pending:'El calendario de este mes aún no está disponible.',national:'Nacional',state:'Estatal',municipal:'Municipal',federal:'Federal'}}[lang];
  const previewMonth=document.createElement('p');previewMonth.className='holiday-month';previewMonth.hidden=true;const previewList=document.createElement('ul');previewList.dataset.holidayList='';previewList.hidden=true;node.append(previewMonth,previewList);
  const pending=document.createElement('small');node.append(pending);
  function render(){
@@ -9,7 +9,7 @@
   const start=new Date(date);start.setUTCDate(start.getUTCDate()-(start.getUTCDay()+6)%7);const end=new Date(start);end.setUTCDate(end.getUTCDate()+6);const key=d=>d.toISOString().slice(0,10);
 
   const month=iso.slice(0,7),events=data.holidays.filter(h=>h.date.startsWith(month));
-  node.querySelector('[data-holiday-month]').textContent=labels.month+' · '+new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'}).format(date);
+  node.querySelector('[data-holiday-month]').textContent=labels.month+' '+new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'}).format(date);
   const list=node.querySelector('[data-holiday-list]');list.replaceChildren();
   if(!data.prepared_for.includes(month)){node.querySelector('[data-holiday-week]').textContent=labels.pending;return;}
   fillList(list,events);
@@ -18,7 +18,7 @@
   const nextMonth=key(tomorrow).slice(0,7),showNext=nextMonth!==month&&data.prepared_for.includes(nextMonth);
   previewMonth.hidden=previewList.hidden=!showNext;previewList.replaceChildren();
   const unverified=[get('year'),...(showNext?[nextMonth.slice(0,4)]:[])].filter(year=>!data.optional_verified_years?.includes(year));pending.textContent=unverified.length?{pt:'Pontos facultativos de '+[...new Set(unverified)].join(', ')+' ainda não verificados.',en:'Optional days off for '+[...new Set(unverified)].join(', ')+' have not yet been verified.',es:'Los días opcionales de '+[...new Set(unverified)].join(', ')+' aún no se han verificado.'}[lang]:'';
-  if(showNext){previewMonth.textContent={pt:'Próximo mês',en:'Next month',es:'Próximo mes'}[lang]+' · '+new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'}).format(tomorrow);fillList(previewList,data.holidays.filter(h=>h.date.startsWith(nextMonth)));}
+  if(showNext){previewMonth.textContent=labels.month+' '+new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'}).format(tomorrow);fillList(previewList,data.holidays.filter(h=>h.date.startsWith(nextMonth)));}
   const weekly=data.holidays.filter(h=>h.date>=key(start)&&h.date<=key(end));const summary=node.querySelector('[data-holiday-week]');summary.textContent=weekly.length?labels.week+' · '+weekly.map(h=>h.name[lang]).join(' · '):labels.empty;summary.hidden=!summary.textContent;
  }
  function fillList(list,events){
