@@ -677,3 +677,5 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
 @media(min-width:1101px), (min-width:641px) and (orientation:landscape) {
  .native-panel:has(.rio-holidays) .centered-stay-copy:has(.native-icon.home>svg) .native-card-copy { padding-inline:0; }
 }
+
+.rio-holidays>.holiday-month[hidden],.rio-holidays>ul[hidden] { display:none; }
