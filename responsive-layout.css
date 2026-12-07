@@ -639,6 +639,12 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 
 
 /* Center only the requested welcome and Check-in text; retain their icon/grid positions. */
-.native-panel .centered-stay-copy h2,
+.native-panel .centered-stay-copy:has(.native-icon:empty) h2,
 .native-panel .centered-stay-copy .native-card-copy>p { text-align:center!important; }
-.native-panel .centered-stay-copy h2 { justify-content:center; }
+.native-panel .centered-stay-copy:has(.native-icon:empty) h2 { justify-content:center; }
+@media(min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html:lang(pt)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:139.046875px; width:139.046875px; }
+ html:lang(es)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:144.046875px; width:144.046875px; }
+}
+.rio-holidays li>small { margin:0 0 6px; }
+.rio-holidays .holiday-week[hidden] { display:none; }
