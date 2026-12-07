@@ -244,9 +244,6 @@ def build_native(page, content, upgrades, photos):
             if page['image']['src'].endswith('-06.jpg') and section_index==0:
                 parts.append(native_rules(lang, section))
                 continue
-            if page['image']['src'].endswith('-03.jpg') and section_index==2:
-                from rio_holidays import render as holidays
-                parts.append(holidays(lang))
             if section.get('heading_only'):
                 parts.append(f'<section class="native-card restaurant-category" style="margin-top:24px"><h2 style="font:600 16px/1.4 Arial,sans-serif">{e(section["title"][lang])} <span aria-hidden="true" style="font-size:20px;vertical-align:middle">🍦</span></h2></section>')
                 continue
@@ -413,6 +410,9 @@ def build_native(page, content, upgrades, photos):
             parts = [*parts[:2], '<div class="information-services">' + parts[3] + parts[2] + '</div>', *parts[4:]]
         if page['image']['src'].endswith('-14.jpg'):
             parts = ['<div class="emergency-services">' + parts[1] + parts[4] + '</div>', parts[0], *parts[2:4], sea_conditions(lang)]
+        if page['image']['src'].endswith('-03.jpg'):
+            from rio_holidays import render as holidays
+            parts.append(holidays(lang))
         if page['image']['src'].endswith('-04.jpg'):
             parts.append(local_clocks(lang))
         if page['image']['src'].endswith('-06.jpg'):
@@ -475,7 +475,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261207-holidays"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261207-checkin-restored"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
