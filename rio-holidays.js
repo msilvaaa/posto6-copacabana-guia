@@ -14,5 +14,13 @@
   for(const event of events){const li=document.createElement('li');const extra=event.kind==='optional'?({pt:' · Ponto facultativo',en:' · Optional day off',es:' · Día opcional'}[lang]+(event.hours==='after13'?{pt:' após as 13h',en:' after 1 pm',es:' después de las 13h'}[lang]:event.hours==='until14'?{pt:' até as 14h',en:' until 2 pm',es:' hasta las 14h'}[lang]:'')):'';li.textContent=event.date.slice(8,10)+'/'+event.date.slice(5,7)+' · '+event.name[lang]+(event.scope==='federal'?'':' · '+labels[event.scope]);if(extra){const detail=document.createElement('small');detail.textContent=extra.replace(/^ · /,'');li.append(detail);}list.append(li);}
   const weekly=data.holidays.filter(h=>h.date>=key(start)&&h.date<=key(end));const summary=node.querySelector('[data-holiday-week]');summary.textContent=weekly.length?labels.week+' · '+weekly.map(h=>h.name[lang]).join(' · '):labels.empty;summary.hidden=!summary.textContent;
  }
+ function alignHeadings(){
+  const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2');if(!reference)return;
+  const range=document.createRange();range.selectNodeContents(reference);const x=range.getBoundingClientRect().left;
+  for(const heading of panel.querySelectorAll('.centered-stay-copy:has(.native-icon:empty) h2,.rio-holidays h2')){
+   const card=heading.closest('.native-card');heading.style.setProperty('--stay-heading-offset',Math.max(0,x-card.getBoundingClientRect().left)+'px');
+  }
+ }
+ const panel=node.closest('.native-panel');new ResizeObserver(alignHeadings).observe(panel);window.addEventListener('resize',alignHeadings);document.fonts.ready.then(alignHeadings);requestAnimationFrame(alignHeadings);
  render();setInterval(render,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
 })();
