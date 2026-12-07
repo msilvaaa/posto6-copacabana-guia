@@ -61,7 +61,7 @@ def with_toolbar_navigation(source, path=None):
     result = result.replace('</details></dialog>', notice(lang) + '</details></dialog>')
     result = result.replace('</body>', '<footer class="guide-source-signature">Posto6 Copacabana · posto6copacabana.com.br</footer></body>')
     if 'data-rio-holidays' in result:
-        result=result.replace('</head>','<script defer src="/rio-holidays.js?v=20261207-federal-optional"></script></head>')
+        result=result.replace('</head>','<script defer src="/rio-holidays.js?v=20261207-empty-month"></script></head>')
     if 'centered-stay-copy' in result and 'data-rio-holidays' not in result:
         result=result.replace('</head>','<script defer src="/welcome-alignment.js?v=20261207-subtitle-axis"></script></head>')
     result=result.replace('</head>',f'<meta name="posto6-release" content="{release_id()}"/><script defer src="/site-update.js?v=20261207-auto-refresh"></script></head>')
