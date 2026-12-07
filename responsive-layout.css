@@ -696,3 +696,7 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
 .native-panel:not(:has(.rio-holidays)) .centered-stay-copy:has(.native-icon:empty) { display:block; }
 .native-panel:not(:has(.rio-holidays)) .centered-stay-copy:has(.native-icon:empty) .native-card-heading { display:block; }
 .native-panel:not(:has(.rio-holidays)) .centered-stay-copy:has(.native-icon:empty) :is(h2,.native-card-copy) { box-sizing:border-box; width:100%; padding-inline:var(--welcome-text-offset,88px) 0; }
+/* Equal spacing between holiday entries, including entries without a detail line. */
+.native-panel .rio-holidays [data-holiday-list]:not([hidden]) { display:grid; row-gap:6px; }
+.native-panel .rio-holidays [data-holiday-list]>li,
+.native-panel .rio-holidays [data-holiday-list]>li>small { margin:0; }
