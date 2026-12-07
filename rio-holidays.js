@@ -24,13 +24,13 @@
  function fillList(list,events){
   if(!events.length){const li=document.createElement('li');li.textContent={pt:'Nenhum feriado confirmado neste mês.',en:'No confirmed public holiday this month.',es:'Ningún feriado confirmado este mes.'}[lang];list.append(li);return;}
 
-  for(const event of events){const li=document.createElement('li');const extra=event.kind==='optional'?((event.scope==='federal'?{pt:' · Ponto facultativo federal',en:' · Federal optional day off',es:' · Día opcional federal'}:{pt:' · Ponto facultativo',en:' · Optional day off',es:' · Día opcional'})[lang]+(event.hours==='after13'?{pt:' após as 13h',en:' after 1 pm',es:' después de las 13h'}[lang]:event.hours==='until14'?{pt:' até as 14h',en:' until 2 pm',es:' hasta las 14h'}[lang]:'')):'';li.textContent=event.date.slice(8,10)+'/'+event.date.slice(5,7)+' · '+event.name[lang]+(event.scope==='federal'?'':' · '+labels[event.scope]);if(extra){const detail=document.createElement('small');detail.textContent=extra.replace(/^ · /,'');li.append(detail);}list.append(li);}
+  for(const event of events){const li=document.createElement('li');const extra=event.kind==='optional'?((event.scope==='federal'?{pt:' · Ponto facultativo nacional',en:' · National optional day off',es:' · Día opcional nacional'}:{pt:' · Ponto facultativo',en:' · Optional day off',es:' · Día opcional'})[lang]+(event.hours==='after13'?{pt:' após as 13h',en:' after 1 pm',es:' después de las 13h'}[lang]:event.hours==='until14'?{pt:' até as 14h',en:' until 2 pm',es:' hasta las 14h'}[lang]:'')):'';li.textContent=event.date.slice(8,10)+'/'+event.date.slice(5,7)+' · '+event.name[lang]+(event.scope==='federal'?'':' · '+labels[event.scope]);if(extra){const detail=document.createElement('small');detail.textContent=extra.replace(/^ · /,'');li.append(detail);}list.append(li);}
  }
  function alignHeadings(){
   const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2');if(!reference)return;
   const range=document.createRange();range.selectNodeContents(reference);const x=range.getBoundingClientRect().left;
   for(const card of panel.querySelectorAll('.centered-stay-copy,.rio-holidays')){
-   card.style.setProperty('--stay-heading-offset',Math.max(0,x-card.getBoundingClientRect().left)+'px');
+   card.style.setProperty('--stay-heading-offset',Math.max(0,(x-card.getBoundingClientRect().left)*card.offsetWidth/card.getBoundingClientRect().width)+'px');
   }
  }
  const panel=node.closest('.native-panel');new ResizeObserver(alignHeadings).observe(panel);window.addEventListener('resize',alignHeadings);document.fonts.ready.then(alignHeadings);requestAnimationFrame(alignHeadings);
