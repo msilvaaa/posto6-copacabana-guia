@@ -1,0 +1,63 @@
+{
+  "years": {
+    "2026": {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
+      "entries": [
+        {
+          "date": "2026-02-16",
+          "name": "Carnaval",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-02-17",
+          "name": "Carnaval",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-02-18",
+          "name": "Quarta-Feira de Cinzas",
+          "hours": "until14",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-04-20",
+          "name": "Ponto facultativo",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-06-04",
+          "name": "Corpus Christi",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-06-05",
+          "name": "Ponto facultativo",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-10-28",
+          "name": "Dia do Servidor Público federal",
+          "hours": "all-day",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Véspera do Natal",
+          "hours": "after13",
+          "scope": "federal"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "Véspera do Ano Novo",
+          "hours": "after13",
+          "scope": "federal"
+        }
+      ]
+    }
+  }
+}

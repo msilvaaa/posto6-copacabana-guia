@@ -1,4 +1,7 @@
 {
+  "optional_verified_years": [
+    "2026"
+  ],
   "timezone": "America/Sao_Paulo",
   "prepared_for": [
     "2026-12",
@@ -7,6 +10,17 @@
   "prepared_on": "2026-12-07",
   "holidays": [
     {
+      "date": "2026-12-24",
+      "name": {
+        "pt": "Véspera do Natal",
+        "en": "Optional public-service closure",
+        "es": "Día de cierre administrativo opcional"
+      },
+      "hours": "after13",
+      "scope": "federal",
+      "kind": "optional"
+    },
+    {
       "date": "2026-12-25",
       "name": {
         "pt": "Natal",
@@ -14,6 +28,17 @@
         "es": "Navidad"
       },
       "scope": "national"
+    },
+    {
+      "date": "2026-12-31",
+      "name": {
+        "pt": "Véspera do Ano Novo",
+        "en": "Optional public-service closure",
+        "es": "Día de cierre administrativo opcional"
+      },
+      "hours": "after13",
+      "scope": "federal",
+      "kind": "optional"
     },
     {
       "date": "2027-01-01",
