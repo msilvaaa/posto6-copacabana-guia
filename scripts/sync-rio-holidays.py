@@ -21,8 +21,17 @@ def build(today):
  current=today.replace(day=1);following=(current+timedelta(days=32)).replace(day=1)
  months=[current.strftime('%Y-%m'),following.strftime('%Y-%m')]
  events=[h for y in {current.year,following.year} for h in holidays(y) if h['date'][:7] in months]
- return {'timezone':'America/Sao_Paulo','prepared_for':months,'prepared_on':today.isoformat(),'holidays':sorted(events,key=lambda h:h['date']),'scope':'national-rj-state-and-rio-city','sources':[{'label':'Lei federal 662/1949 e alterações (feriados nacionais)','url':'https://www.planalto.gov.br/ccivil_03/leis/l0662.htm'},{'label':'Lei federal 6.802/1980 (12 de outubro)','url':'https://www.planalto.gov.br/ccivil_03/leis/l6802.htm'},{'label':'Lei federal 14.759/2023 (20 de novembro)','url':'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm'},{'label':'RJ: Leis estaduais 5.243/2008 (terça de Carnaval) e 5.198/2008 (São Jorge)','url':'https://www.alerj.rj.gov.br/'},{'label':'Calendário de feriados do Município do Rio de Janeiro (São Sebastião, Sexta-feira Santa e Corpus Christi)','url':'https://prefeitura.rio/'}]}
+ from optional_days import ROOT as OPTIONAL_ROOT
+ optional=json.loads((OPTIONAL_ROOT/'data/rio-optional-days.json').read_text()) if (OPTIONAL_ROOT/'data/rio-optional-days.json').exists() else {'years':{}}
+ dates={h['date'] for h in events}
+ for year in {current.year,following.year}:
+  for item in optional['years'].get(str(year),{}).get('entries',[]):
+   if item['date'][:7] in months and item['date'] not in dates:events.append({**item,'kind':'optional','name':{'pt':item['name'],'en':'Optional public-service closure','es':'Día de cierre administrativo opcional'}})
+ return {'optional_verified_years':sorted(optional['years']),'timezone':'America/Sao_Paulo','prepared_for':months,'prepared_on':today.isoformat(),'holidays':sorted(events,key=lambda h:h['date']),'scope':'national-rj-state-and-rio-city','sources':[{'label':'Lei federal 662/1949 e alterações (feriados nacionais)','url':'https://www.planalto.gov.br/ccivil_03/leis/l0662.htm'},{'label':'Lei federal 6.802/1980 (12 de outubro)','url':'https://www.planalto.gov.br/ccivil_03/leis/l6802.htm'},{'label':'Lei federal 14.759/2023 (20 de novembro)','url':'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm'},{'label':'RJ: Leis estaduais 5.243/2008 (terça de Carnaval) e 5.198/2008 (São Jorge)','url':'https://www.alerj.rj.gov.br/'},{'label':'Calendário de feriados do Município do Rio de Janeiro (São Sebastião, Sexta-feira Santa e Corpus Christi)','url':'https://prefeitura.rio/'}]}
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--date');args=parser.parse_args();today=date.fromisoformat(args.date) if args.date else datetime.now(ZoneInfo('America/Sao_Paulo')).date();p=ROOT/'data/rio-holidays.json';new=build(today)
+ parser=argparse.ArgumentParser();parser.add_argument('--date');args=parser.parse_args();today=date.fromisoformat(args.date) if args.date else datetime.now(ZoneInfo('America/Sao_Paulo')).date();p=ROOT/'data/rio-holidays.json'
+ from optional_days import refresh
+ refresh({today.year,(today.replace(day=1)+timedelta(days=32)).year})
+ new=build(today)
  if p.exists() and json.loads(p.read_text()).get('prepared_for')==new['prepared_for']:new['prepared_on']=json.loads(p.read_text())['prepared_on']
  p.write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n')
