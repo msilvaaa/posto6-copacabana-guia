@@ -700,3 +700,17 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
 .native-panel .rio-holidays [data-holiday-list]:not([hidden]) { display:grid; row-gap:6px; }
 .native-panel .rio-holidays [data-holiday-list]>li,
 .native-panel .rio-holidays [data-holiday-list]>li>small { margin:0; }
+
+/* Restore the phone Check-in reading pattern without affecting larger screens. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy .native-card-copy {
+  padding-inline:0; width:100%; margin-inline:auto!important;
+ }
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy h2,
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy .native-card-copy>p,
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .rio-holidays :is(h2,p,li,small) { text-align:center!important; }
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy h2,
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .rio-holidays h2,
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline:0; }
+ html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy .native-card-heading>h2 { flex:0 1 auto; width:auto; }
+}
