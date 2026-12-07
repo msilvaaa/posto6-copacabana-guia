@@ -23,9 +23,18 @@
         "es": "Año Nuevo"
       },
       "scope": "national"
+    },
+    {
+      "date": "2027-01-20",
+      "name": {
+        "pt": "São Sebastião",
+        "en": "Saint Sebastian’s Day",
+        "es": "San Sebastián"
+      },
+      "scope": "municipal"
     }
   ],
-  "scope": "national-and-rj-state-only",
+  "scope": "national-rj-state-and-rio-city",
   "sources": [
     {
       "label": "Lei federal 662/1949 e alterações (feriados nacionais)",
@@ -42,6 +51,10 @@
     {
       "label": "RJ: Leis estaduais 5.243/2008 (terça de Carnaval) e 5.198/2008 (São Jorge)",
       "url": "https://www.alerj.rj.gov.br/"
+    },
+    {
+      "label": "Calendário de feriados do Município do Rio de Janeiro (São Sebastião, Sexta-feira Santa e Corpus Christi)",
+      "url": "https://prefeitura.rio/"
     }
   ]
 }
