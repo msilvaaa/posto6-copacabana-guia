@@ -714,3 +714,9 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
  html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline:0; }
  html[data-fluid-frame] body.site-page .checkin-chapter .native-panel .centered-stay-copy .native-card-heading>h2 { flex:0 1 auto; width:auto; }
 }
+/* Both phone Activities topics share one centered holiday block. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.site-page .activities-chapter .native-panel .rio-holidays :is(h2,p,li,small) { text-align:center!important; }
+ html[data-fluid-frame] body.site-page .activities-chapter .native-panel .rio-holidays h2,
+ html[data-fluid-frame] body.site-page .activities-chapter .native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline:0; }
+}
