@@ -5,4 +5,4 @@ LABELS={'pt':('Feriados','Neste mês','Nesta semana','Nenhum feriado confirmado 
 def render(lang):
  d=json.loads((Path(__file__).resolve().parents[1]/'data/rio-holidays.json').read_text());title,month,week,empty,note,pending=LABELS[lang]
  payload=escape(json.dumps(d,ensure_ascii=False),quote=True)
- return f'<section class="native-card rio-holidays" data-rio-holidays data-calendar="{payload}"><h2>{title}</h2><p class="holiday-month" data-holiday-month></p><ul data-holiday-list></ul><p class="holiday-week" data-holiday-week></p><small>{note}</small><noscript><p>{pending}</p></noscript></section>'
+ return f'<section class="native-card rio-holidays" data-rio-holidays data-calendar="{payload}"><h2>{title}</h2><p class="holiday-month" data-holiday-month></p><ul data-holiday-list></ul><p class="holiday-week" data-holiday-week></p><noscript><p>{pending}</p></noscript></section>'
