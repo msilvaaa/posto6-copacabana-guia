@@ -1,0 +1,12 @@
+import unittest,runpy
+from datetime import date
+from pathlib import Path
+m=runpy.run_path(str(Path(__file__).resolve().parents[1]/'scripts/sync-rio-holidays.py'))
+class Holidays(unittest.TestCase):
+ def test_year_rollover(self):
+  d=m['build'](date(2026,12,25));self.assertEqual(d['prepared_for'],['2026-12','2027-01']);self.assertEqual([h['date'] for h in d['holidays']],['2026-12-25','2027-01-01'])
+ def test_carnival(self):
+  self.assertIn('2027-02-09',[h['date'] for h in m['holidays'](2027)])
+ def test_state_and_national_deduplication(self):
+  h=m['holidays'](2026);self.assertEqual(len(h),len({e['date'] for e in h}));self.assertIn('2026-04-23',[e['date'] for e in h]);self.assertIn('2026-11-20',[e['date'] for e in h])
+if __name__=='__main__':unittest.main()

@@ -48,4 +48,6 @@ def with_toolbar_navigation(source, path=None):
     result = result.replace('</head>', '<meta name="author" content="Posto6 Copacabana"/><meta name="copyright" content="Posto6 Copacabana — conteúdo próprio; terceiros conforme créditos e licenças"/></head>')
     result = result.replace('</details></dialog>', notice(lang) + '</details></dialog>')
     result = result.replace('</body>', '<footer class="guide-source-signature">Posto6 Copacabana · posto6copacabana.com.br</footer></body>')
+    if 'data-rio-holidays' in result:
+        result=result.replace('</head>','<script defer src="/rio-holidays.js?v=20261207-monthly"></script></head>')
     return result
