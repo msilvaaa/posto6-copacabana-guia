@@ -3,8 +3,20 @@ import re
 from urllib.parse import urlparse
 from pathlib import Path
 import json
+import hashlib
+from functools import lru_cache
 from activities_topics import parse
 from content_layout import with_centered_content
+
+
+@lru_cache(maxsize=1)
+def release_id():
+    root=Path(__file__).resolve().parents[1]
+    files=[*root.glob('*.js'),*root.glob('*.css'),*root.glob('scripts/*.py'),*root.glob('data/*.json'),*root.glob('templates/*.html')]
+    digest=hashlib.sha256()
+    for file in sorted(files):
+        digest.update(str(file.relative_to(root)).encode());digest.update(file.read_bytes())
+    return digest.hexdigest()[:16]
 
 
 def with_toolbar_navigation(source, path=None):
@@ -52,4 +64,5 @@ def with_toolbar_navigation(source, path=None):
         result=result.replace('</head>','<script defer src="/rio-holidays.js?v=20261207-federal-optional"></script></head>')
     if 'centered-stay-copy' in result and 'data-rio-holidays' not in result:
         result=result.replace('</head>','<script defer src="/welcome-alignment.js?v=20261207-subtitle-axis"></script></head>')
+    result=result.replace('</head>',f'<meta name="posto6-release" content="{release_id()}"/><script defer src="/site-update.js?v=20261207-auto-refresh"></script></head>')
     return result

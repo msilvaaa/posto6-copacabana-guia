@@ -33,7 +33,8 @@ def build():
   f=ROOT/unquote(urlsplit(url).path).lstrip('/')
   if f.is_dir():f=f/'index.html'
   hashes[url]=hashlib.sha256(f.read_bytes()).hexdigest()[:16]
- out={'version':digest.hexdigest()[:16],'languages':result,'hashes':hashes}
+ release=re.search(r'<meta name="posto6-release" content="([^"]+)"', (ROOT/'pt/checkin/index.html').read_text())
+ out={'version':digest.hexdigest()[:16],'release':release[1] if release else None,'languages':result,'hashes':hashes}
  (ROOT/'offline-resources.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
  print('Offline resources:',{k:len(v) for k,v in result.items()})
 if __name__=='__main__':build()

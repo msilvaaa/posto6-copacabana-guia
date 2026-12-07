@@ -50,11 +50,13 @@ self.addEventListener('fetch',event=>{
  if(request.method!=='GET'||url.origin!==self.location.origin)return;
  if(['/sw.js','/offline-resources.json'].includes(url.pathname))return;
  if(url.pathname.startsWith('/api/'))return; // Never persist or replay traffic consultation mutations.
+ if(request.headers.get('X-Posto6-Update')==='1')return;
  if(request.mode==='navigate')event.respondWith((async()=>{
-  try{return await fetch(request);}catch(_){
+  try{return await fetch(request,{cache:'no-store'});}catch(_){
    let hit=await stored(request);if(!hit&&url.pathname==='/'){const meta=await caches.open(META);const last=await meta.match('/offline-last-language');hit=await caches.match('/'+(last?await last.text():'pt')+'/');}if(hit)return hit;
    return new Response('<!doctype html><meta charset="utf-8"><p>Esta página ainda não foi salva. Conecte-se para baixar o guia. / Connect to save this guide. / Conéctate para guardar la guía.</p>',{status:503,headers:{'content-type':'text/html; charset=utf-8'}});
   }
  })());
+ else if(/\.(?:css|js)$/.test(url.pathname))event.respondWith((async()=>{try{const response=await fetch(request,{cache:'no-cache'});if(response.ok)return response;}catch(_){}const hit=await stored(request);return hit||fetch(request);})());
  else event.respondWith((async()=>{const hit=await stored(request);return hit||fetch(request);})());
 });
