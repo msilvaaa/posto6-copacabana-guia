@@ -661,3 +661,19 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 @media(min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] .native-panel .rio-holidays :is(.holiday-month,[data-holiday-list],[data-holiday-list] li,[data-holiday-list] li>small) { font-size:16px; }
 }
+
+/* Check-in copy starts on its subtitle axis, as Parking does. */
+.native-panel:has(.rio-holidays) .centered-stay-copy .native-card-copy {
+ box-sizing:border-box; width:100%; padding-inline:var(--stay-heading-offset,88px) 0; margin-inline:0!important;
+}
+.native-panel:has(.rio-holidays) .centered-stay-copy .native-card-copy>p,
+html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small),
+.native-panel .rio-holidays :is(p,li,small) { text-align:left!important; }
+.native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline-start:var(--stay-heading-offset,88px); }
+.native-panel .rio-holidays [data-holiday-list] li>small { font-size:12px; line-height:1.4; }
+@media(max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html[data-fluid-frame] .native-panel .rio-holidays [data-holiday-list] li>small { font-size:11px; line-height:1.4; }
+}
+@media(min-width:1101px), (min-width:641px) and (orientation:landscape) {
+ .native-panel:has(.rio-holidays) .centered-stay-copy:has(.native-icon.home>svg) .native-card-copy { padding-inline:0; }
+}
