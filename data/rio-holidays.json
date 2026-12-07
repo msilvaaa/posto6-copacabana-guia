@@ -1,0 +1,47 @@
+{
+  "timezone": "America/Sao_Paulo",
+  "prepared_for": [
+    "2026-12",
+    "2027-01"
+  ],
+  "prepared_on": "2026-12-07",
+  "holidays": [
+    {
+      "date": "2026-12-25",
+      "name": {
+        "pt": "Natal",
+        "en": "Christmas",
+        "es": "Navidad"
+      },
+      "scope": "national"
+    },
+    {
+      "date": "2027-01-01",
+      "name": {
+        "pt": "Confraternização Universal",
+        "en": "New Year’s Day",
+        "es": "Año Nuevo"
+      },
+      "scope": "national"
+    }
+  ],
+  "scope": "national-and-rj-state-only",
+  "sources": [
+    {
+      "label": "Lei federal 662/1949 e alterações (feriados nacionais)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm"
+    },
+    {
+      "label": "Lei federal 6.802/1980 (12 de outubro)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+    },
+    {
+      "label": "Lei federal 14.759/2023 (20 de novembro)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+    },
+    {
+      "label": "RJ: Leis estaduais 5.243/2008 (terça de Carnaval) e 5.198/2008 (São Jorge)",
+      "url": "https://www.alerj.rj.gov.br/"
+    }
+  ]
+}

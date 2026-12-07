@@ -1,0 +1,16 @@
+(()=>{
+ const node=document.querySelector('[data-rio-holidays]');if(!node)return;
+ const data=JSON.parse(node.dataset.calendar),lang=document.documentElement.lang.slice(0,2),locale={pt:'pt-BR',en:'en-GB',es:'es-ES'}[lang];
+ const labels={pt:{month:'Neste mês',week:'Nesta semana',empty:'Nenhum feriado confirmado nesta semana.',pending:'Calendário deste mês ainda não disponível.',national:'Nacional',state:'Estadual'},en:{month:'This month',week:'This week',empty:'No confirmed public holiday this week.',pending:'This month’s calendar is not available yet.',national:'National',state:'State'},es:{month:'Este mes',week:'Esta semana',empty:'Ningún feriado confirmado esta semana.',pending:'El calendario de este mes aún no está disponible.',national:'Nacional',state:'Estatal'}}[lang];
+ function render(){
+  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:data.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const get=t=>parts.find(p=>p.type===t).value;const iso=get('year')+'-'+get('month')+'-'+get('day');const date=new Date(iso+'T12:00:00Z');
+  const start=new Date(date);start.setUTCDate(start.getUTCDate()-(start.getUTCDay()+6)%7);const end=new Date(start);end.setUTCDate(end.getUTCDate()+6);const key=d=>d.toISOString().slice(0,10);
+  const month=iso.slice(0,7),events=data.holidays.filter(h=>h.date.startsWith(month));
+  node.querySelector('[data-holiday-month]').textContent=labels.month+' · '+new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'}).format(date);
+  const list=node.querySelector('[data-holiday-list]');list.replaceChildren();
+  if(!data.prepared_for.includes(month)){node.querySelector('[data-holiday-week]').textContent=labels.pending;return;}
+  for(const event of events){const li=document.createElement('li');li.textContent=event.date.slice(8,10)+'/'+event.date.slice(5,7)+' · '+event.name[lang]+' · '+labels[event.scope];list.append(li);}
+  const weekly=data.holidays.filter(h=>h.date>=key(start)&&h.date<=key(end));node.querySelector('[data-holiday-week]').textContent=weekly.length?labels.week+' · '+weekly.map(h=>h.name[lang]).join(' · '):labels.empty;
+ }
+ render();setInterval(render,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
+})();

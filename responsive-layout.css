@@ -629,3 +629,13 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] body.site-page .activities-chapter .native-card:has(.bike-links,.fort-links) .native-card-copy>p.native-description { display:block; padding-inline:0; margin:4px auto 6px; text-align:center; }
  html[data-fluid-frame] body.site-page .activities-chapter .bike-links { display:block; width:fit-content; max-width:100%; margin-inline:auto; }
 }
+
+/* Welcome copy and the compact monthly holiday list. */
+.native-card:has(h2):has(.native-icon.home) .native-card-copy>p { text-align:center!important; }
+.rio-holidays { text-align:center; }
+.rio-holidays h2 { text-align:center; }
+.rio-holidays ul { list-style:none; padding:0; margin:6px 0; font:400 12px/1.5 Arial,sans-serif; }
+.rio-holidays .holiday-month { font:400 11px/1.4 Arial,sans-serif; text-align:center; }
+.rio-holidays .holiday-week,.rio-holidays small { display:block; font:400 9px/1.35 Arial,sans-serif; text-align:center; margin:4px 0; }
+
+.native-card:has(.native-icon.home)>.native-card-heading h2 { text-align:center!important; justify-content:center; }
