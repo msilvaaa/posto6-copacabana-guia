@@ -372,7 +372,7 @@ def build_native(page, content, upgrades, photos):
                     art=icon_3d(name)
                 elif page['image']['src'].endswith('-13.jpg') and index==0 and section['title']['pt']=='Lojas Americanas':
                     art=''
-            if (page['image']['src'].endswith('-02.jpg') and section_index==0) or (page['image']['src'].endswith('-03.jpg') and section['title']['pt']=='Sua estadia no Rio'):
+            if (page['image']['src'].endswith('-02.jpg') and section_index==0) or (page['image']['src'].endswith('-03.jpg') and section['title']['pt']=='Sua estadia no Rio de Janeiro'):
                 art=''
             if page['image']['src'].endswith('-04.jpg') and section_index==1:
                 art=''
@@ -396,6 +396,7 @@ def build_native(page, content, upgrades, photos):
                 heading = f'<div class="native-heading-text">{heading}{weather}</div>'
             airport = page['image']['src'].endswith('-04.jpg') and section_index==2
             card_class = ' airport-card' if airport else ''
+            if section['title']['pt']=='Sua estadia no Rio de Janeiro' or (page['image']['src'].endswith('-03.jpg') and section['title']['pt']=='Check-in'): card_class += ' centered-stay-copy'
             if page['image']['src'].endswith('-11.jpg'): card_class += ' uniform-venue-labels'
             if page['image']['src'].endswith('-11.jpg') and section['title']['pt']=='Café da manhã': card_class += ' single-line-venue-links'
             icon_markup = f'<span class="native-icon original-illustration {e(name)}">{art}</span>'
@@ -475,7 +476,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261207-checkin-restored"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261207-stay-centered"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
