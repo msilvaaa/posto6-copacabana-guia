@@ -97,6 +97,8 @@ def render(source,lang,index=0,preview=False):
  sun_column=Node('div',{'class':'activities-sun-column'});sun_column.add(sun);wrapper.add(sun_column)
  panel.insert(position+1,wrapper)
  panel.insert(position+2,panels[0]);panel.insert(position+3,panels[1])
+ from rio_holidays import render as holidays
+ panel.insert(position+4,fragment(holidays(lang)))
  for flag in doc.all(lambda n:n.tag=='a' and n.has('guide-flag')):
   code=flag.attrs['href'].strip('/').split('/')[0];flag.attrs['href']=url(code,index,preview)
   for topic in [0,1]:flag.attrs[f'data-activities-path-{topic}']=url(code,topic,preview)

@@ -27,12 +27,13 @@
   for(const event of events){const li=document.createElement('li');const extra=event.kind==='optional'?((event.scope==='federal'?{pt:' · Ponto facultativo nacional',en:' · National optional day off',es:' · Día opcional nacional'}:{pt:' · Ponto facultativo',en:' · Optional day off',es:' · Día opcional'})[lang]+(event.hours==='after13'?{pt:' após as 13h',en:' after 13:00',es:' después de las 13h'}[lang]:event.hours==='until14'?{pt:' até as 14h',en:' until 14:00',es:' hasta las 14h'}[lang]:'')):'';li.textContent=event.date.slice(8,10)+'/'+event.date.slice(5,7)+' · '+event.name[lang]+(event.scope==='federal'?'':' · '+labels[event.scope]);if(extra){const detail=document.createElement('small');detail.textContent=extra.replace(/^ · /,'');li.append(detail);}list.append(li);}
  }
  function alignHeadings(){
-  const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2');if(!reference)return;
+  const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2')||panel.querySelector('.activities-topic-panel:not([hidden]) .native-card h2');if(!reference)return;
   const range=document.createRange();range.selectNodeContents(reference);const x=range.getBoundingClientRect().left;
   for(const card of panel.querySelectorAll('.centered-stay-copy,.rio-holidays')){
    card.style.setProperty('--stay-heading-offset',Math.max(0,(x-card.getBoundingClientRect().left)*card.offsetWidth/card.getBoundingClientRect().width)+'px');
   }
  }
+ for(const topic of document.querySelectorAll('.activities-topic-panel'))new MutationObserver(()=>requestAnimationFrame(alignHeadings)).observe(topic,{attributes:true,attributeFilter:['hidden']});
  const panel=node.closest('.native-panel');new ResizeObserver(alignHeadings).observe(panel);window.addEventListener('resize',alignHeadings);document.fonts.ready.then(alignHeadings);requestAnimationFrame(alignHeadings);
  render();setInterval(render,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
 })();
