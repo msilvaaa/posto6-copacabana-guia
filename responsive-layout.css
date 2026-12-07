@@ -648,3 +648,8 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
 }
 .rio-holidays li>small { margin:0 0 6px; }
 .rio-holidays .holiday-week[hidden] { display:none; }
+
+/* The three subtitles share Parking's text axis; body copy keeps its centering. */
+.native-panel:has(.rio-holidays) .centered-stay-copy:has(.native-icon:empty) .native-card-heading { display:block; }
+.native-panel:has(.rio-holidays) .centered-stay-copy:has(.native-icon:empty) h2,
+.native-panel .rio-holidays h2 { text-align:left!important; padding-inline-start:var(--stay-heading-offset,88px); width:auto; }
