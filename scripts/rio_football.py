@@ -10,7 +10,7 @@ def render(lang):
  data=json.loads((ROOT/'data/rio-football.json').read_text());zone=ZoneInfo(data['timezone'])
  title,period,none,tbd,updated,note={
   'pt':('Jogos da semana','Próximos 7 dias','Nenhum jogo confirmado nesta semana.','Horário a confirmar','Consulta','Horários de Brasília. Consulta ao abrir e a cada minuto. Agenda salva às segundas e quintas, às 7h. A programação pode mudar.'),
-  'en':('Weekly matches','Next 7 days','No confirmed match this week.','Time to be confirmed','Checked','Brasília time. Checked on opening and every minute. Schedule saved Mondays and Thursdays at 7 am. Fixtures may change.'),
+  'en':('Weekly matches','Next 7 days','No confirmed match this week.','Time to be confirmed','Checked','Brasília time. Checked on opening and every minute. Schedule saved Mondays and Thursdays at 07:00. Fixtures may change.'),
   'es':('Partidos de la semana','Próximos 7 días','Ningún partido confirmado esta semana.','Horario por confirmar','Consulta','Hora de Brasilia. Consulta al abrir y cada minuto. Agenda guardada los lunes y jueves a las 7 h. La programación puede cambiar.')
  }[lang]
  weekdays={'pt':['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'],'en':['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],'es':['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']}[lang]
