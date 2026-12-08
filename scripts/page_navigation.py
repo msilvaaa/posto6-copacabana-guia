@@ -66,5 +66,5 @@ def with_toolbar_navigation(source, path=None):
         result=result.replace('</head>','<script defer src="/welcome-alignment.js?v=20261207-subtitle-axis"></script></head>')
     result=result.replace('</head>',f'<meta name="posto6-release" content="{release_id()}"/><script defer src="/site-update.js?v=20261207-auto-refresh"></script></head>')
     if 'home-cover-hero' in result:
-        result=result.replace('</head>','<link rel="stylesheet" href="/tablet-home.css?v=20261208-header-align"/></head>')
+        result=result.replace('</head>','<link rel="stylesheet" href="/tablet-home.css?v=20261208-brand-top-photo"/></head>')
     return result
