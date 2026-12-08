@@ -167,7 +167,7 @@
  'use strict';
  if (location.pathname.startsWith('/preview-')) return;
  const desktop=matchMedia('(min-width:1101px), (min-width:641px) and (orientation:landscape)');
- const sync=()=>{const useDesktop=desktop.matches||document.documentElement.hasAttribute('data-tablet-home');document.documentElement.setAttribute('data-guide-layout','');document.documentElement.toggleAttribute('data-desktop-frame',useDesktop);document.documentElement.toggleAttribute('data-fluid-frame',!useDesktop);};
+ const sync=()=>{document.documentElement.setAttribute('data-guide-layout','');document.documentElement.toggleAttribute('data-desktop-frame',desktop.matches);document.documentElement.toggleAttribute('data-fluid-frame',!desktop.matches);};
  desktop.addEventListener('change',sync);
  window.addEventListener('resize',sync);
  window.addEventListener('pageshow',sync);
@@ -192,7 +192,7 @@
  document.body.dataset.whatsappTitle='';
  let frame;
  function align() {
-  if (!desktop.matches&&!document.documentElement.hasAttribute('data-tablet-home')) {
+  if (!desktop.matches) {
    contact.style.visibility='visible';
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
@@ -210,7 +210,7 @@
   } else if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
   else heading.style.removeProperty('max-width');
   const title=box(reference);
-  const dividerElement=cover && (desktop.matches||document.documentElement.hasAttribute('data-tablet-home')) ? document.querySelector('.home-menu-rule') : null;
+  const dividerElement=cover && desktop.matches ? document.querySelector('.home-menu-rule') : null;
   const divider=dividerElement ? box(dividerElement) : null;
   const top=divider ? divider.bottom-button.height : title.y+(title.height-button.height)/2;
   document.body.style.setProperty('--whatsapp-title-top',`${top}px`);

@@ -11,8 +11,7 @@
   if (!title || !place || !index || !photo || !toggle) return;
   let frame;
   function align() {
-    const tabletHome=document.documentElement.hasAttribute('data-tablet-home');
-    const phoneEnglish=window.matchMedia('(max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait)').matches && !tabletHome && document.documentElement.lang==='en';
+    const phoneEnglish=window.matchMedia('(max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait)').matches && document.documentElement.lang==='en';
     title.style.removeProperty('font-size');
     if (phoneEnglish && title.scrollWidth>title.clientWidth) {
       const base=parseFloat(getComputedStyle(title).fontSize);
@@ -29,7 +28,7 @@
     const sunsetBox = sunset ? box(sunset) : null;
     const center = sunsetBox ? sunsetBox.x + sunsetBox.width / 2 : image.right - 2 * 96 / 2.54 - button.width / 2;
     const safeCenter = Math.max(image.left + button.width / 2 + 8, Math.min(center, image.right - button.width / 2 - 8));
-    if (window.matchMedia('(max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait)').matches && !tabletHome && sun) {
+    if (window.matchMedia('(max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait)').matches && sun) {
       const solar = box(sun);
       const phoneCenter = sunsetBox ? sunsetBox.x + sunsetBox.width / 2 : solar.x + solar.width / 2;
       hero.style.setProperty('--cover-theme-top', `${solar.y + solar.height + 8 - area.y}px`);
@@ -38,7 +37,7 @@
       hero.style.setProperty('--cover-theme-top', `${word.y + word.height / 2 - area.y - button.height / 2}px`);
       hero.style.setProperty('--cover-theme-right', `${area.right - safeCenter - button.width / 2}px`);
     }
-    if (window.matchMedia('(min-width:1101px), (min-width:641px) and (orientation:landscape)').matches||tabletHome) {
+    if (window.matchMedia('(min-width:1101px), (min-width:641px) and (orientation:landscape)').matches) {
       const start = box(index).left;
       const available = Math.max(0, image.right - start - 20);
       hero.style.setProperty('--cover-index-font-size', '14px');
