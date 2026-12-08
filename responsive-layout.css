@@ -754,3 +754,21 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
        (min-width:641px) and (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
  html[data-theme="dark"] :is(.native-title.original-heading,.section-title) { border-color:#fff!important; }
 }
+/* Phone cover controls float directly over the cover image. */
+@media (max-width:640px), (max-width:1100px) and (max-height:640px) and (hover:none) and (pointer:coarse) {
+ html[data-guide-layout] body.home-page .main-html-topbar { background:transparent!important; }
+}
+/* Internal phone pages: preserve the flag positions and end the strip at their base. */
+@media(max-width:640px) {
+ html[data-fluid-frame] body.native-guide .native-toolbar .site-toolbar,
+ html[data-fluid-frame] body.content-page .site-controls .site-toolbar { top:calc(env(safe-area-inset-top,0px) + 6px)!important; height:44px; }
+ html[data-fluid-frame] body.site-page .site-toolbar>:is(.site-step,.navigation-space) { height:44px; min-height:44px; }
+ html[data-fluid-frame] body.site-page .site-reading { padding-top:calc(env(safe-area-inset-top,0px) + 50px); }
+}
+/* Portrait iPad/tablet pages already have 56px flags at a 4px top inset. */
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse) {
+ html[data-fluid-frame] body.native-guide .native-toolbar .site-toolbar,
+ html[data-fluid-frame] body.content-page .site-controls .site-toolbar { height:56px; }
+ html[data-fluid-frame] body.site-page .site-toolbar>:is(.site-step,.navigation-space) { height:56px; min-height:56px; }
+ html[data-fluid-frame] body.site-page .site-reading { padding-top:calc(env(safe-area-inset-top,0px) + 60px); }
+}
