@@ -1,53 +1,8 @@
-/* Tablet cover uses the complete desktop composition on a 1440px canvas.
-   All overrides are confined to the tablet home-page marker. */
-html[data-tablet-home] { --guide-menu-button-size:max(72px,calc(44px / var(--tablet-home-scale))); }
-html[data-tablet-home] body.home-page .page-stage::after { display:block; left:72.1%; }
-html[data-tablet-home] body.home-page .home-cover-hero { position:absolute; inset:0; padding:0; }
-html[data-tablet-home] body.home-page .home-cover-photo {
- width:72.1%; background-image:linear-gradient(90deg,#ffffff66,#ffffff26 45%,transparent 75%),linear-gradient(0deg,#00000057,#0000000f 24%,transparent 52%),url('/assets/copacabana-drummond-desktop.webp');
+/* Keep the original tablet flow, with the complete cover information visible. */
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse) {
+ html[data-fluid-frame] body.home-page .home-cover-heading-row .home-cover-nav { visibility:visible; pointer-events:auto; }
+ html[data-fluid-frame] body.home-page .home-cover-logo-text small,
+ html[data-fluid-frame] body.home-page .home-cover-subtitle { visibility:visible; }
+ html[data-fluid-frame] body.home-page .home-cover-copy { transform:none; }
+ html[data-fluid-frame] body.home-page .home-cover-copy :is(h1,.home-cover-subtitle) { text-shadow:0 1px 2px #fff,0 0 6px #ffffffb3; }
 }
-html[data-tablet-home] body.home-page .home-cover-heading-row { position:absolute; left:3.2%; top:2%; width:63.6%; display:grid; grid-template-columns:209px minmax(0,1fr); column-gap:20px; row-gap:0; align-items:start; margin:0; }
-html[data-tablet-home] body.home-page .home-cover-heading-row .home-cover-brand { position:relative; inset:auto; width:209px; max-width:none; margin:0; justify-content:center; }
-html[data-tablet-home] body.home-page .home-cover-logo-text { align-items:center; text-align:center; }
-html[data-tablet-home] body.home-page .home-cover-logo-text small { visibility:visible; }
-html[data-tablet-home] body.home-page .home-cover-heading-row .home-cover-nav { visibility:visible; pointer-events:auto; position:relative; left:auto; top:54px; width:auto; display:flex; flex-wrap:nowrap; align-items:center; justify-content:space-between; gap:16px; margin:0; padding:0; }
-html[data-tablet-home] body.home-page .home-cover-heading-row .home-cover-nav>a { grid-column:auto; grid-row:auto; justify-self:auto; display:block; width:max-content; min-height:0; max-width:none; padding:0 0 11px; font-size:max(14px,calc(10px / var(--tablet-home-scale)))!important; }
-html[data-tablet-home] body.home-page .home-cover-copy { position:absolute; left:4.7%; top:max(calc(7.4% + 36px),104px); width:65%; max-width:none; transform:none; }
-html[data-tablet-home] body.home-page .home-cover-copy h1 { max-width:calc(100% - 64px); white-space:nowrap; }
-html[data-tablet-home] body.home-page .home-cover-subtitle { visibility:visible; max-width:80%; min-height:0; margin-top:6px; font-size:max(15.552px,calc(12px / var(--tablet-home-scale))); line-height:1.25; }
-html[data-tablet-home] body.home-page .home-cover-stats { position:absolute; display:flex; flex-wrap:nowrap; left:4.7%; right:28.6%; bottom:3.4%; width:auto; max-width:none; margin:0; gap:0; }
-html[data-tablet-home] body.home-page .home-cover-stats>div { width:auto; min-height:54px; padding:0 2.3%; gap:12px; }
-html[data-tablet-home] body.home-page .home-cover-stats>div+div { border-left:1px solid #ffffff73; }
-html[data-tablet-home] body.home-page .home-cover-stats span { font-size:max(11.232px,calc(11px / var(--tablet-home-scale))); text-align:left; }
-html[data-tablet-home] body.home-page .home-cover-cta { position:absolute; left:4.7%; bottom:11%; margin:0; min-width:max(220px,calc(180px / var(--tablet-home-scale))); height:max(62px,calc(44px / var(--tablet-home-scale))); padding:0 20px; font-size:max(15px,calc(13px / var(--tablet-home-scale))); font-weight:700; }
-html[data-tablet-home] body.home-page .cover-menu { position:absolute; inset:0; display:block; width:100%; max-width:none; margin:0; padding:0; pointer-events:none; }
-html[data-tablet-home] body.home-page .cover-menu .cover-html-button { position:absolute; margin:0; transform:translate(-50%,-50%); width:var(--guide-menu-button-size); height:var(--guide-menu-button-size); }
-html[data-tablet-home] body.home-page .cover-html-button[data-column="1"] { left:76.3%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-column="2"] { left:85%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-column="3"] { left:93.7%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-row="1"] { top:23%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-row="2"] { top:36%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-row="3"] { top:49%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-row="4"] { top:62%; }
-html[data-tablet-home] body.home-page .cover-html-button[data-row="5"] { top:75%; }
-html[data-tablet-home] body.home-page a.cover-html-button::after { font-size:max(13px,calc(9px / var(--tablet-home-scale)))!important; font-weight:700; }
-html[data-tablet-home] body.home-page .main-html-topbar { position:fixed; left:auto; right:0; top:calc((env(safe-area-inset-top,0px) + 4px) / var(--tablet-home-scale))!important; width:30%; height:calc(48px / var(--tablet-home-scale)); justify-content:center; gap:calc(4px / var(--tablet-home-scale)); --desktop-arrow-gap:6px; }
-html[data-tablet-home] body.home-page .main-html-topbar>:is(.detail-modern-home,.detail-modern-flag) { position:relative; inset:auto; flex:0 0 calc(40px / var(--tablet-home-scale)); width:calc(40px / var(--tablet-home-scale)); height:calc(40px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .main-html-topbar>:is(.site-step,.navigation-space) { position:relative; inset:auto; flex:0 0 calc(24px / var(--tablet-home-scale)); min-width:0; width:calc(24px / var(--tablet-home-scale)); height:calc(48px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .detail-modern-flag img { width:100%; height:100%; }
-html[data-tablet-home] body.home-page .detail-modern-home .home-icon { width:calc(30px / var(--tablet-home-scale)); height:calc(30px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .home-menu-rule { display:block; position:absolute; left:74.7%; top:max(14.1%,108px)!important; width:22.7%; height:1px; background:#23232338; }
-html[data-tablet-home] body.home-page .cover-local-clock { position:absolute; bottom:8px; left:0; width:100%; margin:0; padding:0; font-size:max(13px,calc(11px / var(--tablet-home-scale))); }
-html[data-tablet-home] body.home-page .page-stage .home-cover-hero>.site-utilities { top:0!important; right:calc(27.9% + 20px); width:max-content; }
-html[data-tablet-home] body.home-page .site-weather { font-size:max(13px,calc(11px / var(--tablet-home-scale))); }
-html[data-tablet-home] body.home-page .site-weather small { font-size:inherit; }
-html[data-tablet-home] body.home-page .cover-sun-times { font-size:max(12px,calc(10px / var(--tablet-home-scale))); }
-html[data-tablet-home] body.home-page .theme-toggle { min-width:0; min-height:0; width:calc(40px / var(--tablet-home-scale)); height:calc(40px / var(--tablet-home-scale)); font-size:calc(18px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .site-contact-corner,
-html[data-tablet-home] body.home-page .site-contact-corner .site-whatsapp { width:calc(48px / var(--tablet-home-scale)); height:calc(48px / var(--tablet-home-scale)); flex-basis:calc(48px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .site-whatsapp svg { width:calc(26px / var(--tablet-home-scale)); height:calc(26px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .whatsapp-host-caption { font-size:calc(10px / var(--tablet-home-scale)); }
-html[data-tablet-home] body.home-page .home-cover-cta { font-size:max(15px,calc(13px / var(--tablet-home-scale)))!important; }
-html[data-tablet-home] body.home-page .home-cover-logo-text strong { font-size:max(33.84px,calc(24px / var(--tablet-home-scale))); }
-html[data-tablet-home] body.home-page .home-cover-logo-text span { font-size:max(11.52px,calc(9px / var(--tablet-home-scale))); letter-spacing:.3em; }
-html[data-tablet-home] body.home-page .home-cover-logo-text small { font-size:max(8.352px,calc(7px / var(--tablet-home-scale))); letter-spacing:.08em; }
