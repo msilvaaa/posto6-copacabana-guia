@@ -30,5 +30,5 @@
 /* Let the cover image show behind the tablet home language controls. */
 @media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse),
        (min-width:641px) and (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
- html body.home-page .main-html-topbar { background:transparent; }
+ html[data-guide-layout] body.home-page .main-html-topbar { background:transparent!important; }
 }
