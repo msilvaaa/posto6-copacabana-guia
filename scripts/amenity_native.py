@@ -38,11 +38,11 @@ def build_detail(page,photos):
  nav=toolbar(lang,page['languages'],home_href=page['back']['href'],home_label=page['back']['label'].removeprefix('← '))
  return f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-  <script src="/desktop-fit.js?v=20261203-tablet-portrait-flow"></script>
+  <script src="/desktop-fit.js?v=20261208-tablet-home"></script>
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
 <link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/><link rel="stylesheet" href="/native-guide.css?v=20261205-furniture-rule"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
-<script src="/site.js?v=20261203-external-new-tabs" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
+<script src="/site.js?v=20261208-tablet-home" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>

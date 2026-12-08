@@ -65,4 +65,6 @@ def with_toolbar_navigation(source, path=None):
     if 'centered-stay-copy' in result and 'data-rio-holidays' not in result:
         result=result.replace('</head>','<script defer src="/welcome-alignment.js?v=20261207-subtitle-axis"></script></head>')
     result=result.replace('</head>',f'<meta name="posto6-release" content="{release_id()}"/><script defer src="/site-update.js?v=20261207-auto-refresh"></script></head>')
+    if 'home-cover-hero' in result:
+        result=result.replace('</head>','<link rel="stylesheet" href="/tablet-home.css?v=20261208-desktop-cover"/></head>')
     return result
