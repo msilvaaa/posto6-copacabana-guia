@@ -727,3 +727,30 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
  html[data-fluid-frame] body.site-page .activities-chapter .bike-links .place-locations { position:absolute; left:100%; top:0; width:44px; margin-left:8px; }
  html[data-fluid-frame] body.site-page .activities-chapter .bike-links .place-locations .geo-map-label { font-size:0!important; line-height:0; }
 }
+/* Tablet-only refinements. Touch landscape requires tablet-sized height as well. */
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse),
+       (min-width:641px) and (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
+ html[data-guide-layout] body:is(.home-page,.site-page) :is(.site-toolbar,.main-html-topbar) { top:calc(env(safe-area-inset-top,0px) + 4px)!important; }
+ html body.site-page .checkin-chapter .native-panel .native-card[class] .native-card-copy { box-sizing:border-box; width:100%; padding-inline:0; margin-inline:auto!important; }
+ html body.site-page .checkin-chapter .native-panel .native-card { display:block; }
+ html body.site-page .checkin-chapter .native-panel .native-card-heading { display:flex; justify-content:center; align-items:center; }
+ html body.site-page .checkin-chapter .native-panel .centered-stay-copy:has(.native-icon:empty) .native-card-heading { display:block; }
+ html body.site-page .checkin-chapter .native-panel .native-card[class] .native-card-heading>h2 { flex:0 1 auto; width:auto; }
+ html body.site-page .checkin-chapter .native-panel .native-card[class] :is(h2,p,li,small) { text-align:center!important; }
+ html body.site-page .checkin-chapter .native-panel .centered-stay-copy h2,
+ html body.site-page .checkin-chapter .native-panel .rio-holidays h2,
+ html body.site-page .checkin-chapter .native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline:0!important; }
+ html body.site-page .checkin-chapter .native-card-copy .native-link { justify-content:center; }
+ html body.site-page .native-panel .bank-links:not([data-stack-venue-names]) { grid-template-columns:repeat(2,max-content)!important; width:max-content; max-width:100%; margin-inline:auto; gap:2px 16px; justify-content:center; }
+ html body.site-page .native-panel .emergency-services { width:min(100%,460px); margin-inline:auto; gap:8px; }
+}
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse) {
+ html[data-fluid-frame] body.site-page .site-reading { padding-top:84px; }
+ html[data-fluid-frame] body.home-page .home-menu-rule { top:80px!important; }
+ html[data-fluid-frame] body.home-page .page-stage .home-cover-hero>.site-utilities { top:88px!important; }
+ html[data-fluid-frame] body.home-page .home-cover-hero { padding-top:184px; }
+}
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse),
+       (min-width:641px) and (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
+ html[data-theme="dark"] :is(.native-title.original-heading,.section-title) { border-color:#fff!important; }
+}
