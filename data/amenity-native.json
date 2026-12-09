@@ -44,7 +44,12 @@
       "en": "Safe",
       "es": "Caja fuerte"
     },
-    "photo": 2,
+    "photo": {
+      "src": "/assets/amenities/cofre-foto-melhorada.webp",
+      "width": 1536,
+      "height": 1024,
+      "position": "63% 60%"
+    },
     "copy": {
       "pt": [
         "A senha do cofre é enviada pelo WhatsApp no check-in.",
