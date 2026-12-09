@@ -20,7 +20,7 @@ async function download(lang,client){
     const url=queue.shift();
     try{
      const existing=await cache.match(url);
-     if(!existing){const reused=previous&&prior.hashes?.[url]===manifest.hashes[url]?await previous.match(url):null;const r=reused||await fetch(url,{cache:'reload',signal:AbortSignal.timeout(20000)});if(!r.ok||(r.url&&new URL(r.url).origin!==self.location.origin))throw new Error('resource');await cache.put(url,new Response(r.body,{status:r.status,headers:r.headers}));}
+     if(!existing){const reused=previous&&prior.hashes?.[url]===manifest.hashes[url]?await previous.match(url):null;const r=reused||await fetch(url,{cache:'reload',priority:'low',signal:AbortSignal.timeout(20000)});if(!r.ok||(r.url&&new URL(r.url).origin!==self.location.origin))throw new Error('resource');await cache.put(url,new Response(r.body,{status:r.status,headers:r.headers}));}
      done++;if(done%10===0)await tell(client,{type:'progress',done,total:urls.length});
     }catch(_){failed=true;}
    }

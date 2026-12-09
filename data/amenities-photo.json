@@ -1,6 +1,22 @@
 {
-  "src": "/assets/amenities/quarto-apartamento-natural.png",
-  "width": 1536,
-  "height": 1024,
-  "provenance": "Light photographic enhancement of the host-supplied bedroom photo on 2026-11-25; original composition and 3:2 aspect ratio retained."
+  "src": "/assets/apartment/photo-03.jpg",
+  "width": 2560,
+  "height": 1706,
+  "full_src": "/assets/apartment/photo-03-large.jpg",
+  "position": "50% 50%",
+  "variants": [
+    {
+      "src": "/assets/apartment/photo-03-small.jpg",
+      "width": 720
+    },
+    {
+      "src": "/assets/apartment/photo-03.jpg",
+      "width": 1200
+    },
+    {
+      "src": "/assets/apartment/photo-03-large.jpg",
+      "width": 2560
+    }
+  ],
+  "provenance": "Existing higher-resolution original of the host-supplied centered bedroom photograph. Responsive local variants preserve the original photo without generative edits."
 }
