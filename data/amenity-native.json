@@ -693,18 +693,18 @@
     "copy": {
       "pt": [
         "Saia pela porta A do desembarque doméstico.",
-        "Vire à esquerda na calçada.",
-        "Siga a placa de Estacionamento Administrativo para virar novamente à esquerda."
+        "Na calçada, vire à esquerda.",
+        "Na placa “Estacionamento Administrativo”, vire à esquerda novamente."
       ],
       "en": [
-        "Exit through door A of domestic arrivals.",
-        "Turn left onto the walkway.",
-        "Follow the Administrative Parking sign and turn left again."
+        "Exit through door A at domestic arrivals.",
+        "On the sidewalk, turn left.",
+        "At the “Estacionamento Administrativo” sign, turn left again."
       ],
       "es": [
         "Sal por la puerta A de llegadas nacionales.",
-        "Gira a la izquierda en la acera.",
-        "Sigue la señal de Estacionamiento Administrativo y vuelve a girar a la izquierda."
+        "En la acera, gira a la izquierda.",
+        "En el letrero “Estacionamento Administrativo”, gira a la izquierda de nuevo."
       ]
     },
     "references": [
