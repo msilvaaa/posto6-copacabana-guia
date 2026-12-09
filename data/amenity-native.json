@@ -332,7 +332,12 @@
       "en": "Desk lamp",
       "es": "Lámpara de escritorio"
     },
-    "photo": 7,
+    "photo": {
+      "src": "/assets/amenities/luminaria-foto-melhorada.webp",
+      "width": 1024,
+      "height": 1536,
+      "position": "0% 100%"
+    },
     "copy": {
       "pt": [
         "Para ligar ou desligar a luminária da mesa, pressione o botão na base indicado pela seta na primeira foto.",
