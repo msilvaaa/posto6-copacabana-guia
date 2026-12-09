@@ -684,7 +684,12 @@
       "en": "Airport Uber",
       "es": "Uber en el aeropuerto"
     },
-    "photo": 6,
+    "photo": {
+      "src": "/assets/amenities/uber-foto-melhorada.webp",
+      "width": 1448,
+      "height": 1086,
+      "position": "57% 30%"
+    },
     "copy": {
       "pt": [
         "Saia pela porta A do desembarque doméstico.",
