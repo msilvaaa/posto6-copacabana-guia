@@ -5,7 +5,12 @@
       "en": "Air conditioning",
       "es": "Aire acondicionado"
     },
-    "photo": 2,
+    "photo": {
+      "src": "/assets/amenities/arcondicionado-foto-melhorada.webp",
+      "width": 1536,
+      "height": 1024,
+      "position": "50% 24%"
+    },
     "copy": {
       "pt": [
         "Desligue os aparelhos do quarto e da sala sempre que sair do apartamento. Sem ninguém em casa para identificar um problema, uma falha no equipamento pode aumentar o risco de incêndio.",
@@ -79,7 +84,12 @@
       "en": "Door lock",
       "es": "Cerradura"
     },
-    "photo": "lock",
+    "photo": {
+      "src": "/assets/amenities/fechadura-foto-melhorada.webp",
+      "width": 1522,
+      "height": 1033,
+      "position": "88% 50%"
+    },
     "copy": {
       "pt": [
         "Toque ou deslize o dedo no centro da fechadura para ativar a tela.",
@@ -229,7 +239,12 @@
       "en": "Trash and recycling",
       "es": "Basura"
     },
-    "photo": 4,
+    "photo": {
+      "src": "/assets/amenities/lixeira-foto-melhorada.webp",
+      "width": 1024,
+      "height": 1536,
+      "position": "50% 100%"
+    },
     "copy": {
       "pt": [
         "Ao sair do apartamento, siga à direita até a escada em frente ao elevador de serviço. A lixeira fica nessa escada.",
@@ -406,7 +421,15 @@
         388
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_max_width": 568,
+    "reference_photos": [
+      {
+        "src": "/assets/amenities/portao-referencia-melhorada.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
   },
   "roupas": {
     "title": {
@@ -600,10 +623,10 @@
     },
     "references": [
       [
-        448,
-        558,
+        444,
+        514,
         84,
-        290
+        334
       ],
       [
         246,
