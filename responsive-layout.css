@@ -333,12 +333,17 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:100%; grid-template-columns:40px minmax(0,1fr); }
 }
 
-/* Align the Americanas heading with the adjacent illustrated section headings. */
+/* Americanas uses the same heading pattern as the craft fair. */
+.native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:0; }
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:48px; }
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) { display:block; width:100%; max-width:100%; margin-inline:0; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-card-heading { display:flex!important; align-items:center; justify-content:center; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-icon { position:static!important; transform:none!important; margin:0; align-self:center; width:40px; height:40px; flex:0 0 40px; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) h2 { margin:0; }
 }
-@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
- html[data-desktop-frame] .native-card:has(a[href="https://www.americanas.com.br"]) h2 { padding-inline-start:88px; }
+
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-icon { width:56px!important; height:56px!important; flex-basis:56px!important; }
 }
 
 /* One phone toolbar position throughout the guide, with no extra top strip. */
