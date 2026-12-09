@@ -42,7 +42,7 @@ def build_detail(page,photos):
  reference_class='reference-grid reference-grid--last-centered' if columns==2 and len(figures)==3 else 'reference-grid'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
- following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} <a href="{e(following_airport["href"])}" target="_blank" rel="noopener noreferrer" style="font:inherit">{e(following_airport["name"][lang])}</a> ({e(following_airport["code"])})</h2></section>') if following_airport else ''
+ following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} {e(following_airport["name"][lang])} ({e(following_airport["code"])})</h2></section>') if following_airport else ''
  navigation=pagination(lang,page['previous'],page['next']) if page['previous'] or page['next'] else f'<a class="site-step" aria-label="{e(page["back"]["label"].removeprefix("← "))}" href="{e(page["back"]["href"])}">{arrow(True)}</a>'
  nav=toolbar(lang,page['languages'],home_href=page['back']['href'],home_label=page['back']['label'].removeprefix('← '))
  return f'''<!DOCTYPE html>
