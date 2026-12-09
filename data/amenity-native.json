@@ -723,15 +723,15 @@
     ],
     "ordered": true,
     "instructions_title": {
-      "pt": "Como usar no Aeroporto Internacional Galeão (GIG)",
-      "en": "How to use at Galeão International Airport (GIG)",
-      "es": "Cómo usar en el Aeropuerto Internacional de Galeão (GIG)"
+      "pt": "No Aeroporto Internacional Galeão (GIG)",
+      "en": "At Galeão International Airport (GIG)",
+      "es": "En el Aeropuerto Internacional de Galeão (GIG)"
     },
     "following_airport": {
       "prefix": {
-        "pt": "Como usar no",
-        "en": "How to use at",
-        "es": "Cómo usar en el"
+        "pt": "No",
+        "en": "At",
+        "es": "En el"
       },
       "name": {
         "pt": "Aeroporto Santos Dumont",
