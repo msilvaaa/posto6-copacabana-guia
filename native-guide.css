@@ -210,7 +210,7 @@
 .instruction-list { margin: 0 0 20px; padding-left: 23px; font: 400 15px/1.6 Arial,Helvetica,sans-serif; }
 .instruction-list li { padding-left: 3px; margin: 0 0 12px; }
 .instruction-list li::marker { color: #173f45; font-weight: 700; }
-.reference-grid { display: flex; flex-wrap: wrap; align-items: start; gap: 18px; }
+.reference-grid { display:grid; grid-template-columns:repeat(var(--reference-columns,2),minmax(0,1fr)); align-items:start; justify-items:center; gap:12px; width:100%; max-width:calc(var(--reference-columns,2) * 250px + (var(--reference-columns,2) - 1) * 12px); margin-inline:auto; }
 .technical-reference { width: min(100%,250px); margin: 0; }
 .technical-reference svg { display: block; width: 100%; height: auto; }
 .technical-reference figcaption { font: 400 12px/1.4 Arial,Helvetica,sans-serif; margin-top: 6px; color: #555; }
