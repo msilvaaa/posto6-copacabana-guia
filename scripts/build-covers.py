@@ -50,6 +50,7 @@ def rating_label(lang):
 
 def photo_attrs(index,sizes,photo=None):
  photo=photos[index] if photo is None else photo
+ sizes=photo.get('sizes',sizes)
  variants=photo.get('variants',[{'src':photo['src'],'width':photo.get('width',1200)}])
  srcset=', '.join(f'{e(p["src"])} {p["width"]}w' for p in variants)
  position=f' style="object-position:{e(photo["position"])}"' if photo.get('position') else ''
