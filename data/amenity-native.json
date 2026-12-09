@@ -374,7 +374,12 @@
       "en": "Bedroom light",
       "es": "Luz del dormitorio"
     },
-    "photo": 2,
+    "photo": {
+      "src": "/assets/amenities/luzquarto-foto-melhorada.webp",
+      "width": 1024,
+      "height": 1536,
+      "position": "100% 0%"
+    },
     "copy": {
       "pt": [
         "A luz do quarto é controlada pelo comando do ventilador de teto, fixado na porta de correr do quarto.",
@@ -490,7 +495,8 @@
         218
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_columns": 2
   },
   "sofacama": {
     "title": {

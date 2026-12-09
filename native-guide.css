@@ -403,3 +403,6 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
 .native-panel .house-rules-grid:has(>li:nth-child(6))>li:nth-child(4) { grid-column:1 / span 2; }
 .native-panel .house-rules-grid:has(>li:nth-child(6))>li:nth-child(5) { grid-column:3 / span 2; }
 .native-panel .house-rules-grid:has(>li:nth-child(6))>li:nth-child(6) { grid-column:5 / span 2; }
+
+/* Three laundry steps: two enlarged photos above the centered final step. */
+.reference-grid--last-centered > .technical-reference:last-child { grid-column: 1 / -1; }
