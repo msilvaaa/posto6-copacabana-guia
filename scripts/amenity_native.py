@@ -33,14 +33,14 @@ def build_detail(page,photos):
  copy=f'<section class="detail-instructions"><h2>{labels[0]}</h2><'+('ol' if detail['ordered'] else 'ul')+f' class="instruction-list">{items}</'+('ol' if detail['ordered'] else 'ul')+'></section>'
  urls=list(dict.fromkeys(unescape(u) for u in re.findall(r'href="([^"]+)"',page['source_text']) if u.startswith('http')))
  videos=''.join(f'<a class="native-link detail-video" href="{e(u)}" target="_blank" rel="noopener noreferrer">{youtube_icon()}<span>{labels[2]}</span></a>' for u in urls)
- refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="reference-grid">{"".join(figures)}</div></section>' if figures else ''
+ refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="reference-grid" style="--reference-columns:{len(figures)}">{"".join(figures)}</div></section>' if figures else ''
  navigation=pagination(lang,page['previous'],page['next']) if page['previous'] or page['next'] else f'<a class="site-step" aria-label="{e(page["back"]["label"].removeprefix("← "))}" href="{e(page["back"]["href"])}">{arrow(True)}</a>'
  nav=toolbar(lang,page['languages'],home_href=page['back']['href'],home_label=page['back']['label'].removeprefix('← '))
  return f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <script src="/desktop-fit.js?v=20261208-tablet-home-flow"></script>
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
-<link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/><link rel="stylesheet" href="/native-guide.css?v=20261205-furniture-rule"/>
+<link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/><link rel="stylesheet" href="/native-guide.css?v=20261209-reference-photo-rows"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
 <script src="/site.js?v=20261208-tablet-home-flow" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
