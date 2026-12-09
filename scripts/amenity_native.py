@@ -41,6 +41,8 @@ def build_detail(page,photos):
  columns=detail.get('reference_columns',len(figures))
  reference_class='reference-grid reference-grid--last-centered' if columns==2 and len(figures)==3 else 'reference-grid'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
+ following_airport=detail.get('following_airport')
+ following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} <a href="{e(following_airport["href"])}" target="_blank" rel="noopener noreferrer" style="font:inherit">{e(following_airport["name"][lang])}</a> ({e(following_airport["code"])})</h2></section>') if following_airport else ''
  navigation=pagination(lang,page['previous'],page['next']) if page['previous'] or page['next'] else f'<a class="site-step" aria-label="{e(page["back"]["label"].removeprefix("← "))}" href="{e(page["back"]["href"])}">{arrow(True)}</a>'
  nav=toolbar(lang,page['languages'],home_href=page['back']['href'],home_label=page['back']['label'].removeprefix('← '))
  return f'''<!DOCTYPE html>
@@ -58,6 +60,6 @@ def build_detail(page,photos):
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
 <section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>
-<div class="native-panel"><div class="native-toolbar">{nav}</div><h1 class="native-title original-heading"><span class="native-title-text">{e(title)}</span>{title_art}</h1>{copy}{videos}{refs}
+<div class="native-panel"><div class="native-toolbar">{nav}</div><h1 class="native-title original-heading"><span class="native-title-text">{e(title)}</span>{title_art}</h1>{copy}{videos}{refs}{following_section}
 <div class="native-actions"><nav class="site-pagination guide-pagination" aria-label="{LABELS[lang]['navigation']}">{navigation}</nav></div>
 </div></section></main></div>{whatsapp(lang,page['path'])}{dialogs(lang)}</body></html>'''

@@ -723,9 +723,23 @@
     ],
     "ordered": true,
     "instructions_title": {
-      "pt": "Como usar no Aeroporto Internacional Galeão",
-      "en": "How to use at Galeão International Airport",
-      "es": "Cómo usar en el Aeropuerto Internacional de Galeão"
+      "pt": "Como usar no Aeroporto Internacional Galeão (GIG)",
+      "en": "How to use at Galeão International Airport (GIG)",
+      "es": "Cómo usar en el Aeropuerto Internacional de Galeão (GIG)"
+    },
+    "following_airport": {
+      "prefix": {
+        "pt": "Como usar no",
+        "en": "How to use at",
+        "es": "Cómo usar en el"
+      },
+      "name": {
+        "pt": "Aeroporto Santos Dumont",
+        "en": "Santos Dumont Airport",
+        "es": "Aeropuerto Santos Dumont"
+      },
+      "code": "SDU",
+      "href": "https://www.google.com/search?kgmid=%2Fm%2F04ww08"
     }
   }
 }
