@@ -23,7 +23,7 @@ def build_detail(page,photos):
  if isinstance(photo,dict):
   src=photo['src'];width=photo['width'];height=photo['height']
  elif isinstance(photo,int):
-  p=photos[photo];src=p['src'];width=p['width'];height=p['height']
+  p=photos[photo];local=next((v for v in p.get('variants',[]) if v['src']==p.get('fallback_src')),p);src=local['src'];width=local['width'];height=local['height']
  elif photo=='lock':src='/assets/checkin/entrada-fechadura-original.jpg';width=2088;height=1418
  else:src='/assets/rules/edificio-copacabana.webp';width=1001;height=1570
  source='/comod-assets/pt-'+('lavabo' if key=='banheiro' else key)+'-1.jpg'
@@ -59,7 +59,7 @@ def build_detail(page,photos):
 <link rel="stylesheet" href="/responsive-layout.css?v=20261209-americanas-aligned"/>
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
-<section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>
+<section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" fetchpriority="high" decoding="async" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>
 <div class="native-panel"><div class="native-toolbar">{nav}</div><h1 class="native-title original-heading"><span class="native-title-text">{e(title)}</span>{title_art}</h1>{copy}{videos}{refs}{following_section}
 <div class="native-actions"><nav class="site-pagination guide-pagination" aria-label="{LABELS[lang]['navigation']}">{navigation}</nav></div>
 </div></section></main></div>{whatsapp(lang,page['path'])}{dialogs(lang)}</body></html>'''
