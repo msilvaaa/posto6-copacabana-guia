@@ -184,6 +184,7 @@
  const originalMaxWidth=heading.style.maxWidth;
  const container=heading.parentElement;
  const cover=document.body.classList.contains('home-page');
+ const reservation=document.querySelector('.home-cover-cta');
  const reference=cover ? document.querySelector('[data-cover-clock]') || heading : heading;
  if (!cover) {
   const row=document.createElement('div');row.className='guide-heading-row';
@@ -202,6 +203,11 @@
     const maximum=window.innerHeight-button.height-32;
     const top=Math.min(maximum,Math.max(minimum,title.top+(title.height-button.height)/2));
     document.body.style.setProperty('--whatsapp-title-top',`${top}px`);
+   }
+   if (cover && reservation && matchMedia('(max-width:640px)').matches) {
+    const r=reservation.getBoundingClientRect();
+    const h=contact.getBoundingClientRect().height;
+    document.body.style.setProperty('--whatsapp-reservation-top',`${r.top+(r.height-h)/2}px`);
    }
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
@@ -230,7 +236,7 @@
  }
  function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(align);}
  const observer=new ResizeObserver(schedule);
- for(const e of new Set([heading,reference,contact,container,heading.parentElement]))observer.observe(e);
+ for(const e of new Set([heading,reference,contact,container,heading.parentElement,...(reservation ? [reservation] : [])]))observer.observe(e);
  window.addEventListener('resize',schedule);
  window.addEventListener('pageshow',schedule);
  desktop.addEventListener('change',schedule);

@@ -801,3 +801,8 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
 .reference-grid--sofa .technical-reference svg { filter:brightness(1.22) contrast(.96); }
 
 .reference-grid--lock .technical-reference svg { filter:brightness(1.3) contrast(.96); }
+
+@media(max-width:640px) {
+ html[data-fluid-frame] body.home-page .site-contact-corner,
+ html[data-fluid-frame] body.home-page .site-contact-corner:has(.whatsapp-host-caption) { top:var(--whatsapp-reservation-top,90px)!important; bottom:auto!important; }
+}
