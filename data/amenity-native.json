@@ -847,7 +847,12 @@
         "Pulse SOURCE en la parte superior del control.",
         "En la pantalla del televisor, seleccione HDMI 1."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 300
+    },
+    "reference_fit": "xMidYMid meet"
   },
   "tvsala": {
     "title": {
@@ -906,7 +911,12 @@
         "Pulse Home (icono de casa) en el control.",
         "En la pantalla de inicio, seleccione la aplicación BTV señalada."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 300
+    },
+    "reference_fit": "xMidYMid meet"
   },
   "uber": {
     "title": {

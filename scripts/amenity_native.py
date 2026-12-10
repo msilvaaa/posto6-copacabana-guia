@@ -42,7 +42,7 @@ def build_detail(page,photos):
  videos=''.join(f'<a class="native-link detail-video" href="{e(u)}" target="_blank" rel="noopener noreferrer">{youtube_icon()}<span>{labels[2]}</span></a>' for u in urls)
  columns=detail.get('reference_columns',len(figures))
  reference_class='reference-grid reference-grid--last-centered' if columns==2 and len(figures)==3 else 'reference-grid'
- if key=='tabua': reference_class+=' reference-grid--ironing'
+ if key in ('tabua','banheiro','lavabo'): reference_class+=' reference-grid--ironing'
  if key=='sofacama': reference_class+=' reference-grid--sofa'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
