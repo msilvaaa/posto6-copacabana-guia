@@ -467,7 +467,7 @@ def build_native(page, content, upgrades, photos):
   <script src="/desktop-fit.js?v=20261208-tablet-home-flow"></script>
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
-  <link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/>
+  <link rel="stylesheet" href="/site-shell.css?v=20261210-clean-photos"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261210-amenity-instructions"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261210-mobile-amenity-contact" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
