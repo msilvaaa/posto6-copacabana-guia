@@ -49,7 +49,7 @@ def build_detail(page,photos):
 <html lang="{lang}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <script src="/desktop-fit.js?v=20261208-tablet-home-flow"></script>
 <title>{e(page_title(lang,title))}</title><meta name="description" content="{e(page['description'])}"/>
-<link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/><link rel="stylesheet" href="/native-guide.css?v=20261209-laundry-reference-grid"/>
+<link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/><link rel="stylesheet" href="/native-guide.css?v=20261210-amenity-instructions"/>
 <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
 <script src="/site.js?v=20261208-tablet-home-flow" defer></script><link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
