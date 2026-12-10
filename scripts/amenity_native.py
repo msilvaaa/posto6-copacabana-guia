@@ -35,8 +35,9 @@ def build_detail(page,photos):
  if detail.get('reference_photos'):
   figures=[f'<figure class="technical-reference"><img src="{e(p["src"])}" width="{p["width"]}" height="{p["height"]}" alt="{e(detail["reference_captions"][lang][i])}"/><figcaption>{e(detail["reference_captions"][lang][i])}</figcaption></figure>' for i,p in enumerate(detail['reference_photos'])]
  items=''.join(f'<li>{e(t)}</li>' for t in detail['copy'][lang])
- instructions_title=detail.get('instructions_title',{}).get(lang,labels[0])
- copy=f'<section class="detail-instructions"><h2>{e(instructions_title)}</h2><'+('ol' if detail['ordered'] else 'ul')+f' class="instruction-list">{items}</'+('ol' if detail['ordered'] else 'ul')+'></section>'
+ instructions_title=detail.get('instructions_title',{}).get(lang,'')
+ instruction_heading=f'<h2>{e(instructions_title)}</h2>' if instructions_title else ''
+ copy=f'<section class="detail-instructions">{instruction_heading}<'+('ol' if detail['ordered'] else 'ul')+f' class="instruction-list">{items}</'+('ol' if detail['ordered'] else 'ul')+'></section>'
  urls=list(dict.fromkeys(unescape(u) for u in re.findall(r'href="([^"]+)"',page['source_text']) if u.startswith('http')))
  videos=''.join(f'<a class="native-link detail-video" href="{e(u)}" target="_blank" rel="noopener noreferrer">{youtube_icon()}<span>{labels[2]}</span></a>' for u in urls)
  columns=detail.get('reference_columns',len(figures))
