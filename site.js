@@ -192,6 +192,17 @@
  }
  document.body.dataset.whatsappTitle='';
  let frame;
+ let positioned=false;
+ function moveContact(top) {
+  contact.style.setProperty('top','0px','important');
+  contact.style.setProperty('bottom','auto','important');
+  if (!positioned) contact.style.transition='none';
+  contact.style.translate=`0 ${top}px`;
+  if (!positioned) {
+   positioned=true;
+   requestAnimationFrame(()=>contact.style.removeProperty('transition'));
+  }
+ }
  function align() {
   if (!desktop.matches) {
    contact.style.visibility='visible';
@@ -202,12 +213,15 @@
     const minimum=(toolbar?.getBoundingClientRect().bottom || 0)+12;
     const maximum=window.innerHeight-button.height-32;
     const top=Math.min(maximum,Math.max(minimum,title.top+(title.height-button.height)/2));
-    document.body.style.setProperty('--whatsapp-title-top',`${top}px`);
+    moveContact(top);
    }
    if (cover && reservation && matchMedia('(max-width:640px)').matches) {
     const r=reservation.getBoundingClientRect();
     const h=contact.getBoundingClientRect().height;
-    document.body.style.setProperty('--whatsapp-reservation-top',`${r.top+(r.height-h)/2}px`);
+    moveContact(r.top+(r.height-h)/2);
+   } else if (cover) {
+    for (const name of ['top','bottom','translate']) contact.style.removeProperty(name);
+    positioned=false;
    }
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
@@ -221,7 +235,8 @@
   const inner=parent.width-parseFloat(padding.paddingLeft)-parseFloat(padding.paddingRight);
   if (desktop.matches && !cover) {
    const available=2*(button.left-(parent.left+parent.width/2)-12);
-   heading.style.maxWidth=`${Math.max(48,Math.min(inner*.9,available))}px`;
+   const width=`${Math.max(48,Math.min(inner*.9,available))}px`;
+   if (heading.style.maxWidth!==width) heading.style.maxWidth=width;
   } else if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
   else heading.style.removeProperty('max-width');
   const title=box(reference);
@@ -231,10 +246,10 @@
   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
   const toolbarBottom=toolbar ? box(toolbar).bottom : 0;
   const contactTop=!cover ? Math.max(top,toolbarBottom+12) : top;
-  document.body.style.setProperty('--whatsapp-title-top',`${contactTop}px`);
+  moveContact(contactTop);
   contact.style.visibility=!cover || top >= toolbarBottom-(cover ? 4 : 0) ? 'visible' : 'hidden';
  }
- function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(align);}
+ function schedule(){if(frame)return;frame=requestAnimationFrame(()=>{frame=null;align();});}
  const observer=new ResizeObserver(schedule);
  for(const e of new Set([heading,reference,contact,container,heading.parentElement,...(reservation ? [reservation] : [])]))observer.observe(e);
  window.addEventListener('resize',schedule);

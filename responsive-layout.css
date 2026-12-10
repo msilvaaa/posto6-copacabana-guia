@@ -806,3 +806,9 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
  html[data-fluid-frame] body.home-page .site-contact-corner,
  html[data-fluid-frame] body.home-page .site-contact-corner:has(.whatsapp-host-caption) { top:var(--whatsapp-reservation-top,90px)!important; bottom:auto!important; }
 }
+
+/* Compositor movement avoids relayout of the floating contact while scrolling. */
+body[data-whatsapp-title] .site-contact-corner { will-change:translate; transition:translate 90ms linear; animation:none!important; }
+@media(prefers-reduced-motion:reduce) {
+ body[data-whatsapp-title] .site-contact-corner { transition:none; }
+}
