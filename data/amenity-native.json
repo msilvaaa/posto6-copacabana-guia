@@ -429,7 +429,13 @@
         "Abrillantador CIF: ayuda al secado de la vajilla.",
         "Pastillas Finish: detergente específico para el lavavajillas."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 300
+    },
+    "reference_fit": "xMidYMid meet",
+    "reference_columns": 2
   },
   "luminaria": {
     "title": {
