@@ -1411,6 +1411,33 @@
               }
             ],
             "country_flag": "🇧🇷"
+          },
+          {
+            "title": {
+              "pt": "Dakapizza",
+              "en": "Dakapizza",
+              "es": "Dakapizza"
+            },
+            "icon": "food",
+            "country_flag": "🇮🇹",
+            "items": [
+              {
+                "text": {
+                  "pt": "Dakapizza",
+                  "en": "Dakapizza",
+                  "es": "Dakapizza"
+                },
+                "href": "https://www.instagram.com/dakapizza/"
+              },
+              {
+                "text": {
+                  "pt": "Dakapizza",
+                  "en": "Dakapizza",
+                  "es": "Dakapizza"
+                },
+                "href": "https://www.google.com/maps/search/?api=1&query=Dakapizza%2C+Rio+de+Janeiro"
+              }
+            ]
           }
         ]
       },
