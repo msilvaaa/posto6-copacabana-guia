@@ -470,13 +470,13 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261205-authorship"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261210-amenity-instructions"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
-  <script src="/site.js?v=20261210-amenity-controls" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=20261210-mobile-amenity-contact" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261203-tablet-portrait-flow"/>
 <script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261210-amenity-controls"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261210-mobile-amenity-contact"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
