@@ -176,16 +176,16 @@
     "provenance": "Light photographic enhancement of the host-supplied hammock photograph on 2026-11-25; original vertical 2:3 composition retained, natural colour and proportional full-column display."
   },
   "-05.jpg": {
-    "src": "/assets/wifi/sala-trabalho-natural.png",
+    "src": "/assets/wifi/sala-trabalho-melhorada-20261210.webp",
     "width": 1024,
-    "height": 1536,
+    "height": 1535,
     "position": "50% 50%",
     "alt": {
       "pt": "Mesa de trabalho e mesa de jantar do apartamento junto à janela",
       "en": "Apartment workspace and dining table beside the window",
       "es": "Espacio de trabajo y mesa de comedor del apartamento junto a la ventana"
     },
-    "provenance": "Light enhancement of the host-supplied real workspace photograph on 2026-11-25; original vertical 2:3 composition retained, natural colours, proportional full-column display."
+    "provenance": "Previously enhanced matching host photograph jantar-escritorio-vertical-airbnb.jpg, applied 2026-12-10."
   },
   "-12.jpg": {
     "topic_photos": {
