@@ -44,6 +44,7 @@ def build_detail(page,photos):
  reference_class='reference-grid reference-grid--last-centered' if columns==2 and len(figures)==3 else 'reference-grid'
  if key in ('tabua','banheiro','lavabo'): reference_class+=' reference-grid--ironing'
  if key=='sofacama': reference_class+=' reference-grid--sofa'
+ if key=='fechadura': reference_class+=' reference-grid--lock'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
  following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} {e(following_airport["name"][lang])} ({e(following_airport["code"])})</h2></section>') if following_airport else ''
@@ -60,7 +61,7 @@ def build_detail(page,photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261210-sofa-reference"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261210-reference-polish"/>
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
 <section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" fetchpriority="high" decoding="async" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>
