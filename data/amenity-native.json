@@ -36,7 +36,18 @@
         322
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "LIGHT OFF: apaga a luz do aparelho durante a noite."
+      ],
+      "en": [
+        "LIGHT OFF: switches off the unit’s display light at night."
+      ],
+      "es": [
+        "LIGHT OFF: apaga la luz del equipo por la noche."
+      ]
+    }
   },
   "cofre": {
     "title": {
@@ -81,7 +92,21 @@
         234
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Teclado para digitar a senha e alavanca para travar o cofre.",
+        "Cofre com a porta aberta: espaço para guardar seus objetos."
+      ],
+      "en": [
+        "Keypad for entering the code and handle for locking the safe.",
+        "Safe with the door open: space for your belongings."
+      ],
+      "es": [
+        "Teclado para introducir la clave y palanca para cerrar la caja fuerte.",
+        "Caja fuerte abierta: espacio para guardar sus objetos."
+      ]
+    }
   },
   "fechadura": {
     "title": {
@@ -126,7 +151,21 @@
         424
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Toque no centro da tela para acender o teclado.",
+        "Digite sua senha e toque na tecla de confirmação marcada em vermelho."
+      ],
+      "en": [
+        "Touch the centre of the screen to light up the keypad.",
+        "Enter your code and touch the confirmation key marked in red."
+      ],
+      "es": [
+        "Toque el centro de la pantalla para encender el teclado.",
+        "Introduzca su clave y toque la tecla de confirmación marcada en rojo."
+      ]
+    }
   },
   "geladeira": {
     "title": {
@@ -193,7 +232,21 @@
         300
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "Registros do chuveiro: 1 geral; 2 água quente; 3 duchinha; 4 água fria.",
+        "Torneira da pia: siga as setas para escolher água quente ou fria."
+      ],
+      "en": [
+        "Shower controls: 1 main; 2 hot water; 3 handheld shower; 4 cold water.",
+        "Basin tap: follow the arrows to choose hot or cold water."
+      ],
+      "es": [
+        "Mandos de la ducha: 1 general; 2 agua caliente; 3 ducha de mano; 4 agua fría.",
+        "Grifo del lavabo: siga las flechas para elegir agua caliente o fría."
+      ]
+    }
   },
   "lavabo": {
     "title": {
@@ -236,7 +289,21 @@
         300
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "Registros do chuveiro: 1 geral; 2 água quente; 3 duchinha; 4 água fria.",
+        "Torneira da pia: siga as setas para escolher água quente ou fria."
+      ],
+      "en": [
+        "Shower controls: 1 main; 2 hot water; 3 handheld shower; 4 cold water.",
+        "Basin tap: follow the arrows to choose hot or cold water."
+      ],
+      "es": [
+        "Mandos de la ducha: 1 general; 2 agua caliente; 3 ducha de mano; 4 agua fría.",
+        "Grifo del lavabo: siga las flechas para elegir agua caliente o fría."
+      ]
+    }
   },
   "lixeira": {
     "title": {
@@ -284,7 +351,21 @@
         410
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "Descarte na lixeira da escada, em frente ao elevador de serviço.",
+        "Lixeira do térreo: alternativa para vidro, objetos cortantes e resíduos orgânicos."
+      ],
+      "en": [
+        "Use the rubbish chute on the stairs, opposite the service lift.",
+        "Ground-floor bin: an alternative for glass, sharp objects and organic waste."
+      ],
+      "es": [
+        "Use el depósito de basura de la escalera, frente al ascensor de servicio.",
+        "Contenedor de la planta baja: alternativa para vidrio, objetos cortantes y residuos orgánicos."
+      ]
+    }
   },
   "louca": {
     "title": {
@@ -324,7 +405,21 @@
         270
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "CIF secante: produto próprio para auxiliar a secagem da louça.",
+        "Finish em pastilhas: detergente próprio para a lava-louças."
+      ],
+      "en": [
+        "CIF rinse aid: helps dishes dry in the dishwasher.",
+        "Finish tablets: detergent designed for the dishwasher."
+      ],
+      "es": [
+        "Abrillantador CIF: ayuda al secado de la vajilla.",
+        "Pastillas Finish: detergente específico para el lavavajillas."
+      ]
+    }
   },
   "luminaria": {
     "title": {
@@ -366,7 +461,21 @@
         392
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "Botão na base: liga e desliga a luminária.",
+        "Botão superior: alterna a cor da luz."
+      ],
+      "en": [
+        "Base button: switches the lamp on and off.",
+        "Top button: changes the light colour."
+      ],
+      "es": [
+        "Botón de la base: enciende y apaga la lámpara.",
+        "Botón superior: cambia el color de la luz."
+      ]
+    }
   },
   "luzquarto": {
     "title": {
@@ -402,7 +511,18 @@
         516
       ]
     ],
-    "ordered": false
+    "ordered": false,
+    "reference_captions": {
+      "pt": [
+        "Use o botão indicado pela seta no controle preso à porta de correr para acender ou apagar a luz."
+      ],
+      "en": [
+        "Use the arrow-marked button on the remote attached to the sliding door to switch the light on or off."
+      ],
+      "es": [
+        "Use el botón señalado en el control fijado a la puerta corredera para encender o apagar la luz."
+      ]
+    }
   },
   "portao": {
     "title": {
@@ -444,7 +564,18 @@
         "width": 1536,
         "height": 1024
       }
-    ]
+    ],
+    "reference_captions": {
+      "pt": [
+        "Entradas do prédio: Rua Júlio de Castilhos à esquerda e Rua Raul Pompéia à direita."
+      ],
+      "en": [
+        "Building entrances: Rua Júlio de Castilhos on the left and Rua Raul Pompéia on the right."
+      ],
+      "es": [
+        "Entradas del edificio: Rua Júlio de Castilhos a la izquierda y Rua Raul Pompéia a la derecha."
+      ]
+    }
   },
   "roupas": {
     "title": {
@@ -496,7 +627,24 @@
       ]
     ],
     "ordered": true,
-    "reference_columns": 2
+    "reference_columns": 2,
+    "reference_captions": {
+      "pt": [
+        "Escolha o nível da água no seletor indicado pela seta.",
+        "Selecione o tipo de lavagem no seletor indicado.",
+        "Pressione o botão laranja INICIAR/DESLIGAR para iniciar a lavagem."
+      ],
+      "en": [
+        "Choose the water level using the arrow-marked dial.",
+        "Choose the wash programme using the indicated dial.",
+        "Press the orange INICIAR/DESLIGAR button to start washing."
+      ],
+      "es": [
+        "Elija el nivel del agua con el selector señalado.",
+        "Seleccione el programa de lavado con el selector indicado.",
+        "Pulse el botón naranja INICIAR/DESLIGAR para iniciar el lavado."
+      ]
+    }
   },
   "sofacama": {
     "title": {
@@ -541,7 +689,21 @@
         424
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Com o sofá fechado, segure a parte frontal do assento.",
+        "Puxe o assento para a frente até estender o sofá-cama."
+      ],
+      "en": [
+        "With the sofa closed, hold the front of the seat.",
+        "Pull the seat forward to extend the sofa bed."
+      ],
+      "es": [
+        "Con el sofá cerrado, sujete la parte frontal del asiento.",
+        "Tire del asiento hacia delante para extender el sofá cama."
+      ]
+    }
   },
   "tabua": {
     "title": {
@@ -586,7 +748,21 @@
         404
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Abra a tábua e levante a estrutura de apoio.",
+        "Encaixe as duas pontas metálicas indicadas para firmar o apoio."
+      ],
+      "en": [
+        "Open the ironing board and raise its support frame.",
+        "Fit the two indicated metal ends together to secure the support."
+      ],
+      "es": [
+        "Abra la tabla y levante la estructura de apoyo.",
+        "Encaje las dos puntas metálicas señaladas para asegurar el apoyo."
+      ]
+    }
   },
   "tvquarto": {
     "title": {
@@ -603,18 +779,18 @@
     "copy": {
       "pt": [
         "Ligue a TV.",
-        "Pressione o botão Home no controle mostrado na foto. Consulte as fotos de referência abaixo.",
-        "Selecione a opção BTV na tela."
+        "Pressione SOURCE no controle mostrado abaixo.",
+        "Selecione HDMI 1 na tela da TV, conforme a imagem abaixo."
       ],
       "en": [
         "Turn on the TV.",
-        "Press the Home button on the remote shown in the photo. See the reference photos below.",
-        "Select BTV on the screen."
+        "Press SOURCE on the remote shown below.",
+        "Select HDMI 1 on the TV screen, as shown below."
       ],
       "es": [
         "Enciende el televisor.",
-        "Pulsa el botón Home del mando que aparece en la foto. Consulta las fotos de referencia de abajo.",
-        "Selecciona BTV en la pantalla."
+        "Pulse SOURCE en el control mostrado abajo.",
+        "Seleccione HDMI 1 en la pantalla, como se muestra abajo."
       ]
     },
     "references": [
@@ -631,7 +807,21 @@
         400
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Pressione SOURCE, no alto do controle.",
+        "Na tela da TV, selecione HDMI 1."
+      ],
+      "en": [
+        "Press SOURCE at the top of the remote.",
+        "On the TV screen, select HDMI 1."
+      ],
+      "es": [
+        "Pulse SOURCE en la parte superior del control.",
+        "En la pantalla del televisor, seleccione HDMI 1."
+      ]
+    }
   },
   "tvsala": {
     "title": {
@@ -676,7 +866,21 @@
         420
       ]
     ],
-    "ordered": true
+    "ordered": true,
+    "reference_captions": {
+      "pt": [
+        "Pressione Home (ícone de casa) no controle.",
+        "Na tela inicial da TV, selecione o aplicativo BTV indicado pela seta."
+      ],
+      "en": [
+        "Press Home (house icon) on the remote.",
+        "On the TV home screen, select the BTV app indicated by the arrow."
+      ],
+      "es": [
+        "Pulse Home (icono de casa) en el control.",
+        "En la pantalla de inicio, seleccione la aplicación BTV señalada."
+      ]
+    }
   },
   "uber": {
     "title": {
@@ -739,6 +943,20 @@
         "es": "Aeropuerto Santos Dumont"
       },
       "code": "SDU"
+    },
+    "reference_captions": {
+      "pt": [
+        "Galeão: siga a placa de Estacionamento Administrativo para virar à esquerda novamente.",
+        "Acesso à área de embarque Uber: siga a sinalização e confira o ponto de encontro no aplicativo."
+      ],
+      "en": [
+        "Galeão: follow the Administrative Parking sign to turn left again.",
+        "Access to the Uber pickup area: follow the signs and check the meeting point in the app."
+      ],
+      "es": [
+        "Galeão: siga la señal de Estacionamiento Administrativo para girar otra vez a la izquierda.",
+        "Acceso a la zona de recogida de Uber: siga las señales y confirme el punto de encuentro en la aplicación."
+      ]
     }
   }
 }

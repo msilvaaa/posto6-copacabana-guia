@@ -29,10 +29,10 @@ def build_detail(page,photos):
  source='/comod-assets/pt-'+('lavabo' if key=='banheiro' else key)+'-1.jpg'
  figures=[]
  for i,(x,y,w,h) in enumerate(detail['references']):
-  caption=f'{labels[3]} {i+1}'
-  figures.append(f'<figure class="technical-reference" style="max-width:{w}px"><svg viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="{e(caption)}"><defs><clipPath id="reference-{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image href="{source}" width="900" height="1350" clip-path="url(#reference-{i})"/></svg><figcaption>{e(caption)}</figcaption></figure>')
+  caption=detail['reference_captions'][lang][i]
+  figures.append(f'<figure class="technical-reference" ><svg style="max-width:{w}px;margin-inline:auto" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="{e(caption)}"><defs><clipPath id="reference-{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image href="{source}" width="900" height="1350" clip-path="url(#reference-{i})"/></svg><figcaption>{e(caption)}</figcaption></figure>')
  if detail.get('reference_photos'):
-  figures=[f'<figure class="technical-reference"><img src="{e(p["src"])}" width="{p["width"]}" height="{p["height"]}" alt="{e(title)}"/><figcaption>{e(labels[3])} {i+1}</figcaption></figure>' for i,p in enumerate(detail['reference_photos'])]
+  figures=[f'<figure class="technical-reference"><img src="{e(p["src"])}" width="{p["width"]}" height="{p["height"]}" alt="{e(detail["reference_captions"][lang][i])}"/><figcaption>{e(detail["reference_captions"][lang][i])}</figcaption></figure>' for i,p in enumerate(detail['reference_photos'])]
  items=''.join(f'<li>{e(t)}</li>' for t in detail['copy'][lang])
  instructions_title=detail.get('instructions_title',{}).get(lang,labels[0])
  copy=f'<section class="detail-instructions"><h2>{e(instructions_title)}</h2><'+('ol' if detail['ordered'] else 'ul')+f' class="instruction-list">{items}</'+('ol' if detail['ordered'] else 'ul')+'></section>'
