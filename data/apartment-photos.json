@@ -1,29 +1,29 @@
 [
   {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/fd037ae0-7252-4ef2-bc75-6116067bf2f4.jpeg",
+    "src": "/assets/apartment/enhanced-01-large.jpg",
     "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/fd037ae0-7252-4ef2-bc75-6116067bf2f4.jpeg",
-    "width": 2126,
-    "height": 1409,
+    "width": 1540,
+    "height": 1021,
     "variants": [
       {
-        "src": "/assets/apartment/photo-01-small.jpg",
-        "width": 720,
+        "src": "/assets/apartment/enhanced-01-small.jpg",
+        "width": 719,
         "height": 477
       },
       {
-        "src": "/assets/apartment/photo-01.jpg",
+        "src": "/assets/apartment/enhanced-01-medium.jpg",
         "width": 1200,
-        "height": 795
+        "height": 796
       },
       {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/fd037ae0-7252-4ef2-bc75-6116067bf2f4.jpeg",
-        "width": 2126,
-        "height": 1409
+        "src": "/assets/apartment/enhanced-01-large.jpg",
+        "width": 1540,
+        "height": 1021
       }
     ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/fd037ae0-7252-4ef2-bc75-6116067bf2f4.jpeg",
-    "fallback_src": "/assets/apartment/photo-01.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
+    "full_src": "/assets/apartment/enhanced-01-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-01-medium.jpg",
+    "provenance": "Previously enhanced host photograph from sala-airbnb-melhorada.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
   },
   {
     "src": "https://a0.muscache.com/pictures/miso/Hosting-48382177/original/56a71458-93d4-4c62-8ced-f87191cb7f12.jpeg",
@@ -52,154 +52,159 @@
     "provenance": "Original photograph from the listing, no upscaling or recompression."
   },
   {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/81cb4de0-669a-496e-aaa2-0521cd263b99.jpeg",
+    "src": "/assets/apartment/enhanced-03-large.jpg",
     "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/81cb4de0-669a-496e-aaa2-0521cd263b99.jpeg",
-    "width": 2126,
-    "height": 1417,
+    "width": 1536,
+    "height": 1024,
     "variants": [
       {
-        "src": "/assets/apartment/photo-03-small.jpg",
+        "src": "/assets/apartment/enhanced-03-small.jpg",
         "width": 720,
         "height": 480
       },
       {
-        "src": "/assets/apartment/photo-03.jpg",
+        "src": "/assets/apartment/enhanced-03-medium.jpg",
         "width": 1200,
         "height": 800
       },
       {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/81cb4de0-669a-496e-aaa2-0521cd263b99.jpeg",
-        "width": 2126,
-        "height": 1417
+        "src": "/assets/apartment/enhanced-03-large.jpg",
+        "width": 1536,
+        "height": 1024
       }
     ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/81cb4de0-669a-496e-aaa2-0521cd263b99.jpeg",
-    "fallback_src": "/assets/apartment/photo-03.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
+    "full_src": "/assets/apartment/enhanced-03-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-03-medium.jpg",
+    "provenance": "Previously enhanced host photograph from quarto-frontal-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
   },
   {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/bcc06a53-dce9-4afe-921c-06de0a19fa6c.jpeg",
+    "src": "/assets/apartment/enhanced-04-large.jpg",
     "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/bcc06a53-dce9-4afe-921c-06de0a19fa6c.jpeg",
-    "width": 2126,
-    "height": 1417,
+    "width": 1024,
+    "height": 1536,
     "variants": [
       {
-        "src": "/assets/apartment/photo-04-small.jpg",
-        "width": 720,
-        "height": 480
-      },
-      {
-        "src": "/assets/apartment/photo-04.jpg",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/bcc06a53-dce9-4afe-921c-06de0a19fa6c.jpeg",
-        "width": 2126,
-        "height": 1417
-      }
-    ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/bcc06a53-dce9-4afe-921c-06de0a19fa6c.jpeg",
-    "fallback_src": "/assets/apartment/photo-04.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
-  },
-  {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/0fac3f2c-4f78-4632-bb45-42502483fc19.jpeg",
-    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/0fac3f2c-4f78-4632-bb45-42502483fc19.jpeg",
-    "width": 2126,
-    "height": 1417,
-    "variants": [
-      {
-        "src": "/assets/apartment/photo-05-small.jpg",
-        "width": 720,
-        "height": 480
-      },
-      {
-        "src": "/assets/apartment/photo-05.jpg",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/0fac3f2c-4f78-4632-bb45-42502483fc19.jpeg",
-        "width": 2126,
-        "height": 1417
-      }
-    ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/0fac3f2c-4f78-4632-bb45-42502483fc19.jpeg",
-    "fallback_src": "/assets/apartment/photo-05.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
-  },
-  {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/9512f927-8ee4-4ae9-8c04-025930664aa6.jpeg",
-    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/9512f927-8ee4-4ae9-8c04-025930664aa6.jpeg",
-    "width": 945,
-    "height": 1418,
-    "variants": [
-      {
-        "src": "/assets/apartment/photo-06-small.jpg",
+        "src": "/assets/apartment/enhanced-04-small.jpg",
         "width": 720,
         "height": 1080
       },
       {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/9512f927-8ee4-4ae9-8c04-025930664aa6.jpeg",
-        "width": 945,
-        "height": 1418
+        "src": "/assets/apartment/enhanced-04-medium.jpg",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "src": "/assets/apartment/enhanced-04-large.jpg",
+        "width": 1024,
+        "height": 1536
       }
     ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/9512f927-8ee4-4ae9-8c04-025930664aa6.jpeg",
-    "fallback_src": "/assets/apartment/photo-06.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
+    "full_src": "/assets/apartment/enhanced-04-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-04-medium.jpg",
+    "provenance": "Previously enhanced host photograph from banheiro-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
   },
   {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/571888eb-44dd-4d2b-a649-55bf2ac336d3.jpeg",
-    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/571888eb-44dd-4d2b-a649-55bf2ac336d3.jpeg",
-    "width": 2126,
-    "height": 1417,
+    "src": "/assets/apartment/enhanced-05-large.jpg",
+    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/0fac3f2c-4f78-4632-bb45-42502483fc19.jpeg",
+    "width": 1536,
+    "height": 1024,
     "variants": [
       {
-        "src": "/assets/apartment/photo-07-small.jpg",
+        "src": "/assets/apartment/enhanced-05-small.jpg",
         "width": 720,
         "height": 480
       },
       {
-        "src": "/assets/apartment/photo-07.jpg",
+        "src": "/assets/apartment/enhanced-05-medium.jpg",
         "width": 1200,
         "height": 800
       },
       {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/571888eb-44dd-4d2b-a649-55bf2ac336d3.jpeg",
-        "width": 2126,
-        "height": 1417
+        "src": "/assets/apartment/enhanced-05-large.jpg",
+        "width": 1536,
+        "height": 1024
       }
     ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/571888eb-44dd-4d2b-a649-55bf2ac336d3.jpeg",
-    "fallback_src": "/assets/apartment/photo-07.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
+    "full_src": "/assets/apartment/enhanced-05-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-05-medium.jpg",
+    "provenance": "Previously enhanced host photograph from cozinha-perspectiva-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
   },
   {
-    "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/aaeb0717-b0ee-4588-b849-db9bcb08060a.jpeg",
-    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/aaeb0717-b0ee-4588-b849-db9bcb08060a.jpeg",
-    "width": 2126,
-    "height": 1416,
+    "src": "/assets/apartment/enhanced-06-large.jpg",
+    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/9512f927-8ee4-4ae9-8c04-025930664aa6.jpeg",
+    "width": 1536,
+    "height": 1024,
     "variants": [
       {
-        "src": "/assets/apartment/photo-08-small.jpg",
+        "src": "/assets/apartment/enhanced-06-small.jpg",
         "width": 720,
         "height": 480
       },
       {
-        "src": "/assets/apartment/photo-08.jpg",
+        "src": "/assets/apartment/enhanced-06-medium.jpg",
         "width": 1200,
-        "height": 799
+        "height": 800
       },
       {
-        "src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/aaeb0717-b0ee-4588-b849-db9bcb08060a.jpeg",
-        "width": 2126,
-        "height": 1416
+        "src": "/assets/apartment/enhanced-06-large.jpg",
+        "width": 1536,
+        "height": 1024
       }
     ],
-    "full_src": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/aaeb0717-b0ee-4588-b849-db9bcb08060a.jpeg",
-    "fallback_src": "/assets/apartment/photo-08.jpg",
-    "provenance": "Original photograph from the listing, no upscaling or recompression."
+    "full_src": "/assets/apartment/enhanced-06-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-06-medium.jpg",
+    "provenance": "Previously enhanced host photograph from mesa-espaco-trabalho-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
+  },
+  {
+    "src": "/assets/apartment/enhanced-07-large.jpg",
+    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/571888eb-44dd-4d2b-a649-55bf2ac336d3.jpeg",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/assets/apartment/enhanced-07-small.jpg",
+        "width": 720,
+        "height": 480
+      },
+      {
+        "src": "/assets/apartment/enhanced-07-medium.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/assets/apartment/enhanced-07-large.jpg",
+        "width": 1536,
+        "height": 1024
+      }
+    ],
+    "full_src": "/assets/apartment/enhanced-07-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-07-medium.jpg",
+    "provenance": "Previously enhanced host photograph from sala-tv-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
+  },
+  {
+    "src": "/assets/apartment/enhanced-08-large.jpg",
+    "source": "https://a0.muscache.com/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDgzODIxNzc%3D/original/aaeb0717-b0ee-4588-b849-db9bcb08060a.jpeg",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/assets/apartment/enhanced-08-small.jpg",
+        "width": 720,
+        "height": 480
+      },
+      {
+        "src": "/assets/apartment/enhanced-08-medium.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/assets/apartment/enhanced-08-large.jpg",
+        "width": 1536,
+        "height": 1024
+      }
+    ],
+    "full_src": "/assets/apartment/enhanced-08-large.jpg",
+    "fallback_src": "/assets/apartment/enhanced-08-medium.jpg",
+    "provenance": "Previously enhanced host photograph from sala-ampla-airbnb.jpg; matched to the same original view on 2026-12-10. Responsive copies only; no new visual edits."
   }
 ]
