@@ -184,7 +184,6 @@
  const originalMaxWidth=heading.style.maxWidth;
  const container=heading.parentElement;
  const cover=document.body.classList.contains('home-page');
- const amenities=document.body.classList.contains('amenity-detail') || !!document.querySelector('.amenities-grid');
  const reference=cover ? document.querySelector('[data-cover-clock]') || heading : heading;
  if (!cover) {
   const row=document.createElement('div');row.className='guide-heading-row';
@@ -195,6 +194,15 @@
  function align() {
   if (!desktop.matches) {
    contact.style.visibility='visible';
+   if (!cover) {
+    const title=heading.getBoundingClientRect();
+    const button=contact.getBoundingClientRect();
+    const toolbar=document.querySelector('.site-toolbar');
+    const minimum=(toolbar?.getBoundingClientRect().bottom || 0)+12;
+    const maximum=window.innerHeight-button.height-32;
+    const top=Math.min(maximum,Math.max(minimum,title.top+(title.height-button.height)/2));
+    document.body.style.setProperty('--whatsapp-title-top',`${top}px`);
+   }
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
    return;
@@ -216,9 +224,9 @@
   const top=divider ? divider.bottom-button.height : title.y+(title.height-button.height)/2;
   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
   const toolbarBottom=toolbar ? box(toolbar).bottom : 0;
-  const contactTop=amenities ? Math.max(top,toolbarBottom+12) : top;
+  const contactTop=!cover ? Math.max(top,toolbarBottom+12) : top;
   document.body.style.setProperty('--whatsapp-title-top',`${contactTop}px`);
-  contact.style.visibility=amenities || top >= toolbarBottom-(cover ? 4 : 0) ? 'visible' : 'hidden';
+  contact.style.visibility=!cover || top >= toolbarBottom-(cover ? 4 : 0) ? 'visible' : 'hidden';
  }
  function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(align);}
  const observer=new ResizeObserver(schedule);
