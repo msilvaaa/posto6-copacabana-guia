@@ -792,3 +792,7 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
 @media (max-width:640px) {
  body.site-page:has(.amenities-grid) .section-photo-link::after { content:none!important; }
 }
+
+/* Give the ironing-board support detail more space than the overview. */
+.reference-grid.reference-grid--ironing { grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); max-width:650px; }
+.reference-grid--ironing > .technical-reference:last-child { width:100%; }
