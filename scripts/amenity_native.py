@@ -44,7 +44,7 @@ def build_detail(page,photos):
  reference_class='reference-grid reference-grid--last-centered' if columns==2 and len(figures)==3 else 'reference-grid'
  if key in ('tabua','banheiro','lavabo'): reference_class+=' reference-grid--ironing'
  if key=='sofacama': reference_class+=' reference-grid--sofa'
- if key=='fechadura': reference_class+=' reference-grid--lock'
+ if key in ('fechadura','lixeira'): reference_class+=' reference-grid--lock'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
  following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} {e(following_airport["name"][lang])} ({e(following_airport["code"])})</h2></section>') if following_airport else ''
