@@ -1384,6 +1384,33 @@
                 }
               }
             ]
+          },
+          {
+            "title": {
+              "pt": "TT Burger",
+              "en": "TT Burger",
+              "es": "TT Burger"
+            },
+            "icon": "food",
+            "items": [
+              {
+                "text": {
+                  "pt": "TT Burger",
+                  "en": "TT Burger",
+                  "es": "TT Burger"
+                },
+                "href": "https://ttburger.com.br/"
+              },
+              {
+                "text": {
+                  "pt": "TT Burger",
+                  "en": "TT Burger",
+                  "es": "TT Burger"
+                },
+                "href": "https://maps.app.goo.gl/Th7qs4sEpDBHkemt5"
+              }
+            ],
+            "country_flag": "🇧🇷"
           }
         ]
       },
@@ -1782,33 +1809,6 @@
                 "href": "https://www.google.com/maps/search/?api=1&query=Virtuoso%20Vinho%2C%20Rua%20Gomes%20Carneiro%2C%20130%2C%20Loja%20B%2C%20Ipanema%2C%20Rio%20de%20Janeiro"
               }
             ]
-          },
-          {
-            "title": {
-              "pt": "TT Burger",
-              "en": "TT Burger",
-              "es": "TT Burger"
-            },
-            "icon": "food",
-            "items": [
-              {
-                "text": {
-                  "pt": "TT Burger",
-                  "en": "TT Burger",
-                  "es": "TT Burger"
-                },
-                "href": "https://ttburger.com.br/"
-              },
-              {
-                "text": {
-                  "pt": "TT Burger",
-                  "en": "TT Burger",
-                  "es": "TT Burger"
-                },
-                "href": "https://maps.app.goo.gl/Th7qs4sEpDBHkemt5"
-              }
-            ],
-            "country_flag": "🇧🇷"
           },
           {
             "title": {
