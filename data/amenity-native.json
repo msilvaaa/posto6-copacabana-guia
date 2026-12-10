@@ -719,7 +719,12 @@
         "Con el sofá cerrado, sujete la parte frontal del asiento.",
         "Tire del asiento hacia delante para extender el sofá cama."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 360
+    },
+    "reference_columns": 2
   },
   "tabua": {
     "title": {

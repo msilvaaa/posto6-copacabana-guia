@@ -796,3 +796,6 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
 /* Give the ironing-board support detail more space than the overview. */
 .reference-grid.reference-grid--ironing { grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); max-width:650px; }
 .reference-grid--ironing > .technical-reference:last-child { width:100%; }
+
+/* Lift the exposure of both sofa-bed instruction photos equally. */
+.reference-grid--sofa .technical-reference svg { filter:brightness(1.22) contrast(.96); }
