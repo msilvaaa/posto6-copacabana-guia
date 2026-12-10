@@ -999,6 +999,11 @@
         "Galeão: siga la señal de Estacionamiento Administrativo para girar otra vez a la izquierda.",
         "Acceso a la zona de recogida de Uber: siga las señales y confirme el punto de encuentro en la aplicación."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 335
+    },
+    "reference_columns": 2
   }
 }
