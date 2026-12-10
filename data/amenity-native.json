@@ -347,8 +347,8 @@
       [
         148,
         920,
-        274,
-        410
+        284,
+        412
       ]
     ],
     "ordered": false,
@@ -365,7 +365,8 @@
         "Use el depósito de basura de la escalera, frente al ascensor de servicio.",
         "Contenedor de la planta baja: alternativa para vidrio, objetos cortantes y residuos orgánicos."
       ]
-    }
+    },
+    "reference_columns": 2
   },
   "louca": {
     "title": {
