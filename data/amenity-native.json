@@ -173,7 +173,12 @@
       "en": "Refrigerator",
       "es": "Nevera"
     },
-    "photo": 4,
+    "photo": {
+      "src": "/assets/amenities/geladeira-destaque.webp",
+      "width": 1536,
+      "height": 1024,
+      "position": "100% 50%"
+    },
     "copy": {
       "pt": [
         "O protetor de tensão atrás da geladeira pode desligá-la por cerca de 10 minutos quando há uma variação de energia, para proteger o equipamento.",
