@@ -787,3 +787,8 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner,
 html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:has(.whatsapp-host-caption) {
  top:var(--whatsapp-title-top,90px)!important; bottom:auto!important;
 }
+
+/* The mobile amenities cover uses the photo without the website overlay. */
+@media (max-width:640px) {
+ body.site-page:has(.amenities-grid) .section-photo-link::after { content:none!important; }
+}
