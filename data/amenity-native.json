@@ -496,7 +496,13 @@
         "Botón de la base: enciende y apaga la lámpara.",
         "Botón superior: cambia el color de la luz."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 200,
+      "height": 250
+    },
+    "reference_max_width": 200,
+    "reference_fit": "xMidYMid meet"
   },
   "luzquarto": {
     "title": {
@@ -847,7 +853,12 @@
         "Pulse SOURCE en la parte superior del control.",
         "En la pantalla del televisor, seleccione HDMI 1."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 300
+    },
+    "reference_fit": "xMidYMid meet"
   },
   "tvsala": {
     "title": {
@@ -906,7 +917,12 @@
         "Pulse Home (icono de casa) en el control.",
         "En la pantalla de inicio, seleccione la aplicación BTV señalada."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 300
+    },
+    "reference_fit": "xMidYMid meet"
   },
   "uber": {
     "title": {
@@ -983,6 +999,11 @@
         "Galeão: siga la señal de Estacionamiento Administrativo para girar otra vez a la izquierda.",
         "Acceso a la zona de recogida de Uber: siga las señales y confirme el punto de encuentro en la aplicación."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 335
+    },
+    "reference_columns": 2
   }
 }
