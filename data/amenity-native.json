@@ -347,8 +347,8 @@
       [
         148,
         920,
-        284,
-        412
+        274,
+        410
       ]
     ],
     "ordered": false,
@@ -366,7 +366,11 @@
         "Contenedor de la planta baja: alternativa para vidrio, objetos cortantes y residuos orgánicos."
       ]
     },
-    "reference_columns": 2
+    "reference_columns": 2,
+    "reference_frame": {
+      "width": 284,
+      "height": 412
+    }
   },
   "louca": {
     "title": {
