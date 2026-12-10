@@ -62,5 +62,14 @@
     ],
     "coordinate_source": "ArcGIS PointAddress",
     "verified_at": "2026-11-30"
+  },
+  "https://www.google.com/maps/search/?api=1&query=Dakapizza%2C+Rua+Gomes+Carneiro%2C+130%2C+Ipanema%2C+Rio+de+Janeiro": {
+    "label": "Dakapizza - Rua Gomes Carneiro, 130, Ipanema",
+    "coordinates": [
+      -43.1946673,
+      -22.9844968
+    ],
+    "coordinate_source": "Same street address as verified Virtuoso Vinho destination; address confirmed on https://www.instagram.com/dakapizza/",
+    "verified_at": "2026-12-10"
   }
 }
