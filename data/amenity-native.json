@@ -106,7 +106,12 @@
         "Teclado para introducir la clave y palanca para cerrar la caja fuerte.",
         "Caja fuerte abierta: espacio para guardar sus objetos."
       ]
-    }
+    },
+    "reference_frame": {
+      "width": 250,
+      "height": 180
+    },
+    "reference_columns": 2
   },
   "fechadura": {
     "title": {
