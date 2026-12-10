@@ -214,7 +214,7 @@
 .technical-reference { width: min(100%,var(--reference-max-width,250px)); margin: 0; }
 .technical-reference svg,.technical-reference img { display: block; width: 100%; height: auto; }
 .technical-reference figcaption { font: 400 12px/1.4 Arial,Helvetica,sans-serif; margin-top: 6px; color: #555; }
-.detail-video { width: fit-content; border: 1px solid #cbdcd6; padding: 8px 12px; margin: 12px 0; }
+.amenity-detail .detail-video { display: flex; width: fit-content; border: 1px solid #cbdcd6; padding: 8px 12px; margin: 12px auto; }
 .amenity-detail .native-title { max-width: 95%; }
 .amenity-detail .native-actions { margin-top: 24px; }
 @media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
