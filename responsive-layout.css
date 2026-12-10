@@ -777,3 +777,7 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
  html[data-fluid-frame] body.site-page .site-toolbar>:is(.site-step,.navigation-space) { height:56px; min-height:56px; }
  html[data-fluid-frame] body.site-page .site-reading { padding-top:calc(env(safe-area-inset-top,0px) + 64px); }
 }
+
+/* Amenities keep an opaque language strip in both appearance modes. */
+html[data-guide-layout] body:is(.amenity-detail,:has(.amenities-grid)) .site-toolbar { background:#fff!important; }
+html[data-theme="dark"][data-guide-layout] body:is(.amenity-detail,:has(.amenities-grid)) .site-toolbar { background:#000!important; }
