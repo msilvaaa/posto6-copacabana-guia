@@ -111,7 +111,12 @@
       "width": 250,
       "height": 180
     },
-    "reference_columns": 2
+    "reference_columns": 2,
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      420,
+      420
+    ]
   },
   "fechadura": {
     "title": {
