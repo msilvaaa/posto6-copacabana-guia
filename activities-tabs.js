@@ -5,13 +5,16 @@
  const tabs=[...visualTabs].sort((a,b)=>Number(a.dataset.activitiesTopic)-Number(b.dataset.activitiesTopic));
  const panels=[...document.querySelectorAll('.activities-topic-panel')];
  // Reserve the More flavours height so the delivery notice stays in one place.
- const deliveryReference=bar.getAttribute('data-delivery-reference');
+ const holidayReference=bar.getAttribute('data-holiday-reference');
+ const deliveryReference=bar.getAttribute('data-delivery-reference') ?? holidayReference;
  function alignDelivery() {
   if (deliveryReference===null) return;
   const reference=panels[Number(deliveryReference)];
   if (!reference) return;
   const parent=reference.parentElement;
-  const measure=reference.cloneNode(true);
+  let height=0;
+  for (const source of holidayReference!==null ? panels : [reference]) {
+  const measure=source.cloneNode(true);
   measure.hidden=false;
   measure.removeAttribute('id');
   measure.setAttribute('aria-hidden','true');
@@ -19,8 +22,9 @@
   measure.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
   measure.style.cssText=`position:absolute;visibility:hidden;pointer-events:none;display:flow-root;width:${parent.clientWidth}px;min-height:0;`;
   parent.append(measure);
-  const height=measure.offsetHeight;
+  height=Math.max(height,measure.offsetHeight);
   measure.remove();
+  }
   panels.forEach(panel=>{panel.style.display='flow-root';panel.style.minHeight=`${height}px`;});
  }
  function select(index,remember=false,focus=false) {
