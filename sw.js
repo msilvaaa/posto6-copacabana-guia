@@ -11,8 +11,14 @@ async function download(lang,client){
   const manifest=await response.json();
   const urls=manifest.languages[lang];if(!urls)throw new Error('language');
   const name=PREFIX+lang+'-'+manifest.version;
+  const meta=await caches.open(META);const saved=await meta.match('/offline-ready/'+lang);const prior=saved?await saved.json():null;
+  // A completed, unchanged guide needs no per-file cache scan on navigation.
+  if(prior?.name===name && await caches.has(name)) {
+   await meta.put('/offline-last-language',new Response(lang));
+   await tell(client,{type:'ready'});return;
+  }
   const cache=await caches.open(name);let done=0;let failed=false;
-  const meta=await caches.open(META);const saved=await meta.match('/offline-ready/'+lang);const prior=saved?await saved.json():null;const previous=prior?await caches.open(prior.name):null;
+  const previous=prior?await caches.open(prior.name):null;
   await tell(client,{type:'progress',done,total:urls.length});
   const queue=[...urls];
   await Promise.all(Array.from({length:4},async()=>{
