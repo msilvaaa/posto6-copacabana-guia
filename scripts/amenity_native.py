@@ -31,7 +31,8 @@ def build_detail(page,photos):
  for i,(x,y,w,h) in enumerate(detail['references']):
   caption=detail['reference_captions'][lang][i]
   frame=detail.get('reference_frame',{'width':w,'height':h});fw=frame['width'];fh=frame['height']
-  figures.append(f'<figure class="technical-reference" ><svg style="max-width:{fw}px;margin-inline:auto;aspect-ratio:{fw}/{fh}" viewBox="{x} {y} {w} {h}" width="{fw}" height="{fh}" preserveAspectRatio="{e(detail.get('reference_fit','xMidYMid slice'))}" role="img" aria-label="{e(caption)}"><defs><clipPath id="reference-{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image href="{source}" width="900" height="1350" clip-path="url(#reference-{i})"/></svg><figcaption>{e(caption)}</figcaption></figure>')
+  display_width=detail.get('reference_display_widths',[fw]*len(detail['references']))[i]
+  figures.append(f'<figure class="technical-reference" ><svg style="max-width:{display_width}px;margin-inline:auto;aspect-ratio:{fw}/{fh}" viewBox="{x} {y} {w} {h}" width="{fw}" height="{fh}" preserveAspectRatio="{e(detail.get('reference_fit','xMidYMid slice'))}" role="img" aria-label="{e(caption)}"><defs><clipPath id="reference-{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image href="{source}" width="900" height="1350" clip-path="url(#reference-{i})"/></svg><figcaption>{e(caption)}</figcaption></figure>')
  if detail.get('reference_photos'):
   figures=[f'<figure class="technical-reference"><img src="{e(p["src"])}" width="{p["width"]}" height="{p["height"]}" alt="{e(detail["reference_captions"][lang][i])}"/><figcaption>{e(detail["reference_captions"][lang][i])}</figcaption></figure>' for i,p in enumerate(detail['reference_photos'])]
  items=''.join(f'<li>{e(t)}</li>' for t in detail['copy'][lang])
@@ -47,6 +48,7 @@ def build_detail(page,photos):
  if key in ('tvquarto','tvsala'): reference_class+=' reference-grid--tv'
  if key=='sofacama': reference_class+=' reference-grid--sofa'
  if key in ('fechadura','lixeira'): reference_class+=' reference-grid--lock'
+ if detail.get('reference_layout')=='stacked':reference_class+=' reference-grid--stacked'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
  following_steps=''.join(f'<li>{e(t)}</li>' for t in following_airport.get('copy',{}).get(lang,[])) if following_airport else ''
@@ -64,7 +66,7 @@ def build_detail(page,photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261211-ironing-max"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261211-stacked-references"/>
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
 <section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" fetchpriority="high" decoding="async" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>

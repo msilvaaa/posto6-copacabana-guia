@@ -868,3 +868,9 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[hre
 .reference-grid.reference-grid--tv { grid-template-columns:minmax(0,1fr) minmax(0,2.2fr); max-width:740px; }
 /* Maximize the support detail while retaining the overview beside it. */
 .reference-grid.reference-grid--board { grid-template-columns:minmax(80px,.22fr) minmax(0,1fr); max-width:none; }
+
+/* Larger sequential instruction images, with each caption directly beneath. */
+.reference-grid.reference-grid--stacked { display:flex; flex-direction:column; align-items:center; gap:24px; max-width:600px; }
+.reference-grid--stacked>.technical-reference { display:block; width:100%; max-width:none; }
+.reference-grid--stacked>.technical-reference>svg { margin-inline:auto; }
+.reference-grid--stacked>.technical-reference>figcaption { margin-top:8px; }
