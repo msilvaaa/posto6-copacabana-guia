@@ -79,11 +79,11 @@ def render(source,page,index=0):
  heading=panel.all(lambda n:n.tag=='h1')[0];position=panel.children.index(heading)+1
  tab_order=[1,0] if suffix=='-11.jpg' else [0,2,1] if suffix=='-12.jpg' else range(len(labels))
  tabs=''.join(f'<a id="activities-tab-{i}" role="tab" data-activities-topic="{i}" aria-controls="activities-panel-{i}" aria-selected="{str(i==index).lower()}" tabindex="{0 if i==index else -1}" href="{topic_url(page,i)}"'+(' aria-current="page"' if i==index else '')+f'>{escape(label)}</a>' for i in tab_order for label in [labels[i]])
- reference = ' data-delivery-reference="1"' if suffix=='-12.jpg' else ''
+ reference = ''
  nav=fragment(f'<nav{reference} class="activities-topic-tabs" style="--topic-count:{len(labels)}" role="tablist" aria-label="{escape(body.attrs["data-activities-title"],quote=True)}">{tabs}</nav>')
  panel.insert(position,nav)
  for i,topic in enumerate(panels):panel.insert(position+i+1,topic)
- for card in bottom_cards:card.remove();panel.add(card)
+ for offset,card in enumerate(bottom_cards):card.remove();panel.insert(position+1+offset,card)
  panel.add(footer)
  pages=json.loads((ROOT/'data/guide-pages.json').read_text())
  translated={p['lang']:p for p in pages if p['image']['src'].endswith(suffix)}
