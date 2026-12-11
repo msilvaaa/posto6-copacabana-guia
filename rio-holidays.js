@@ -28,7 +28,15 @@
  }
  function alignHeadings(){
   const panel=node.closest('.native-panel'),reference=panel.querySelector('.native-card:has(.native-icon.parking) h2')||panel.querySelector('.activities-topic-panel:not([hidden]) .native-card h2');if(!reference)return;
-  const range=document.createRange();range.selectNodeContents(reference);const x=range.getBoundingClientRect().left;
+  const range=document.createRange();range.selectNodeContents(reference);let x=range.getBoundingClientRect().left;
+  const sightseeing=panel.querySelector('#activities-panel-0');
+  if(sightseeing){
+   const visible=panel.querySelector('.activities-topic-panel:not([hidden])');
+   const copy=sightseeing.cloneNode(true);copy.hidden=false;copy.inert=true;copy.removeAttribute('id');copy.setAttribute('aria-hidden','true');
+   copy.style.cssText=`position:absolute;visibility:hidden;pointer-events:none;display:flow-root;width:${visible.clientWidth}px;min-height:0;`;
+   panel.append(copy);const title=copy.querySelector('.native-card h2');
+   range.selectNodeContents(title);x=visible.getBoundingClientRect().left+range.getBoundingClientRect().left-copy.getBoundingClientRect().left;copy.remove();
+  }
   for(const card of panel.querySelectorAll('.centered-stay-copy,.rio-holidays')){
    card.style.setProperty('--stay-heading-offset',Math.max(0,(x-card.getBoundingClientRect().left)*card.offsetWidth/card.getBoundingClientRect().width)+'px');
   }
