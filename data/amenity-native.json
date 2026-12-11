@@ -794,7 +794,12 @@
         "Abra la tabla y levante la estructura de apoyo.",
         "Encaje las dos puntas metálicas señaladas para asegurar el apoyo."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      300,
+      600
+    ]
   },
   "tvquarto": {
     "title": {
@@ -853,7 +858,12 @@
         "Pulse SOURCE en la parte superior del control.",
         "En la pantalla del televisor, seleccione HDMI 1."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      160,
+      600
+    ]
   },
   "tvsala": {
     "title": {
@@ -912,7 +922,12 @@
         "Pulse Home (icono de casa) en el control.",
         "En la pantalla de inicio, seleccione la aplicación BTV señalada."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      160,
+      600
+    ]
   },
   "uber": {
     "title": {
