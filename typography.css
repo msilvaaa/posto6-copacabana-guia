@@ -18,3 +18,6 @@
 }
 :root[data-guide-layout] body:is(.site-page,.home-page) .rio-holidays :is(.holiday-month,[data-holiday-list],[data-holiday-list] li) { font-size:var(--guide-type-body)!important; line-height:1.5!important; }
 :root[data-guide-layout] body:is(.site-page,.home-page) .rio-holidays [data-holiday-list] li>small { font-size:var(--guide-type-meta)!important; line-height:1.4!important; }
+:root[data-guide-layout] body:is(.site-page,.home-page) .native-panel .guide-content .bakery-links>.phone-bakery-name {
+ font-size:var(--guide-type-body)!important; line-height:1.5!important;
+}
