@@ -256,7 +256,12 @@
         "Mandos de la ducha: 1 general; 2 agua caliente; 3 ducha de mano; 4 agua fría.",
         "Grifo del lavabo: siga las flechas para elegir agua caliente o fría."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      420,
+      560
+    ]
   },
   "lavabo": {
     "title": {
@@ -313,7 +318,12 @@
         "Mandos de la ducha: 1 general; 2 agua caliente; 3 ducha de mano; 4 agua fría.",
         "Grifo del lavabo: siga las flechas para elegir agua caliente o fría."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      420,
+      560
+    ]
   },
   "lixeira": {
     "title": {
@@ -671,7 +681,13 @@
         "Seleccione el programa de lavado con el selector indicado.",
         "Pulse el botón naranja INICIAR/DESLIGAR para iniciar el lavado."
       ]
-    }
+    },
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      380,
+      380,
+      380
+    ]
   },
   "sofacama": {
     "title": {
