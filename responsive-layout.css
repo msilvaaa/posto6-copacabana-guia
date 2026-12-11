@@ -818,3 +818,10 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
 html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner:has(.whatsapp-host-caption) {
  position:sticky!important; top:var(--contact-sticky-top,80px)!important; bottom:auto!important; right:auto!important; left:auto!important; translate:none!important; transform:none!important; transition:none!important; pointer-events:auto;
 }
+
+/* Tablet shopping icons use the Americanas/craft-fair reference size. */
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.bag,.fruit-cart) { width:56px!important; height:56px!important; flex:0 0 56px!important; }
+ html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) { grid-template-columns:56px minmax(0,max-content); }
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon.fruit-cart>svg { width:100%; height:100%; }
+}

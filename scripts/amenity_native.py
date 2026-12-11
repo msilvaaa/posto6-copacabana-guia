@@ -61,7 +61,7 @@ def build_detail(page,photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261211-follow-whatsapp"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261211-tablet-shopping-icons"/>
 </head>
 <body class="site-page native-guide amenity-detail"><div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">
 <section class="native-chapter"><div class="native-visual"><div class="native-photo"><img src="{e(src)}" width="{width}" height="{height}" alt="{e(title)}" fetchpriority="high" decoding="async" style="object-position:{e(photo.get('position','50% 50%') if isinstance(photo,dict) else '50% 50%')}"/></div></div>
