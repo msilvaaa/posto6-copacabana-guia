@@ -111,7 +111,12 @@
       "width": 250,
       "height": 180
     },
-    "reference_columns": 2
+    "reference_columns": 2,
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      420,
+      420
+    ]
   },
   "fechadura": {
     "title": {
@@ -874,12 +879,7 @@
         "Pulse SOURCE en la parte superior del control.",
         "En la pantalla del televisor, seleccione HDMI 1."
       ]
-    },
-    "reference_layout": "stacked",
-    "reference_display_widths": [
-      160,
-      600
-    ]
+    }
   },
   "tvsala": {
     "title": {
@@ -938,12 +938,7 @@
         "Pulse Home (icono de casa) en el control.",
         "En la pantalla de inicio, seleccione la aplicación BTV señalada."
       ]
-    },
-    "reference_layout": "stacked",
-    "reference_display_widths": [
-      160,
-      600
-    ]
+    }
   },
   "uber": {
     "title": {
