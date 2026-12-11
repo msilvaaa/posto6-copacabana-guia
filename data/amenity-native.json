@@ -984,7 +984,24 @@
         "en": "Santos Dumont Airport",
         "es": "Aeropuerto Santos Dumont"
       },
-      "code": "SDU"
+      "code": "SDU",
+      "copy": {
+        "pt": [
+          "Após desembarcar, solicite a viagem no app da Uber.",
+          "Toque em “Rotas até o ponto de embarque” e siga o caminho indicado até a área de embarque.",
+          "Confira a placa do carro e o nome do motorista antes de entrar. O ponto pode variar conforme a categoria da viagem."
+        ],
+        "en": [
+          "After landing, request your ride in the Uber app.",
+          "Tap “Directions to pickup” and follow the route to the pickup area.",
+          "Check the car’s licence plate and the driver’s name before getting in. The pickup point may vary by ride type."
+        ],
+        "es": [
+          "Después de desembarcar, solicite el viaje en la app de Uber.",
+          "Toque “Indicaciones para llegar al punto de recogida” y siga la ruta hasta la zona de embarque.",
+          "Compruebe la matrícula del coche y el nombre del conductor antes de subir. El punto puede variar según la categoría del viaje."
+        ]
+      }
     },
     "reference_captions": {
       "pt": [

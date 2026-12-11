@@ -47,7 +47,8 @@ def build_detail(page,photos):
  if key in ('fechadura','lixeira'): reference_class+=' reference-grid--lock'
  refs=f'<section class="detail-references"><h2>{labels[1]}</h2><div class="{reference_class}" style="--reference-columns:{columns};--reference-max-width:{detail.get('reference_max_width',250)}px">{"".join(figures)}</div></section>' if figures else ''
  following_airport=detail.get('following_airport')
- following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} {e(following_airport["name"][lang])} ({e(following_airport["code"])})</h2></section>') if following_airport else ''
+ following_steps=''.join(f'<li>{e(t)}</li>' for t in following_airport.get('copy',{}).get(lang,[])) if following_airport else ''
+ following_section=(f'<section class="detail-instructions airport-followup"><h2>{e(following_airport["prefix"][lang])} {e(following_airport["name"][lang])} ({e(following_airport["code"])})</h2><ol class="instruction-list">{following_steps}</ol></section>') if following_airport else ''
  navigation=pagination(lang,page['previous'],page['next']) if page['previous'] or page['next'] else f'<a class="site-step" aria-label="{e(page["back"]["label"].removeprefix("← "))}" href="{e(page["back"]["href"])}">{arrow(True)}</a>'
  nav=toolbar(lang,page['languages'],home_href=page['back']['href'],home_label=page['back']['label'].removeprefix('← '))
  return f'''<!DOCTYPE html>
