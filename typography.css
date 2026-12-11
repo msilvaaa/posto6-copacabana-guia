@@ -21,3 +21,10 @@
 :root[data-guide-layout] body:is(.site-page,.home-page) .native-panel .guide-content .bakery-links>.phone-bakery-name {
  font-size:var(--guide-type-body)!important; line-height:1.5!important;
 }
+/* Keep instruction numbers/bullets close to the start of their text. */
+:root[data-guide-layout] body.amenity-detail .instruction-list {
+ text-align:left!important; list-style-position:outside; padding-inline:1.5em 0;
+}
+:root[data-guide-layout] body.amenity-detail .instruction-list>li {
+ text-align:left!important; padding-inline:.2em 0;
+}
