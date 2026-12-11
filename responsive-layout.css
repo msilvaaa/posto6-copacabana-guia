@@ -827,3 +827,10 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
 }
 
 .guide-topic-chapter .restaurant-delivery-notice { margin-top:8px!important; margin-bottom:16px!important; }
+
+/* Keep restaurant names and country flags together; leave room for walking pins. */
+html[data-guide-layout] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,320px); }
+html[data-guide-layout] .native-restaurant-card .place-website .native-link { white-space:nowrap; }
+@media(max-width:640px) {
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,300px); }
+}
