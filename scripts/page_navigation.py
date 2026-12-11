@@ -55,6 +55,7 @@ def with_toolbar_navigation(source, path=None):
         from social_preview import with_social_preview
         result = with_social_preview(result, path)
     result = result.replace("</head>", '<link rel="manifest" href="/manifest.webmanifest"/><link rel="apple-touch-icon" href="/assets/pwa/icon-192.png"/><script defer src="/pwa.js?v=20261211-idle-offline"></script></head>')
+    result = result.replace("</head>", '<link rel="stylesheet" href="/typography.css?v=20261211-uniform-type"/></head>')
     from authorship import notice
     lang = re.search(r'<html[^>]*lang="([a-z]+)"', result)[1][:2]
     result = result.replace('</head>', '<meta name="author" content="Posto6 Copacabana"/><meta name="copyright" content="Posto6 Copacabana — conteúdo próprio; terceiros conforme créditos e licenças"/></head>')

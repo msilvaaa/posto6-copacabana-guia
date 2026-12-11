@@ -1,0 +1,20 @@
+/* Shared reading scale. Decorative page titles keep their original artwork. */
+:root {
+ --guide-type-section:18px;
+ --guide-type-body:16px;
+ --guide-type-caption:14px;
+ --guide-type-meta:12px;
+}
+:root[data-guide-layout] body:is(.site-page,.home-page) :is(.native-card h2,.detail-instructions h2,.detail-references h2,.section-panel h2,.rio-holidays h2) {
+ font-size:var(--guide-type-section)!important; line-height:1.3!important;
+}
+:root[data-guide-layout] body:is(.site-page,.home-page) :is(.native-card-copy>p.native-body-copy,.native-card-copy>p.native-description,.instruction-list,.section-copy>p,.home-cover-subtitle,.home-cover-cta) {
+ font-size:var(--guide-type-body)!important; line-height:1.5!important;
+}
+:root[data-guide-layout] body:is(.site-page,.home-page) .native-link { font-size:var(--guide-type-body)!important; line-height:1.5!important; }
+:root[data-guide-layout] body:is(.site-page,.home-page) .native-panel .guide-content .place-website .native-link .venue-name { font-size:var(--guide-type-body)!important; }
+:root[data-guide-layout] body:is(.site-page,.home-page) :is(.technical-reference figcaption,.photo-grid figcaption,.activities-topic-tabs>a) {
+ font-size:var(--guide-type-caption)!important; line-height:1.4!important;
+}
+:root[data-guide-layout] body:is(.site-page,.home-page) .rio-holidays :is(.holiday-month,[data-holiday-list],[data-holiday-list] li) { font-size:var(--guide-type-body)!important; line-height:1.5!important; }
+:root[data-guide-layout] body:is(.site-page,.home-page) .rio-holidays [data-holiday-list] li>small { font-size:var(--guide-type-meta)!important; line-height:1.4!important; }
