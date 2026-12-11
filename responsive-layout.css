@@ -808,7 +808,13 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
 }
 
 /* Compositor movement avoids relayout of the floating contact while scrolling. */
-body[data-whatsapp-title] .site-contact-corner { will-change:translate; transition:translate 90ms linear; animation:none!important; }
+body[data-whatsapp-title] .site-contact-corner { transition:none; animation:none!important; }
 @media(prefers-reduced-motion:reduce) {
  body[data-whatsapp-title] .site-contact-corner { transition:none; }
+}
+
+html[data-fluid-frame] .whatsapp-scroll-rail { position:absolute; right:calc(16px + env(safe-area-inset-right,0px)); width:48px; z-index:100; pointer-events:none; }
+html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner,
+html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner:has(.whatsapp-host-caption) {
+ position:sticky!important; top:var(--contact-sticky-top,80px)!important; bottom:auto!important; right:auto!important; left:auto!important; translate:none!important; transform:none!important; transition:none!important; pointer-events:auto;
 }
