@@ -192,38 +192,25 @@
  }
  document.body.dataset.whatsappTitle='';
  let frame;
- let positioned=false;
- let rail;
- const originalParent=contact.parentElement;
  function moveContact(top) {
+  contact.style.setProperty('position','fixed','important');
   contact.style.setProperty('top','0px','important');
   contact.style.setProperty('bottom','auto','important');
   contact.style.translate=`0 ${top}px`;
  }
- function nativeContact(anchor) {
-  if (!rail) {
-   rail=document.createElement('div');rail.className='whatsapp-scroll-rail';
-   document.body.append(rail);rail.append(contact);
-  }
-  for (const name of ['top','bottom','translate','transition']) contact.style.removeProperty(name);
-  const r=anchor.getBoundingClientRect();
-  const top=window.scrollY+r.top+(r.height-contact.offsetHeight)/2;
-  const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
-  const minimum=(toolbar?.getBoundingClientRect().bottom || 0)+12;
-  rail.style.top=`${top}px`;
-  rail.style.height=`${Math.max(contact.offsetHeight,document.documentElement.scrollHeight-top-32)}px`;
-  rail.style.setProperty('--contact-sticky-top',`${minimum}px`);
- }
  function align() {
   if (!desktop.matches) {
    contact.style.visibility='visible';
-   if (!cover || matchMedia('(max-width:640px)').matches) nativeContact(cover ? reservation || heading : heading);
-   else if (rail) {originalParent.append(contact);rail.remove();rail=null;}
+   const anchor=cover ? reservation || heading : heading;
+   const r=anchor.getBoundingClientRect();
+   const h=contact.offsetHeight;
+   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
+   const minimum=(toolbar?.getBoundingClientRect().bottom || 0)+12;
+   moveContact(Math.max(minimum,Math.min(innerHeight-h-32,r.top+(r.height-h)/2)));
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
    return;
   }
-  if (rail) {originalParent.append(contact);rail.remove();rail=null;}
   const scale=Number(document.documentElement.dataset.guideScale)||1;
   const box=element=>{const r=element.getBoundingClientRect();return {left:r.left/scale,y:r.y/scale,width:r.width/scale,height:r.height/scale,bottom:r.bottom/scale};};
   const parent=box(container);
@@ -236,8 +223,9 @@
    if (heading.style.maxWidth!==width) heading.style.maxWidth=width;
   } else if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
   else heading.style.removeProperty('max-width');
-  const title=box(reference);
-  const dividerElement=cover && desktop.matches ? document.querySelector('.home-menu-rule') : null;
+  const title=box(cover && reservation && matchMedia('(min-width:641px) and (max-width:1366px) and (pointer:coarse)').matches ? reservation : reference);
+  const ipad=matchMedia('(min-width:641px) and (max-width:1366px) and (pointer:coarse)').matches;
+  const dividerElement=cover && desktop.matches && !ipad ? document.querySelector('.home-menu-rule') : null;
   const divider=dividerElement ? box(dividerElement) : null;
   const top=divider ? divider.bottom-button.height : title.y+(title.height-button.height)/2;
   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
@@ -252,7 +240,7 @@
  window.addEventListener('resize',schedule);
  window.addEventListener('pageshow',schedule);
  desktop.addEventListener('change',schedule);
- document.addEventListener('scroll',()=>{if(desktop.matches)schedule();},{capture:true,passive:true});
+ document.addEventListener('scroll',schedule,{capture:true,passive:true});
  document.fonts?.ready.then(schedule);
  // Align before the first animation frame, including on busy tablet browsers.
  align();
