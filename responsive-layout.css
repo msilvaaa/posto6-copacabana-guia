@@ -866,3 +866,5 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[hre
 :is(.reference-grid--board,.reference-grid--tv)>.technical-reference:last-child>* { grid-column:2; }
 
 .reference-grid.reference-grid--tv { grid-template-columns:minmax(0,1fr) minmax(0,2.2fr); max-width:740px; }
+/* Maximize the support detail while retaining the overview beside it. */
+.reference-grid.reference-grid--board { grid-template-columns:minmax(80px,.22fr) minmax(0,1fr); max-width:none; }
