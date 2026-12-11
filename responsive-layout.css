@@ -856,3 +856,11 @@ html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-lin
 html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-website .native-link { justify-content:flex-start!important; text-align:left!important; }
 html[data-fluid-frame] .shopping-chapter .guide-content .native-card .place-link-pair { width:min(100%,240px)!important; }
 html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:-44px!important; }
+
+/* Ironing-board photos share an image row and a caption row. */
+.reference-grid.reference-grid--board { grid-template-columns:minmax(0,1fr) minmax(0,1.8fr); max-width:700px; grid-template-rows:auto auto; row-gap:6px; }
+.reference-grid--board>.technical-reference { display:contents; }
+.reference-grid--board>.technical-reference>svg { grid-row:1; align-self:center; justify-self:center; }
+.reference-grid--board>.technical-reference>figcaption { grid-row:2; margin-top:0; align-self:start; }
+.reference-grid--board>.technical-reference:first-child>* { grid-column:1; }
+.reference-grid--board>.technical-reference:last-child>* { grid-column:2; }
