@@ -2161,7 +2161,8 @@
                 },
                 "href": "https://maps.app.goo.gl/LbApArJCxWKSpMzn6"
               }
-            ]
+            ],
+            "hide_icon": true
           },
           {
             "title": {
