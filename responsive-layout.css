@@ -850,3 +850,9 @@ html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://w
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-card-copy { grid-column:2; padding-inline:0; }
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:0; margin-inline:0; }
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .place-website .native-link { justify-content:flex-start; text-align:left; }
+
+/* All shopping websites share one column, including Americanas. */
+html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-link-pair { left:0!important; width:min(100%,280px)!important; margin-inline:auto!important; }
+html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-website .native-link { justify-content:flex-start!important; text-align:left!important; }
+html[data-fluid-frame] .shopping-chapter .guide-content .native-card .place-link-pair { width:min(100%,240px)!important; }
+html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:-44px!important; }

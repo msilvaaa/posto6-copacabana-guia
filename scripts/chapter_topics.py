@@ -34,6 +34,7 @@ def render(source,page,index=0):
  body=doc.all(lambda n:n.tag=='body')[0]
  chapters=doc.all(lambda n:n.has('native-chapter'))
  first=chapters[0];first.attrs['class']+=' guide-topic-chapter'
+ if suffix=='-13.jpg':first.attrs['class']+=' shopping-chapter'
  topic_photos=json.loads((ROOT/'data/guide-photo-upgrades.json').read_text()).get(suffix,{}).get('topic_photos',{})
  if topic_photos:
   photo=first.all(lambda n:n.has('native-photo'))[0]
