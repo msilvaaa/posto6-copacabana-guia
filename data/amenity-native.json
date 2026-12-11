@@ -517,7 +517,12 @@
       "height": 250
     },
     "reference_max_width": 200,
-    "reference_fit": "xMidYMid meet"
+    "reference_fit": "xMidYMid meet",
+    "reference_layout": "stacked",
+    "reference_display_widths": [
+      320,
+      320
+    ]
   },
   "luzquarto": {
     "title": {
