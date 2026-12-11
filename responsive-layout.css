@@ -834,3 +834,8 @@ html[data-guide-layout] .native-restaurant-card .place-website .native-link { wh
 @media(max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,300px); }
 }
+
+/* Americanas heading follows the same column as its website link. */
+html[data-guide-layout] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-card-heading { display:flex!important; width:min(100%,280px); margin-inline:auto; justify-content:flex-start!important; }
+html[data-guide-layout] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) h2 { width:auto; text-align:left!important; }
+html[data-fluid-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .native-card-heading { width:min(100%,240px); }
