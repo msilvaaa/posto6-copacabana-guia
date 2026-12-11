@@ -223,9 +223,8 @@
    if (heading.style.maxWidth!==width) heading.style.maxWidth=width;
   } else if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
   else heading.style.removeProperty('max-width');
-  const title=box(cover && reservation && matchMedia('(min-width:641px) and (max-width:1366px) and (pointer:coarse)').matches ? reservation : reference);
-  const ipad=matchMedia('(min-width:641px) and (max-width:1366px) and (pointer:coarse)').matches;
-  const dividerElement=cover && desktop.matches && !ipad ? document.querySelector('.home-menu-rule') : null;
+  const title=box(reference);
+  const dividerElement=cover && desktop.matches ? document.querySelector('.home-menu-rule') : null;
   const divider=dividerElement ? box(dividerElement) : null;
   const top=divider ? divider.bottom-button.height : title.y+(title.height-button.height)/2;
   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
