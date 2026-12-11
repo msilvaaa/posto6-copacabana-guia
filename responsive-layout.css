@@ -825,3 +825,5 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
  html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) { grid-template-columns:56px minmax(0,max-content); }
  html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon.fruit-cart>svg { width:100%; height:100%; }
 }
+
+.guide-topic-chapter .restaurant-delivery-notice { margin-top:8px!important; margin-bottom:16px!important; }
