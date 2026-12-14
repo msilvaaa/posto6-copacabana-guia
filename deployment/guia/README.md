@@ -26,6 +26,18 @@ HTML, dados, APIs, erros e respostas privadas não entram no cache do Worker.
 Arquivos visuais públicos podem ser reutilizados por cinco minutos, com versão
 própria na chave de cache. Caminhos e datas não recebem mais o prefixo `/guia`.
 
+## Cloudflare Workers Builds
+
+O arquivo `wrangler.jsonc` na raiz permite executar `npx wrangler deploy`
+sem parâmetros no projeto conectado `posto6-copacabana-guia`. Ele aponta para
+o mesmo roteador e preserva as rotas, o Durable Object e sua migração.
+A configuração desta pasta continua disponível para implantações explícitas.
+
+Nos comandos do Cloudflare, o campo de build pode ficar vazio e o comando de
+implantação pode ser `npx wrangler deploy`. Caso o painel ainda execute também
+o comando explícito durante o build, ambas as etapas encontram a configuração
+do roteador; a etapa de build pode ser removida depois para evitar duplicação.
+
 ## Verificação da migração
 
 Confira a raiz, os três idiomas, a troca de idiomas, as imagens e fontes, os links
