@@ -251,3 +251,7 @@ html[data-theme="dark"] .cover-local-clock { color:#fff; }
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] body.home-page .home-cover-subtitle { visibility:hidden; }
 }
+/* Lift the desktop introduction slightly without shifting nearby content. */
+@media (min-width:1101px) and (hover:hover) and (pointer:fine) {
+ html[data-desktop-frame] body.home-page .home-cover-subtitle { transform:translateY(-12px); }
+}
