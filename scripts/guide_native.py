@@ -196,7 +196,7 @@ def local_clocks(lang):
     }
     heading, cities, note = labels[lang]
     zones = ['America/Sao_Paulo', 'America/New_York', 'Europe/Rome', 'America/Argentina/Buenos_Aires', 'Asia/Singapore', 'Europe/London']
-    flags = ['/assets/flags/pt.svg', '/assets/flags/en-round.svg', '/assets/flags/it.svg', '/assets/flags/ar.svg', '/assets/flags/sg.svg', '/assets/flags/gb.svg']
+    flags = ['/assets/flags/pt.svg', '/assets/flags/en-round.png', '/assets/flags/it.svg', '/assets/flags/ar.svg', '/assets/flags/sg.svg', '/assets/flags/gb.svg']
     # Closest UTC-offset difference from Brasília first; flags stay paired with cities.
     clocks = ''.join(f'<div class="local-clock" data-time-zone="{zone}"><h3><img class="local-clock-flag" src="{flag}" alt="{e(city.split(" - ")[0])}" width="32" height="32"/><span>{e(city.split(" - ")[1])}</span></h3><time data-clock-time>--:--:--</time><span data-clock-date></span><small data-clock-offset></small></div>' for city, zone, flag in ((cities[i], zones[i], flags[i]) for i in [0, 3, 1, 5, 2, 4]))
     return f'<section class="native-card local-clocks" aria-labelledby="local-clocks-title"><h2 id="local-clocks-title">{e(heading)}</h2><div class="local-clocks-grid">{clocks}</div><p>{e(note)}</p></section>'
@@ -225,7 +225,7 @@ def exchange_rates(lang):
     }
     heading, names, note, loading, source = labels[lang]
     ids = ['usd-tourism', 'ars', 'eur', 'brl']
-    flags = ['/assets/flags/en-round.svg', '/assets/flags/ar.svg', '/assets/flags/eu.svg', '/assets/flags/pt.svg']
+    flags = ['/assets/flags/en-round.png', '/assets/flags/ar.svg', '/assets/flags/eu.svg', '/assets/flags/pt.svg']
     cards = ''.join(f'<div class="exchange-rate" data-exchange-id="{key}"><h4><img class="exchange-flag" src="{flag}" alt="{e(name)}" title="{e(name)}" width="28" height="28"/></h4><output>-</output><small data-exchange-unit></small><time></time></div>' for key, name, flag in zip(ids, names, flags))
     return f'<section class="exchange-rates" data-exchange-rates aria-labelledby="exchange-title"><h3 id="exchange-title">{e(heading)}</h3><div class="exchange-grid">{cards}</div><p data-exchange-status>{e(loading)}</p><p>{e(note)} <a href="https://docs.awesomeapi.com.br/api-de-moedas" target="_blank" rel="noopener noreferrer">{e(source)}: AwesomeAPI</a></p></section>'
 
@@ -472,8 +472,8 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/native-guide.css?v=20261210-amenity-instructions"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261211-tablet-orientation" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
-<link rel="stylesheet" href="/theme.css?v=20261214-system-colors"/>
-<script src="/theme.js?v=20261214-system-colors"></script>
+<link rel="stylesheet" href="/theme.css?v=20261214-flag-colors"/>
+<script src="/theme.js?v=20261119-dashboard-toggle"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
