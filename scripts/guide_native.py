@@ -473,7 +473,7 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261211-tablet-orientation" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261214-flag-colors"/>
-<script src="/theme.js?v=20261119-dashboard-toggle"></script>
+<script src="/theme.js?v=20261214-session-theme"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
