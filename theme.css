@@ -38,3 +38,6 @@ html[data-theme="dark"] .theme-toggle:hover { background:rgba(255,255,255,.18); 
 html[data-theme="dark"] .home-page .site-weather { color:#15383e; }
 html[data-theme="dark"] .content-links a { border-color:#777; }
 html[data-theme="dark"] .content-links a:first-child { background:#333; }
+
+/* Keep the US flag independent of browser theme adjustments. */
+img[src="/assets/flags/en-round.png"] { color-scheme:only light; forced-color-adjust:none; filter:none; mix-blend-mode:normal; }

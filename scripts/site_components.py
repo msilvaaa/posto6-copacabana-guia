@@ -68,7 +68,7 @@ def page_title(lang,name):
 
 
 def flag_src(code):
- return '/assets/flags/en-round.svg' if code=='en' else f'/assets/flags/{code}.svg'
+ return '/assets/flags/en-round.png' if code=='en' else f'/assets/flags/{code}.svg'
 
 
 def toolbar(lang, destinations, home_href=None, home_label=None):
