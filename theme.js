@@ -7,9 +7,10 @@
     en: {dark:'Switch to dark mode', light:'Switch to light mode'},
     es: {dark:'Activar modo oscuro', light:'Activar modo claro'}
   }[root.lang] || {dark:'Ativar modo escuro', light:'Ativar modo claro'};
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
   function stored() {
-    try {return localStorage.getItem(key) === 'dark' ? 'dark' : 'light';}
-    catch {return 'light';}
+    try {return sessionStorage.getItem(key);}
+    catch {return null;}
   }
   function apply(mode) {
     root.dataset.theme = mode === 'dark' ? 'dark' : 'light';
@@ -22,19 +23,30 @@
       if (symbol) symbol.textContent = dark ? '☀' : '☾';
     }
   }
-  apply(stored());
+  let choice = stored();
+  function sync() {
+    apply(choice || (system?.matches ? 'dark' : 'light'));
+  }
+  sync();
+  if (system?.addEventListener) system.addEventListener('change', sync);
+  else system?.addListener?.(sync);
   function setup() {
     apply(root.dataset.theme);
     for (const button of document.querySelectorAll('[data-theme-toggle]')) {
       button.addEventListener('click', () => {
         const mode = root.dataset.theme === 'dark' ? 'light' : 'dark';
-        try {localStorage.setItem(key, mode);} catch { /* The button also works without persistent storage. */ }
+        choice = mode;
+        try {sessionStorage.setItem(key, mode);} catch { /* The button also works without persistent storage. */ }
         apply(mode);
       });
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once:true});
   else setup();
-  window.addEventListener('storage', event => {if (event.key === key || event.key === null) apply(stored());});
-  window.addEventListener('pageshow', event => {if (event.persisted) apply(stored());});
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) {
+      choice = stored();
+      sync();
+    }
+  });
 })();
