@@ -22,6 +22,7 @@ class NativeGuideTests(unittest.TestCase):
     def test_migration_preserves_original_destinations_in_each_language(self):
         content = json.loads((ROOT / 'data/guide-native-content.json').read_text())
         pages = json.loads((ROOT / 'data/guide-pages.json').read_text())
+        direct = json.loads((ROOT / 'data/direct-map-links.json').read_text())
         for page in pages:
             if not any(page['image']['src'].endswith(key) for key in content):
                 continue
@@ -64,7 +65,7 @@ class NativeGuideTests(unittest.TestCase):
                     'tel:(21)7847-4197',
                 })
             with self.subTest(page=page['path']):
-                self.assertTrue(expected <= parser.destinations)
+                self.assertTrue({direct.get(url, url) for url in expected} <= parser.destinations)
 
     def test_content_and_photographs_are_available_in_all_languages(self):
         content = json.loads((ROOT / 'data/guide-native-content.json').read_text())

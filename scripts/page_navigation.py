@@ -40,7 +40,12 @@ def with_toolbar_navigation(source, path=None):
     result = with_centered_content(re.sub(r'(?m)^[ \t]+$', '', source))
     doc = parse(result)
     listing = json.loads((Path(__file__).resolve().parents[1] / 'data/airbnb-rating.json').read_text())['listing_id']
+    # Resolve after layout so walking distances still use their original keys.
+    maps = json.loads((Path(__file__).resolve().parents[1] / 'data/direct-map-links.json').read_text())
     for link in doc.all(lambda n:n.tag == 'a'):
+        href = link.attrs.get('href', '')
+        if href in maps:
+            link.attrs['href'] = maps[href]
         if urlparse(link.attrs.get('href', '')).scheme in ('http', 'https'):
             url = urlparse(link.attrs['href'])
             if url.hostname in ('www.airbnb.com','airbnb.com','www.airbnb.com.br','airbnb.com.br') and url.path.rstrip('/') == '/h/posto6copa':
@@ -51,6 +56,8 @@ def with_toolbar_navigation(source, path=None):
                 if 'title' in link.attrs:
                     link.attrs['title'] = link.attrs['title'].replace(old, new)
     result = re.sub(r'(?m)^[ \t]+$', '', doc.html())
+    if 'href="https://www.google.com/maps/' in result:
+        result = result.replace('</head>', '<link rel="preconnect" href="https://www.google.com"/></head>')
     if path is not None:
         from social_preview import with_social_preview
         result = with_social_preview(result, path)

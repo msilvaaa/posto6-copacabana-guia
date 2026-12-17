@@ -56,11 +56,14 @@ def main():
     sys.path.insert(0, str(ROOT / 'scripts'))
     from activities_topics import parse
     from content_layout import is_map_link
+    direct = json.loads((ROOT / 'data/direct-map-links.json').read_text())
+    original = {url: key for key, url in direct.items()}
     urls = {}
     for lang in ('pt','en','es'):
         for path in (ROOT/lang).rglob('index.html'):
             for link in parse(path.read_text()).all(is_map_link):
-                urls[link.attrs['href']] = unescape(re.sub('<[^>]+>', '', link.html())).strip()
+                href = link.attrs['href']
+                urls[original.get(href, href)] = unescape(re.sub('<[^>]+>', '', link.html())).strip()
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         entries = dict(pool.map(resolve, urls.items()))
     if 'https://maps.app.goo.gl/oHfNoJEv7JXWGAo18' in entries:
