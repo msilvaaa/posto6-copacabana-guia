@@ -406,3 +406,7 @@ html[data-theme="dark"] .house-ac-attention { background:#3a3019; box-shadow:ins
 
 /* Three laundry steps: two enlarged photos above the centered final step. */
 .reference-grid--last-centered > .technical-reference:last-child { grid-column: 1 / -1; }
+
+/* Center the pill across the heading and locations, excluding delivery. */
+html[data-desktop-frame] .illustrated-card > .native-card-copy:has(> .pharmacy-links) { display:contents; }
+html[data-desktop-frame] .native-card-copy > :is(.pharmacy-links,.pharmacy-delivery) { grid-column:2; }

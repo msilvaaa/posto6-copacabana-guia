@@ -469,7 +469,7 @@ def build_native(page, content, upgrades, photos):
   <title>{e(page_title(lang,title))}</title>
   <meta name="description" content="{e(page['description'])}"/>
   <link rel="stylesheet" href="/site-shell.css?v=20261210-clean-photos"/>
-  <link rel="stylesheet" href="/native-guide.css?v=20261210-amenity-instructions"/>
+  <link rel="stylesheet" href="/native-guide.css?v=20261215-pharmacy"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
   <script src="/site.js?v=20261211-tablet-orientation" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261214-flag-colors"/>
