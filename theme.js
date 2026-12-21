@@ -7,7 +7,12 @@
     en: {dark:'Switch to dark mode', light:'Switch to light mode'},
     es: {dark:'Activar modo oscuro', light:'Activar modo claro'}
   }[root.lang] || {dark:'Ativar modo escuro', light:'Ativar modo claro'};
-  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  // Keep a manual choice only when following links within the guide.
+  const navigation = window.performance?.getEntriesByType?.('navigation')[0];
+  const internal = document.referrer?.startsWith(window.location.origin + '/');
+  if (navigation?.type === 'reload' || (!internal && navigation?.type !== 'back_forward')) {
+    try {sessionStorage.removeItem(key);} catch { /* Storage may be disabled. */ }
+  }
   function stored() {
     try {return sessionStorage.getItem(key);}
     catch {return null;}
@@ -23,19 +28,12 @@
       if (symbol) symbol.textContent = dark ? '☀' : '☾';
     }
   }
-  let choice = stored();
-  function sync() {
-    apply(choice || (system?.matches ? 'dark' : 'light'));
-  }
-  sync();
-  if (system?.addEventListener) system.addEventListener('change', sync);
-  else system?.addListener?.(sync);
+  apply(stored());
   function setup() {
     apply(root.dataset.theme);
     for (const button of document.querySelectorAll('[data-theme-toggle]')) {
       button.addEventListener('click', () => {
         const mode = root.dataset.theme === 'dark' ? 'light' : 'dark';
-        choice = mode;
         try {sessionStorage.setItem(key, mode);} catch { /* The button also works without persistent storage. */ }
         apply(mode);
       });
@@ -45,8 +43,7 @@
   else setup();
   window.addEventListener('pageshow', event => {
     if (event.persisted) {
-      choice = stored();
-      sync();
+      apply(stored());
     }
   });
 })();
