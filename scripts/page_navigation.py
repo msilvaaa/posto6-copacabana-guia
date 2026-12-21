@@ -65,6 +65,7 @@ def with_toolbar_navigation(source, path=None):
     result = result.replace("</head>", '<link rel="stylesheet" href="/typography.css?v=20261211-instruction-spacing"/></head>')
     from authorship import notice
     lang = re.search(r'<html[^>]*lang="([a-z]+)"', result)[1][:2]
+    result = result.replace('</head>', f'<link rel="icon" type="image/png" sizes="72x72" href="/assets/flag-{lang}.png"/></head>')
     result = result.replace('</head>', '<meta name="author" content="Posto6 Copacabana"/><meta name="copyright" content="Posto6 Copacabana — conteúdo próprio; terceiros conforme créditos e licenças"/></head>')
     result = result.replace('</details></dialog>', notice(lang) + '</details></dialog>')
     result = result.replace('</body>', '<footer class="guide-source-signature">Posto6 Copacabana · posto6copacabana.com.br</footer></body>')
