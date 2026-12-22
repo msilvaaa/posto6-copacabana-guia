@@ -832,7 +832,10 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
 html[data-guide-layout] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,320px); }
 html[data-guide-layout] .native-restaurant-card .place-website .native-link { white-space:nowrap; }
 @media(max-width:640px) {
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,300px); }
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair,
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content :is(.place-link-pair,.bakery-links) { width:min(100%,300px); }
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-locations { left:0; }
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .bakery-links > .geo-map-link { position:relative; left:-8px; }
 }
 
 
