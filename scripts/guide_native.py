@@ -336,6 +336,12 @@ def build_native(page, content, upgrades, photos):
                     else:
                         bakery_nodes.append(f'<span class="phone-bakery-name">{e(item["text"][lang])}</span>'+node)
                 nodes=['<div class="bakery-links">'+''.join(bakery_nodes)+'</div>']
+            if page['image']['src'].endswith('-11.jpg'):
+                card_class = ' single-line-venue-links' if section['title']['pt']=='Café da manhã' else ''
+                marker = '<span aria-hidden="true">🥖</span> ' if section['icon']=='bread' else ''
+                heading = '' if section.get('hide_heading') else f'<h2>{marker}{e(section["title"][lang])}</h2>'
+                parts.append(f'<section class="native-card coffee-bars uniform-venue-labels{card_class}">{heading}<div class="native-card-copy">{"".join(nodes)}</div></section>')
+                continue
             name=section['icon']
             if page['image']['src'].endswith('-04.jpg'):
                 name=['phone-map','plane-trail','plane'][section_index]
@@ -351,8 +357,6 @@ def build_native(page, content, upgrades, photos):
                 name=['checkout-clock','checkout-check','checkout-luggage'][section_index]
             elif page['image']['src'].endswith('-14.jpg'):
                 name=['samu','police-car','hospital','pharmacy','fire'][section_index]
-            elif page['image']['src'].endswith('-11.jpg'):
-                name='coffee-bars' if section_index==1 else section['icon']
             elif page['image']['src'].endswith('-06.jpg'):
                 name=['rule','people'][section_index]
             elif page['image']['src'].endswith('-03.jpg') and section['title']['pt']=='Estacionamento':
@@ -398,8 +402,6 @@ def build_native(page, content, upgrades, photos):
             airport = page['image']['src'].endswith('-04.jpg') and section_index==2
             card_class = ' airport-card' if airport else ''
             if section['title']['pt']=='Sua estadia no Rio de Janeiro' or (page['image']['src'].endswith('-03.jpg') and section['title']['pt']=='Check-in'): card_class += ' centered-stay-copy'
-            if page['image']['src'].endswith('-11.jpg'): card_class += ' uniform-venue-labels'
-            if page['image']['src'].endswith('-11.jpg') and section['title']['pt']=='Café da manhã': card_class += ' single-line-venue-links'
             icon_markup = f'<span class="native-icon original-illustration {e(name)}">{art}</span>'
             if page['image']['src'].endswith('-04.jpg') and section_index==0:
                 address = section['items'][0]
@@ -471,13 +473,13 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261210-clean-photos"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261215-pharmacy"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
-  <script src="/site.js?v=20261211-tablet-orientation" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=20261215-native-scroll" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261215-light-opening"/>
 <script src="/theme.js?v=20261215-light-opening"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261215-phone-align"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=20261215-native-scroll"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>

@@ -9,7 +9,7 @@ html[data-fluid-frame] {
  --guide-title-height:min(34px,calc((var(--fluid-content-width) - 132px) / 10.4));
  overflow-x:hidden;
 }
-html[data-fluid-frame] body { height:auto; min-height:100dvh; overflow-x:hidden; overflow-y:auto; }
+html[data-fluid-frame] body { height:auto; min-height:100dvh; position:relative; overflow:clip visible; }
 html[data-fluid-frame] body.home-page .page-shell,
 html[data-fluid-frame] body.site-page .site-frame { position:relative; inset:auto; display:block; width:var(--fluid-content-width); max-width:none; height:auto; margin:0 auto; }
 html[data-fluid-frame] .page-stage { min-height:0; aspect-ratio:auto; }
@@ -296,12 +296,11 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,280px); }
 }
 
-/* Center bars, cafes and bakeries in the reading area without changing columns. */
-@media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card>.native-card-copy { position:relative; left:-44px; }
-}
+.native-card.coffee-bars .native-card-copy { padding:0; }
+html[data-guide-layout] .native-card.coffee-bars h2 { text-align:center; margin:0 0 8px; }
 
 /* Bakery map pins share the exact cafe map column. */
+html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-map-link { position:relative; left:-8px; }
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .bakery-links { width:min(100%,240px); }
 }
@@ -419,15 +418,8 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .rio-football .football-club h3 { align-self:start; }
 }
 
-/* Bar and cafe pictograms sit on the left, centered beside their link blocks. */
-@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon:is(.beer,.coffee-bars,.bread)) { position:relative; }
- html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.beer,.coffee-bars,.bread) { position:absolute; left:0; top:50%; transform:translateY(-50%); width:40px; height:40px; margin:0; }
-}
-
 /* Enlarge artwork inside existing phone slots; keep all link positions fixed. */
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .native-card .native-icon.original-illustration:is(.beer,.coffee-bars,.bread) { --topic-art-size:90%; }
  html[data-fluid-frame] .rio-football .football-crest { width:24px; height:24px; object-fit:contain; transform-origin:center; }
  html[data-fluid-frame] .rio-football [data-club="819"] .football-crest { transform:scale(1.05); }
  html[data-fluid-frame] .rio-football [data-club="3445"] .football-crest { transform:scale(1.015); }
@@ -527,9 +519,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] body :is(.site-toolbar,.main-html-topbar)>:is(.site-step,.navigation-space) { flex:0 0 clamp(24px,4vw,36px); min-width:24px; width:clamp(24px,4vw,36px); }
  html[data-desktop-frame] body :is(.site-toolbar,.main-html-topbar)>.site-step .page-turn-arrow { width:28px; height:34px; }
  html[data-desktop-frame] body[data-whatsapp-title] .site-contact-corner { right:16px; }
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card>.native-card-copy { left:0; }
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card { grid-template-columns:56px minmax(0,1fr); column-gap:8px; }
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-icon.original-illustration { width:56px; height:56px; }
 
  html[data-desktop-frame] body.home-page .page-stage { min-height:760px; }
  html[data-desktop-frame] body.home-page .page-stage::after { left:60%; }
@@ -596,7 +585,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  }
  html[data-fluid-frame] .illustrated-card .native-icon>svg { width:90%; height:90%; }
  html[data-fluid-frame] .native-card-heading { gap:12px; }
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card,
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { grid-template-columns:64px minmax(0,1fr); }
  html[data-fluid-frame] body :is(.site-toolbar,.main-html-topbar) { height:72px; gap:10px; }
  html[data-fluid-frame] body :is(.site-toolbar,.main-html-topbar)>.site-round,
@@ -782,12 +770,6 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
 html[data-guide-layout] body:is(.amenity-detail,:has(.amenities-grid)) .site-toolbar { background:#fff!important; }
 html[data-theme="dark"][data-guide-layout] body:is(.amenity-detail,:has(.amenities-grid)) .site-toolbar { background:#000!important; }
 
-/* Internal-page contact follows the heading, then stays below the language strip. */
-html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner,
-html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:has(.whatsapp-host-caption) {
- top:var(--whatsapp-title-top,90px)!important; bottom:auto!important;
-}
-
 /* The mobile amenities cover uses the photo without the website overlay. */
 @media (max-width:640px) {
  body.site-page:has(.amenities-grid) .section-photo-link::after { content:none!important; }
@@ -802,21 +784,24 @@ html[data-fluid-frame] body.site-page[data-whatsapp-title] .site-contact-corner:
 
 .reference-grid--lock .technical-reference svg { filter:brightness(1.3) contrast(.96); }
 
-@media(max-width:640px) {
- html[data-fluid-frame] body.home-page .site-contact-corner,
- html[data-fluid-frame] body.home-page .site-contact-corner:has(.whatsapp-host-caption) { top:var(--whatsapp-reservation-top,90px)!important; bottom:auto!important; }
-}
-
-/* Compositor movement avoids relayout of the floating contact while scrolling. */
+/* Keep the button on its anchor until it reaches the language toolbar. */
 body[data-whatsapp-title] .site-contact-corner { transition:none; animation:none!important; }
-@media(prefers-reduced-motion:reduce) {
- body[data-whatsapp-title] .site-contact-corner { transition:none; }
+html[data-desktop-frame] .whatsapp-scroll-rail { display:contents; }
+html[data-desktop-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner:has(.whatsapp-host-caption) {
+ position:fixed!important; top:0!important; bottom:auto!important; translate:0 var(--desktop-contact-y,90px);
 }
-
-html[data-fluid-frame] .whatsapp-scroll-rail { position:absolute; right:calc(16px + env(safe-area-inset-right,0px)); width:48px; z-index:100; pointer-events:none; }
-html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner,
+html[data-fluid-frame] .whatsapp-scroll-rail {
+ position:absolute; inset-block:0; right:calc(16px + env(safe-area-inset-right,0px));
+ width:48px; z-index:100; pointer-events:none;
+}
+html[data-fluid-frame] .whatsapp-scroll-rail::before { content:""; display:block; height:var(--contact-start,0px); }
 html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-contact-corner:has(.whatsapp-host-caption) {
- position:sticky!important; top:var(--contact-sticky-top,80px)!important; bottom:auto!important; right:auto!important; left:auto!important; translate:none!important; transform:none!important; transition:none!important; pointer-events:auto;
+ position:sticky!important; top:var(--contact-stop,80px)!important;
+ bottom:calc(32px + env(safe-area-inset-bottom,0px))!important;
+ right:auto!important; left:auto!important; pointer-events:auto;
+}
+@media (hover:none) {
+ .site-whatsapp:hover:not(:active) { transform:none; }
 }
 
 /* Tablet shopping icons use the Americanas/craft-fair reference size. */
@@ -835,7 +820,6 @@ html[data-guide-layout] .native-restaurant-card .place-website .native-link { wh
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair,
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content :is(.place-link-pair,.bakery-links) { width:min(100%,300px); }
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-locations { left:0; }
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .bakery-links > .geo-map-link { position:relative; left:-8px; }
 }
 
 
