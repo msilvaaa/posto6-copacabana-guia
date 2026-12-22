@@ -342,6 +342,9 @@ def build_native(page, content, upgrades, photos):
                 heading = '' if section.get('hide_heading') else f'<h2>{marker}{e(section["title"][lang])}</h2>'
                 parts.append(f'<section class="native-card coffee-bars uniform-venue-labels{card_class}">{heading}<div class="native-card-copy">{"".join(nodes)}</div></section>')
                 continue
+            if section.get('hide_icon') and section.get('hide_heading'):
+                parts.append(f'<section class="native-card venue-list"><div class="native-card-copy">{"".join(nodes)}</div></section>')
+                continue
             name=section['icon']
             if page['image']['src'].endswith('-04.jpg'):
                 name=['phone-map','plane-trail','plane'][section_index]
@@ -479,7 +482,7 @@ def build_native(page, content, upgrades, photos):
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=b9f75c7e5ef7"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=4c093e5c90e3"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>

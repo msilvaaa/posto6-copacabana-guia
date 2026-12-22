@@ -211,18 +211,12 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .guide-topic-chapter .place-link-pair .place-locations .native-link { justify-content:flex-start; }
  html[data-fluid-frame] .guide-topic-chapter .place-link-pair .native-link:has(>.phone-location-label) { position:relative; padding-bottom:24px; }
  html[data-fluid-frame] .guide-topic-chapter .place-link-pair .phone-location-label { display:block; position:absolute; bottom:0; left:8.5px; transform:translateX(-50%); text-align:center; font-size:14px; line-height:1.4; white-space:nowrap; pointer-events:none; }
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg):not(:has([data-location-count])) .place-link-pair { grid-template-columns:minmax(0,1fr) 32px; }
  html[data-fluid-frame] .guide-topic-chapter .bakery-links { grid-template-columns:minmax(0,1fr) 44px!important; width:min(100%,260px); margin-inline:auto; justify-content:center; justify-items:stretch; gap:0 12px; }
  html[data-fluid-frame] .guide-topic-chapter .bakery-links>.phone-bakery-name { display:flex; min-height:44px; align-items:center; justify-self:start; font-size:14px; }
  html[data-fluid-frame] .guide-topic-chapter .bakery-links>a { grid-column:2; justify-content:flex-start; }
  html[data-fluid-frame] .guide-topic-chapter .bakery-links>a>.venue-name { font-size:0!important; line-height:0; }
  html[data-fluid-frame] .activities-topic-tabs[data-delivery-reference] { display:flex; flex-wrap:wrap; justify-content:center; gap:2px; padding:3px; }
  html[data-fluid-frame] .activities-topic-tabs[data-delivery-reference]>a { flex:1 0 auto; min-width:max-content; padding-inline:2px; white-space:nowrap; overflow-wrap:normal; }
- /* Shopping and supermarket pictograms stay on the left of the link group. */
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) { display:grid; grid-template-columns:40px minmax(0,max-content); gap:8px; width:fit-content; max-width:100%; margin-inline:auto; }
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-card-heading { display:contents; }
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-icon { grid-column:1; grid-row:1; margin:0; align-self:start; }
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) .native-card-copy { grid-column:2; grid-row:1; width:100%; padding-inline:0; }
  html[data-fluid-frame] .emergency-services>.native-card:has(.pharmacy-delivery) { grid-column:1 / -1; display:block; }
  html[data-fluid-frame] .pharmacy-delivery { width:100%; margin-inline:auto; text-align:center; }
  html[data-fluid-frame] .pharmacy-delivery h3 { justify-content:center; }
@@ -296,7 +290,7 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,280px); }
 }
 
-.native-card.coffee-bars .native-card-copy { padding:0; }
+.native-card:is(.coffee-bars,.venue-list) .native-card-copy { padding:0; }
 html[data-guide-layout] .native-card.coffee-bars h2 { text-align:center; margin:0 0 8px; }
 
 /* Bakery map pins share the exact cafe map column. */
@@ -319,17 +313,9 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 /* Shared right-hand map column across dining, shops and supermarkets. */
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] .guide-topic-chapter .guide-content .place-link-pair { width:min(100%,240px); grid-template-columns:minmax(0,1fr) 44px; }
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg) .place-link-pair { grid-template-columns:minmax(0,1fr) 44px; }
 }
 @media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
  html[data-desktop-frame] .guide-topic-chapter .guide-content .place-link-pair { width:min(100%,280px); grid-template-columns:minmax(0,1fr) 44px; }
- html[data-desktop-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { position:relative; left:-44px; }
-}
-@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { grid-column:1 / -1; grid-row:2; }
-}
-@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:100%; grid-template-columns:40px minmax(0,1fr); }
 }
 
 /* Americanas uses the same heading pattern as the craft fair. */
@@ -380,11 +366,6 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-locations { position:relative; left:8px; }
  html[data-fluid-frame] body .rio-football .football-fixture a { font-size:11px!important; }
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { position:relative; min-height:56px; }
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) .native-icon.bag { position:absolute; left:0; top:50%; transform:translateY(-50%); align-self:center; width:40px; height:40px; }
-}
-@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair)>.native-card-copy { grid-row:1; }
 }
 
 /* Keep tour map actions beside their headings on phones, without duplicate names. */
@@ -585,7 +566,6 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  }
  html[data-fluid-frame] .illustrated-card .native-icon>svg { width:90%; height:90%; }
  html[data-fluid-frame] .native-card-heading { gap:12px; }
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { grid-template-columns:64px minmax(0,1fr); }
  html[data-fluid-frame] body :is(.site-toolbar,.main-html-topbar) { height:72px; gap:10px; }
  html[data-fluid-frame] body :is(.site-toolbar,.main-html-topbar)>.site-round,
  html[data-fluid-frame] body.home-page .main-html-topbar>:is(.detail-modern-home,.detail-modern-flag) { flex-basis:56px; width:56px; height:56px; }
@@ -604,7 +584,7 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 
 @media(min-width:641px) and (max-width:1100px) and (orientation:portrait) {
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .native-card,
- html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card:has(.native-icon.bag>svg):has(.place-link-pair) { width:min(100%,420px); margin-inline:auto; }
+ html[data-fluid-frame] .guide-topic-chapter .guide-content .native-card.venue-list { width:min(100%,420px); margin-inline:auto; }
 }
 
 /* Keep the portrait tablet controls clear of the browser edge. */
@@ -806,8 +786,7 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
 
 /* Tablet shopping icons use the Americanas/craft-fair reference size. */
 @media (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon:is(.bag,.fruit-cart) { width:56px!important; height:56px!important; flex:0 0 56px!important; }
- html[data-fluid-frame] .guide-topic-chapter .native-card:has(.native-icon.bag>svg) { grid-template-columns:56px minmax(0,max-content); }
+ html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon.fruit-cart { width:56px!important; height:56px!important; flex:0 0 56px!important; }
  html[data-fluid-frame] .guide-topic-chapter .native-card .native-icon.fruit-cart>svg { width:100%; height:100%; }
 }
 
