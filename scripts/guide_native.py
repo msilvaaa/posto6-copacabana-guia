@@ -342,6 +342,9 @@ def build_native(page, content, upgrades, photos):
                 heading = '' if section.get('hide_heading') else f'<h2>{marker}{e(section["title"][lang])}</h2>'
                 parts.append(f'<section class="native-card coffee-bars uniform-venue-labels{card_class}">{heading}<div class="native-card-copy">{"".join(nodes)}</div></section>')
                 continue
+            if section.get('hide_icon') and section.get('hide_heading'):
+                parts.append(f'<section class="native-card venue-list"><div class="native-card-copy">{"".join(nodes)}</div></section>')
+                continue
             name=section['icon']
             if page['image']['src'].endswith('-04.jpg'):
                 name=['phone-map','plane-trail','plane'][section_index]
@@ -473,13 +476,13 @@ def build_native(page, content, upgrades, photos):
   <link rel="stylesheet" href="/site-shell.css?v=20261210-clean-photos"/>
   <link rel="stylesheet" href="/native-guide.css?v=20261215-pharmacy"/>
   <link rel="stylesheet" href="/guide-titles.css?v=20261203-tablet-portrait-flow"/>
-  <script src="/site.js?v=20261215-native-scroll" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
+  <script src="/site.js?v=347f1f16e48b" defer></script>{wifi_script}{clocks_script}{exchange_script}{sea_script}{sun_script}
 <link rel="stylesheet" href="/theme.css?v=20261215-light-opening"/>
 <script src="/theme.js?v=20261215-light-opening"></script>
 <script src="/airbnb-rating.js?v=20261119-entry-refresh" defer></script>
 <link rel="stylesheet" href="/icon-frames.css?v=20261203-tablet-portrait-flow"/>
 <link rel="stylesheet" href="/desktop-layout.css?v=20261127-screen-fill"/>
-<link rel="stylesheet" href="/responsive-layout.css?v=20261215-native-scroll"/>
+<link rel="stylesheet" href="/responsive-layout.css?v=e08d22b4b448"/>
 </head>
 <body class="site-page native-guide">
   <div class="site-frame"><main class="site-reading" aria-label="{LABELS[lang]['reading']}">{''.join(chapters)}</main></div>
