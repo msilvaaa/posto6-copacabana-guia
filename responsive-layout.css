@@ -877,3 +877,15 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[hre
 .reference-grid--stacked>.technical-reference { display:block; width:100%; max-width:none; }
 .reference-grid--stacked>.technical-reference>svg { margin-inline:auto; }
 .reference-grid--stacked>.technical-reference>figcaption { margin-top:8px; }
+
+@media (max-width:640px) {
+ html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.transport,.bus,.plane,.uber)) {
+  width:min(100%,244px); margin-inline:auto; justify-content:flex-start;
+ }
+ html[data-fluid-frame] .guide-topic-chapter:has(.native-restaurant-card) .activities-topic-tabs {
+  display:flex; gap:2px; --guide-type-caption:clamp(11px,3.45vw,14px);
+ }
+ html[data-fluid-frame] .guide-topic-chapter:has(.native-restaurant-card) .activities-topic-tabs>a {
+  flex:1 0 auto; padding-inline:2px; white-space:nowrap;
+ }
+}
