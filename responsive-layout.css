@@ -177,7 +177,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .native-heading-text { justify-content:center; text-align:center; }
  html[data-fluid-frame] .native-heading-text { min-width:0; }
  html[data-fluid-frame] .native-card-heading>h2 { flex:0 1 auto; }
- html[data-fluid-frame] .bank-links:not([data-stack-venue-names]) { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
  html[data-fluid-frame] .local-clocks,
  html[data-fluid-frame] .exchange-rates,
  html[data-fluid-frame] .rio-football { margin-inline:auto; }
@@ -362,6 +361,13 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  html[data-fluid-frame] .bank-links>.native-link:nth-child(4) { order:0; }
  html[data-fluid-frame] body.site-page .exchange-rates>p,
  html[data-fluid-frame] body.site-page .exchange-rates>p a { font-size:9px!important; line-height:1.3; text-align:center; }
+}
+
+/* Keep the same top-to-bottom order even on wider phones. */
+@media (max-width:640px) {
+ html[data-fluid-frame] .guide-content .bank-links {
+  display:flex; flex-direction:column; width:fit-content; max-width:100%; margin-inline:auto;
+ }
 }
 
 /* Phone refinements: keep desktop positions and typography intact. */
