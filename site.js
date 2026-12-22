@@ -191,24 +191,26 @@
   heading.before(row);row.append(heading);
  }
  document.body.dataset.whatsappTitle='';
+ const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
+ const anchor=reservation || heading;
+ // The full-page rail lets the browser scroll and pin the link natively.
+ const rail=document.createElement('div');
+ rail.className='whatsapp-scroll-rail';
+ document.body.append(rail);
+ rail.append(contact);
  let frame;
  function moveContact(top) {
-  contact.style.setProperty('position','fixed','important');
-  contact.style.setProperty('top','0px','important');
-  contact.style.setProperty('bottom','auto','important');
-  contact.style.translate=`0 ${top}px`;
+  contact.style.setProperty('--desktop-contact-y',top+'px');
  }
  function align() {
   if (!desktop.matches) {
    contact.style.visibility='visible';
-   const anchor=cover ? reservation || heading : heading;
-   const r=anchor.getBoundingClientRect();
-   const h=contact.offsetHeight;
-   const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
-   const minimum=(toolbar?.getBoundingClientRect().bottom || 0)+12;
-   moveContact(Math.max(minimum,Math.min(innerHeight-h-32,r.top+(r.height-h)/2)));
    if (originalMaxWidth) heading.style.maxWidth=originalMaxWidth;
    else heading.style.removeProperty('max-width');
+   const r=anchor.getBoundingClientRect();
+   const offset=r.top-rail.getBoundingClientRect().top+(r.height-contact.offsetHeight)/2;
+   rail.style.setProperty('--contact-start', Math.max(0,offset)+'px');
+   rail.style.setProperty('--contact-stop', ((toolbar?.getBoundingClientRect().bottom || 0)+12)+'px');
    return;
   }
   const scale=Number(document.documentElement.dataset.guideScale)||1;
@@ -227,7 +229,6 @@
   const dividerElement=cover && desktop.matches ? document.querySelector('.home-menu-rule') : null;
   const divider=dividerElement ? box(dividerElement) : null;
   const top=divider ? divider.bottom-button.height : title.y+(title.height-button.height)/2;
-  const toolbar=document.querySelector('.site-toolbar,.main-html-topbar');
   const toolbarBottom=toolbar ? box(toolbar).bottom : 0;
   const contactTop=!cover ? Math.max(top,toolbarBottom+12) : top;
   moveContact(contactTop);
@@ -239,7 +240,15 @@
  window.addEventListener('resize',schedule);
  window.addEventListener('pageshow',schedule);
  desktop.addEventListener('change',schedule);
- document.addEventListener('scroll',schedule,{capture:true,passive:true});
+ // Desktop panels scroll independently of the document.
+ function watchDesktopScroll() {
+  document.removeEventListener('scroll',schedule,true);
+  if (desktop.matches) document.addEventListener('scroll',schedule,{capture:true,passive:true});
+ }
+ watchDesktopScroll();
+ desktop.addEventListener('change',watchDesktopScroll);
+ if (toolbar) observer.observe(toolbar);
+ observer.observe(document.body);
  document.fonts?.ready.then(schedule);
  // Align before the first animation frame, including on busy tablet browsers.
  align();
