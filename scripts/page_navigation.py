@@ -19,6 +19,21 @@ def release_id():
     return digest.hexdigest()[:16]
 
 
+ANALYTICS = '''<script>
+if (location.hostname === 'posto6copacabana.com.br') {
+  const id = 'G-M2XB8RDLMR';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', id, {allow_google_signals: false, allow_ad_personalization_signals: false});
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(tag);
+}
+</script>'''
+
+
 def with_toolbar_navigation(source, path=None):
     navigation = re.search(r'<nav\b[^>]*class="[^"]*\bsite-pagination\b[^"]*"[^>]*>.*?</nav>', source, re.S)
     if navigation is None:
@@ -76,4 +91,4 @@ def with_toolbar_navigation(source, path=None):
     result=result.replace('</head>',f'<meta name="posto6-release" content="{release_id()}"/><script defer src="/site-update.js?v=20261207-auto-refresh"></script></head>')
     if 'home-cover-hero' in result:
         result=result.replace('</head>','<link rel="stylesheet" href="/tablet-home.css?v=20261208-stable-theme-colors"/></head>')
-    return result
+    return result.replace('</head>', ANALYTICS + '</head>')

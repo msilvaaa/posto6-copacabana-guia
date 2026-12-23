@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://posto6copacabana.com.br/sitemap.xml
