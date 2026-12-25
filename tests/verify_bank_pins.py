@@ -18,6 +18,18 @@ with sync_playwright() as p:
                 return rect.left + rect.width / 2;
             })""")
             assert len(centers) == 6 and max(centers) - min(centers) < 1, (width, path, centers)
+            heading = page.locator('.native-card-heading:has(> .money) h2')
+            x, lines = heading.evaluate("""el => {
+                const range = document.createRange();
+                range.selectNodeContents(el);
+                const rects = range.getClientRects();
+                return [rects[0].left, rects.length];
+            }""")
+            if path.startswith('/pt/'):
+                pt_x, pt_pin = x, centers[0]
+            assert abs(x - pt_x) < 1 and abs(centers[0] - pt_pin) < 1, (width, path, x, pt_x)
+            if path.startswith('/es/'):
+                assert lines == 1, (width, path, lines)
             services = page.locator('.information-services > .native-card:visible')
             assert services.count() == 2, (width, path)
             left, right = [card.bounding_box() for card in services.all()]

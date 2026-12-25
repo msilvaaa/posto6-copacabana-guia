@@ -223,8 +223,6 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-fluid-frame] .native-panel .guide-content .information-services { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
  html[data-fluid-frame] .information-services .native-link>.venue-name { white-space:normal; }
  html[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex:0 0 116px; width:116px; white-space:nowrap; text-align:left; }
- html:lang(en)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:62.4px; width:62.4px; }
- html:lang(es)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:120px; width:120px; }
 }
 
 /* Cover placement is adjusted only for phones. */
@@ -370,28 +368,44 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  html[data-fluid-frame] body.site-page .exchange-rates>p a { font-size:9px!important; line-height:1.3; text-align:center; }
 }
 
-/* Keep the same top-to-bottom order even on wider phones. */
+/* Anchor illustrated headings to the Brazilian layout. Longer translations
+   can use the remaining space on the right without moving the icon. */
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ .native-card-heading:has(> .police-car) { --pt-label:58px; }
+ .native-card-heading:has(> .fire) { --pt-label:94px; }
+ .native-card-heading:has(> .bank) { --pt-label:65px; }
+ .native-card-heading:has(> .money) { --pt-label:119px; }
+ .native-card-heading:has(> .hospital) { --pt-label:167px; }
+ .native-card-heading:has(> .pharmacy) { --pt-label:89px; }
+ .native-card-heading:has(> .checkout-clock) { --pt-label:143px; }
+ .native-card-heading:has(> .checkout-check) { --pt-label:113px; }
+ .native-card-heading:has(> .checkout-luggage) { --pt-label:142px; }
+ .native-card-heading:has(> .transport) { --pt-label:195px; }
+ .native-card-heading:has(> .bus) { --pt-label:172px; }
+ .native-card-heading:has(> .plane) { --pt-label:97px; }
+ .native-card-heading:has(> .uber) { --pt-label:177px; }
+ .native-card-heading:has(> .gift) { --pt-label:165px; }
+ .native-card-heading:has(> .people) { --pt-label:162px; }
+ .native-card-heading:has(> .phone-map) { --pt-label:194px; }
+ .airport-card .native-card-heading { --pt-label:216px; }
+ .native-card-heading:has(> .sofa) { --pt-label:111px; }
+ .native-card-heading:has(> .bed) { --pt-label:59px; }
+ .native-card-heading:has(> .kitchen) { --pt-label:70px; }
+ .native-card-heading:has(> .water) { --pt-label:78px; }
+ html[data-fluid-frame] .illustrated-card .native-card-heading:has(> :is(.police-car,.fire,.bank,.money,.hospital,.pharmacy,.checkout-clock,.checkout-check,.checkout-luggage,.transport,.bus,.plane,.uber,.gift,.people,.phone-map,.sofa,.bed,.kitchen,.water)) {
+  padding-inline-start:max(0px,calc((100% - var(--pt-label) - var(--heading-slot,64px)) / 2));
+  justify-content:flex-start;
+  & > h2 { text-align:start!important; }
+ }
+ html[data-fluid-frame] .native-card-heading:has(> .money) h2:lang(es) { white-space:nowrap; }
+}
 @media (max-width:640px) {
- html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.checkout-clock,.checkout-check,.checkout-luggage)) {
-  width:min(100%,var(--checkout-heading-width,192px)); margin-inline:auto; justify-content:flex-start;
- }
- html[data-fluid-frame]:lang(en) { --checkout-heading-width:194px; }
- html[data-fluid-frame]:lang(es) { --checkout-heading-width:235px; }
-
- /* Use the localized hospital heading as the common start for pharmacy and hospital icons. */
- html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.hospital,.pharmacy)) {
-  width:min(100%,var(--hospital-heading-width,216px)); margin-inline:auto; justify-content:flex-start;
- }
- html[data-fluid-frame]:lang(en) { --hospital-heading-width:194px; }
- html[data-fluid-frame]:lang(es) { --hospital-heading-width:224px; }
-
- /* Align both headings to the width of the localized ATM heading. */
- html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.bank,.money)) {
-  width:min(100%,var(--atm-heading-width,167px)); margin-inline:auto; justify-content:flex-start;
- }
- html[data-fluid-frame]:lang(en) { --atm-heading-width:268px; }
- html[data-fluid-frame]:lang(es) { --atm-heading-width:185px; }
-
+ .native-card-heading { --heading-slot:48px; }
+ .airport-card .native-card-heading { --heading-slot:32px; }
+ .native-card-heading:has(> :is(.bank,.money)) { --pt-label:119px; }
+ .native-card-heading:has(> :is(.hospital,.pharmacy)) { --pt-label:168px; }
+ .native-card-heading:has(> :is(.checkout-clock,.checkout-check,.checkout-luggage)) { --pt-label:144px; }
+ .native-card:not(.airport-card) .native-card-heading:has(> :is(.transport,.bus,.plane,.uber)) { --pt-label:196px; }
 }
 
 /* Phone refinements: keep desktop positions and typography intact. */
@@ -871,9 +885,6 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card.illustrat
 
 @media (max-width:640px) {
  html[data-fluid-frame] .airport-card .native-card-heading { margin-inline:-8px; }
- html[data-fluid-frame] .native-card:not(.airport-card) > .native-card-heading:has(> .native-icon:is(.transport,.bus,.plane,.uber)) {
-  width:min(100%,244px); margin-inline:auto; justify-content:flex-start;
- }
  html[data-fluid-frame] .guide-topic-chapter:has(.native-restaurant-card) .activities-topic-tabs {
   display:flex; gap:2px; --guide-type-caption:clamp(11px,3.45vw,14px);
  }
@@ -897,12 +908,11 @@ html[data-desktop-frame] .native-panel:has(.bank-links) .guide-content > .native
        (min-width:641px) and (max-width:1100px) and (orientation:portrait),
        (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
  html body.site-page .checkin-chapter .native-panel .native-card .native-card-heading:has(> .native-icon:not(:empty)) > h2 {
-  flex:0 1 var(--stay-label-width,8.1em);
-  width:var(--stay-label-width,8.1em);
+  flex:0 1 8.1em;
+  width:8.1em;
   text-align:left!important;
   justify-content:flex-start;
  }
- html:lang(en) .checkin-chapter { --stay-label-width:4.3em; }
 }
 
 /* Tours share the same illustration, title and map positions. */
