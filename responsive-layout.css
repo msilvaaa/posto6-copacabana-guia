@@ -372,6 +372,12 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 
 /* Keep the same top-to-bottom order even on wider phones. */
 @media (max-width:640px) {
+ html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.checkout-clock,.checkout-check,.checkout-luggage)) {
+  width:min(100%,var(--checkout-heading-width,192px)); margin-inline:auto; justify-content:flex-start;
+ }
+ html[data-fluid-frame]:lang(en) { --checkout-heading-width:194px; }
+ html[data-fluid-frame]:lang(es) { --checkout-heading-width:235px; }
+
  /* Use the localized hospital heading as the common start for pharmacy and hospital icons. */
  html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.hospital,.pharmacy)) {
   width:min(100%,var(--hospital-heading-width,216px)); margin-inline:auto; justify-content:flex-start;
