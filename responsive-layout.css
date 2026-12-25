@@ -372,6 +372,12 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 
 /* Keep the same top-to-bottom order even on wider phones. */
 @media (max-width:640px) {
+ /* Align both headings to the width of the localized ATM heading. */
+ html[data-fluid-frame] .native-card-heading:has(> .native-icon:is(.bank,.money)) {
+  width:min(100%,var(--atm-heading-width,167px)); margin-inline:auto; justify-content:flex-start;
+ }
+ html[data-fluid-frame]:lang(en) { --atm-heading-width:268px; }
+ html[data-fluid-frame]:lang(es) { --atm-heading-width:185px; }
  html[data-fluid-frame] .guide-content .bank-links {
   display:flex; flex-direction:column-reverse; width:fit-content; max-width:100%; margin-inline:auto;
  }
