@@ -849,11 +849,15 @@ html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://w
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:0; margin-inline:0; }
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .place-website .native-link { justify-content:flex-start; text-align:left; }
 
-/* All shopping websites share one column, including Americanas. */
-html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-link-pair { left:0!important; width:min(100%,var(--tablet-venue-width,280px))!important; margin-inline:auto!important; }
+/* Shops and fair addresses share a single map column. */
+html[data-guide-layout] .shopping-chapter .guide-content .native-card :is(.place-link-pair,.native-card-copy > .geo-map-link) { left:0!important; width:min(100%,var(--tablet-venue-width,280px))!important; margin-inline:auto!important; }
 html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-website .native-link { justify-content:flex-start!important; text-align:left!important; }
-html[data-fluid-frame] .shopping-chapter .guide-content .native-card .place-link-pair { width:min(100%,var(--tablet-venue-width,264px))!important; }
-html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:-44px!important; }
+html[data-fluid-frame] .shopping-chapter .guide-content .native-card :is(.place-link-pair,.native-card-copy > .geo-map-link) { width:min(100%,var(--tablet-venue-width,264px))!important; }
+html[data-guide-layout] .shopping-chapter .native-card .native-card-copy > .geo-map-link {
+ position:relative; padding-inline:0; grid-template-columns:minmax(0,1fr) 44px;
+}
+html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair,
+html[data-desktop-frame] .shopping-chapter .guide-content .native-card.illustrated-card .native-card-copy > .geo-map-link { left:-44px!important; }
 
 /* Ironing-board photos share an image row and a caption row. */
 .reference-grid:is(.reference-grid--board,.reference-grid--tv) { grid-template-columns:minmax(0,1fr) minmax(0,1.8fr); max-width:700px; grid-template-rows:auto auto; row-gap:6px; }
