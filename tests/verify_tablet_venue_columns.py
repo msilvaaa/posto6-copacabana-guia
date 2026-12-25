@@ -24,5 +24,9 @@ with sync_playwright() as p:
                 reference = columns
                 assert all(len(column) == 1 for column in reference), reference
             assert columns == reference, (width, route, columns, reference)
+            if route.startswith('estabelecimentos'):
+                pins = page.locator('.shopping-chapter .geo-map-actions > .guide-icon-3d:visible')
+                positions = pins.evaluate_all('items => items.map(el => Math.round(el.getBoundingClientRect().left))')
+                assert len(positions) >= 5 and len(set(positions)) == 1, (width, route, positions)
         page.close()
     browser.close()
