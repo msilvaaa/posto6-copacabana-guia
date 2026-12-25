@@ -2,6 +2,10 @@
 
 Site estático em português, inglês e espanhol. Hospedagem prevista: Cloudflare Pages; o repositório também possui integrações automáticas de preview com Vercel.
 
+## Padrão visual dos idiomas
+
+Use a versão brasileira como referência de posicionamento para inglês e espanhol. Na mesma largura de tela, preserve os eixos de títulos, ícones, pinos e botões. Deixe as traduções mais longas ocupar o espaço disponível à direita e confira os três idiomas antes de publicar.
+
 ## Desenvolvimento
 
 ```sh
