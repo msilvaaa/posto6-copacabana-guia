@@ -362,10 +362,10 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  html[data-fluid-frame] .activities-chapter :is(.fort-links,.bike-links,.gym-links) .native-link { gap:4px; }
  html[data-fluid-frame] .bank-links { gap:2px 8px; }
  html[data-fluid-frame] .bank-links>.native-link { gap:4px; padding-inline:0; }
- html[data-fluid-frame] .bank-links>.native-link:nth-child(1) { order:3; }
- html[data-fluid-frame] .bank-links>.native-link:nth-child(2) { order:1; }
- html[data-fluid-frame] .bank-links>.native-link:nth-child(3) { order:2; }
- html[data-fluid-frame] .bank-links>.native-link:nth-child(4) { order:0; }
+
+ html[data-fluid-frame] .bank-links>.native-link:nth-child(2) { order:2; }
+ html[data-fluid-frame] .bank-links>.native-link:nth-child(3) { order:1; }
+ html[data-fluid-frame] .bank-links>.native-link:nth-child(4) { order:3; }
  html[data-fluid-frame] body.site-page .exchange-rates>p,
  html[data-fluid-frame] body.site-page .exchange-rates>p a { font-size:9px!important; line-height:1.3; text-align:center; }
 }
@@ -391,9 +391,7 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  }
  html[data-fluid-frame]:lang(en) { --atm-heading-width:268px; }
  html[data-fluid-frame]:lang(es) { --atm-heading-width:185px; }
- html[data-fluid-frame] .guide-content .bank-links {
-  display:flex; flex-direction:column-reverse; width:fit-content; max-width:100%; margin-inline:auto;
- }
+
 }
 
 /* Phone refinements: keep desktop positions and typography intact. */
@@ -414,7 +412,6 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 }
 
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .bank-links a[href="https://maps.app.goo.gl/6voiU2QM6yEgBB7SA"] .walking-distance-symbol { position:relative; left:6px; }
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note),
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note) a { font-size:9px!important; line-height:1.3; }
 }
@@ -648,10 +645,6 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 .native-panel .centered-stay-copy:has(.native-icon:empty) h2,
 .native-panel .centered-stay-copy .native-card-copy>p { text-align:center!important; }
 .native-panel .centered-stay-copy:has(.native-icon:empty) h2 { justify-content:center; }
-@media(min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html:lang(pt)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:139.046875px; width:139.046875px; }
- html:lang(es)[data-fluid-frame] .native-card:has(.native-icon.home>svg) .native-card-heading>h2 { flex-basis:144.046875px; width:144.046875px; }
-}
 .rio-holidays li>small { margin:0 0 6px; }
 .rio-holidays .holiday-week[hidden] { display:none; }
 
@@ -747,7 +740,6 @@ html[data-fluid-frame] body.site-page .native-panel .rio-holidays :is(p,li,small
  html body.site-page .checkin-chapter .native-panel .rio-holidays h2,
  html body.site-page .checkin-chapter .native-panel .rio-holidays>:is(p,ul,small,noscript) { padding-inline:0!important; }
  html body.site-page .checkin-chapter .native-card-copy .native-link { justify-content:center; }
- html body.site-page .native-panel .bank-links:not([data-stack-venue-names]) { grid-template-columns:repeat(2,max-content)!important; width:max-content; max-width:100%; margin-inline:auto; gap:2px 16px; justify-content:center; }
  html body.site-page .native-panel .emergency-services { width:min(100%,460px); margin-inline:auto; gap:8px; }
 }
 @media (min-width:641px) and (max-width:1100px) and (orientation:portrait) and (hover:none) and (pointer:coarse) {
@@ -888,4 +880,49 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card.illustrat
  html[data-fluid-frame] .guide-topic-chapter:has(.native-restaurant-card) .activities-topic-tabs>a {
   flex:1 0 auto; padding-inline:2px; white-space:nowrap;
  }
+}
+
+/* Banks and local services share one map column across section boundaries. */
+html[data-guide-layout] .native-panel:has(.bank-links) .guide-content .information-services {
+ grid-template-columns:minmax(0,1fr);
+}
+html[data-guide-layout] .native-panel:has(.bank-links) .guide-content .bank-links {
+ display:flex; flex-direction:column; width:100%; margin-inline:auto;
+}
+html[data-guide-layout] .native-panel:has(.bank-links) .native-card-copy .geo-map-link {
+ display:grid; grid-template-columns:minmax(0,1fr) 44px; column-gap:8px;
+ width:min(100%,264px); padding-inline:0; margin-inline:auto;
+}
+html[data-fluid-frame] .native-panel:has(.bank-links) .information-services .native-card-heading {
+ flex-direction:row; align-items:center; gap:8px;
+}
+html[data-desktop-frame] .native-panel:has(.bank-links) .information-services > .illustrated-card {
+ grid-template-columns:76px minmax(0,1fr); column-gap:12px;
+}
+html[data-desktop-frame] .native-panel:has(.bank-links) .native-card-copy .geo-map-link { margin-inline:0; }
+
+/* Keep the two illustrated headings on a common text axis when centered. */
+@media (max-width:640px),
+       (min-width:641px) and (max-width:1100px) and (orientation:portrait),
+       (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (hover:none) and (pointer:coarse) {
+ html body.site-page .checkin-chapter .native-panel .native-card .native-card-heading:has(> .native-icon:not(:empty)) > h2 {
+  flex:0 1 var(--stay-label-width,8.1em);
+  width:var(--stay-label-width,8.1em);
+  text-align:left!important;
+  justify-content:flex-start;
+ }
+ html:lang(en) .checkin-chapter { --stay-label-width:4.3em; }
+}
+
+/* Tours share the same illustration, title and map positions. */
+@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+ html[data-fluid-frame] .activities-chapter .native-card .native-card-heading:has(> .native-icon:is(.landmark,.mountain,.case)) h2 {
+  flex:0 1 240px; justify-content:flex-start; text-align:left!important;
+ }
+ html[data-fluid-frame] .activities-chapter .native-card .native-card-heading:has(> .native-icon:is(.landmark,.mountain)) .phone-activity-map {
+  flex:0 0 37px; margin-inline-start:auto; justify-content:flex-start;
+ }
+}
+html[data-desktop-frame] .activities-chapter .native-card.illustrated-card:has(.native-icon:is(.landmark,.mountain,.case)) {
+ column-gap:12px;
 }
