@@ -281,12 +281,19 @@ html[data-fluid-frame] .native-photo>img[src="/assets/transport/onibus-rio.webp"
  html[data-desktop-frame] .guide-topic-chapter .bakery-links>a>.venue-name { font-size:0!important; line-height:0; }
 }
 
+/* Use the restaurant column for venue links on tablets in both orientations. */
+html[data-guide-layout] .guide-topic-chapter { --restaurant-width:320px; }
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait),
+       (min-width:641px) and (max-width:1400px) and (min-height:641px) and (orientation:landscape) and (any-pointer:coarse) {
+ html[data-guide-layout] .guide-topic-chapter { --tablet-venue-width:var(--restaurant-width); }
+}
+
 /* Bring bar and cafe maps closer while keeping a consistent right-hand column. */
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,240px); }
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,var(--tablet-venue-width,240px)); }
 }
 @media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,280px); }
+ html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .place-link-pair { width:min(100%,var(--tablet-venue-width,280px)); }
 }
 
 .native-card:is(.coffee-bars,.venue-list) .native-card-copy { padding:0; }
@@ -295,10 +302,10 @@ html[data-guide-layout] .native-card.coffee-bars h2 { text-align:center; margin:
 /* Bakery map pins share the exact cafe map column. */
 html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-map-link { position:relative; left:-8px; }
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .bakery-links { width:min(100%,240px); }
+ html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content .bakery-links { width:min(100%,var(--tablet-venue-width,240px)); }
 }
 @media (min-width:641px) and (orientation:landscape), (min-width:1101px) {
- html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content :is(.bakery-links,.coffee-bars h2) { width:min(100%,280px); margin-inline:auto; }
+ html[data-desktop-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content :is(.bakery-links,.coffee-bars h2) { width:min(100%,var(--tablet-venue-width,280px)); margin-inline:auto; }
  html[data-desktop-frame] .native-card.coffee-bars h2 { display:flex; align-items:center; text-align:left; }
  html[data-desktop-frame] .native-card.coffee-bars h2 > span { flex:0 0 22px; font-size:16px; }
 }
@@ -372,7 +379,6 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
 
 /* Phone refinements: keep desktop positions and typography intact. */
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-locations { position:relative; left:8px; }
  html[data-fluid-frame] body .rio-football .football-fixture a { font-size:11px!important; }
 }
 
@@ -393,7 +399,7 @@ html[data-guide-layout] .guide-topic-chapter .coffee-bars .bakery-links > .geo-m
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note),
  html[data-fluid-frame] body.site-page :is(.sea-status,.sea-note,.exchange-rates>p,.local-clocks>p,.football-note) a { font-size:9px!important; line-height:1.3; }
 }
-@media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
+@media (max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-website { position:relative; left:-12px; }
 }
 @media (max-width:640px), (min-width:641px) and (max-width:1100px) and (orientation:portrait) {
@@ -801,12 +807,11 @@ html[data-fluid-frame] body[data-whatsapp-title] .whatsapp-scroll-rail .site-con
 .guide-topic-chapter .restaurant-delivery-notice { margin-top:8px!important; margin-bottom:16px!important; }
 
 /* Keep restaurant names and country flags together; leave room for walking pins. */
-html[data-guide-layout] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,320px); }
+html[data-guide-layout] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair { width:min(100%,var(--restaurant-width)); }
 html[data-guide-layout] .native-restaurant-card .place-website .native-link { white-space:nowrap; }
 @media(max-width:640px) {
  html[data-fluid-frame] .guide-topic-chapter .guide-content .native-restaurant-card .place-link-pair,
  html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) .guide-content :is(.place-link-pair,.bakery-links) { width:min(100%,300px); }
- html[data-fluid-frame] .guide-topic-chapter:has(.coffee-bars) #activities-panel-0 .place-locations { left:0; }
 }
 
 
@@ -826,9 +831,9 @@ html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://w
 html[data-desktop-frame] .guide-topic-chapter .native-card:has(a[href="https://www.americanas.com.br"]) .place-website .native-link { justify-content:flex-start; text-align:left; }
 
 /* All shopping websites share one column, including Americanas. */
-html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-link-pair { left:0!important; width:min(100%,280px)!important; margin-inline:auto!important; }
+html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-link-pair { left:0!important; width:min(100%,var(--tablet-venue-width,280px))!important; margin-inline:auto!important; }
 html[data-guide-layout] .shopping-chapter .guide-content .native-card .place-website .native-link { justify-content:flex-start!important; text-align:left!important; }
-html[data-fluid-frame] .shopping-chapter .guide-content .native-card .place-link-pair { width:min(100%,240px)!important; }
+html[data-fluid-frame] .shopping-chapter .guide-content .native-card .place-link-pair { width:min(100%,var(--tablet-venue-width,240px))!important; }
 html[data-desktop-frame] .shopping-chapter .guide-content .native-card:has(a[href="https://www.americanas.com.br"]) .place-link-pair { left:-44px!important; }
 
 /* Ironing-board photos share an image row and a caption row. */
