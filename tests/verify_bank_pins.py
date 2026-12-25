@@ -1,4 +1,4 @@
-"""Check the map pin column across banks, ATMs, exchange and local services."""
+"""Check the map pin column for banks and exchange, and the separate two-column services row."""
 import sys
 from playwright.sync_api import sync_playwright
 
@@ -12,11 +12,15 @@ with sync_playwright() as p:
         for path in ['/pt/bancos/', '/en/banks/', '/es/bancos/']:
             page.goto(base + path)
             page.evaluate('document.fonts.ready')
-            pins = page.locator('.native-panel .geo-map-actions > .guide-icon-3d:visible')
+            pins = page.locator('.guide-content > .native-card .geo-map-actions > .guide-icon-3d:visible')
             centers = pins.evaluate_all("""items => items.map(el => {
                 const rect = el.getBoundingClientRect();
                 return rect.left + rect.width / 2;
             })""")
-            assert len(centers) == 8 and max(centers) - min(centers) < 1, (width, path, centers)
+            assert len(centers) == 6 and max(centers) - min(centers) < 1, (width, path, centers)
+            services = page.locator('.information-services > .native-card:visible')
+            assert services.count() == 2, (width, path)
+            left, right = [card.bounding_box() for card in services.all()]
+            assert abs(left['y'] - right['y']) < 1 and left['x'] + left['width'] <= right['x'], (width, path)
         page.close()
     browser.close()

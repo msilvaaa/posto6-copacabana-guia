@@ -882,24 +882,15 @@ html[data-desktop-frame] .shopping-chapter .guide-content .native-card.illustrat
  }
 }
 
-/* Banks and local services share one map column across section boundaries. */
-html[data-guide-layout] .native-panel:has(.bank-links) .guide-content .information-services {
- grid-template-columns:minmax(0,1fr);
-}
+/* Only bank and ATM/exchange cards share the map column. */
 html[data-guide-layout] .native-panel:has(.bank-links) .guide-content .bank-links {
  display:flex; flex-direction:column; width:100%; margin-inline:auto;
 }
-html[data-guide-layout] .native-panel:has(.bank-links) .native-card-copy .geo-map-link {
+html[data-guide-layout] .native-panel:has(.bank-links) .guide-content > .native-card .native-card-copy .geo-map-link {
  display:grid; grid-template-columns:minmax(0,1fr) 44px; column-gap:8px;
  width:min(100%,264px); padding-inline:0; margin-inline:auto;
 }
-html[data-fluid-frame] .native-panel:has(.bank-links) .information-services .native-card-heading {
- flex-direction:row; align-items:center; gap:8px;
-}
-html[data-desktop-frame] .native-panel:has(.bank-links) .information-services > .illustrated-card {
- grid-template-columns:76px minmax(0,1fr); column-gap:12px;
-}
-html[data-desktop-frame] .native-panel:has(.bank-links) .native-card-copy .geo-map-link { margin-inline:0; }
+html[data-desktop-frame] .native-panel:has(.bank-links) .guide-content > .native-card .native-card-copy .geo-map-link { margin-inline:0; }
 
 /* Keep the two illustrated headings on a common text axis when centered. */
 @media (max-width:640px),
